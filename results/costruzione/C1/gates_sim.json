@@ -1,0 +1,14 @@
+{
+ "G-ONE": true,
+ "G-ID": true,
+ "G-RHO": true,
+ "G-PROF": true,
+ "G-TERR": true,
+ "n": {
+  "Yone": 10,
+  "Ynuc": 10,
+  "Yrand": 10
+ },
+ "rho_z_max": 1.6101884114909064,
+ "prof_z_max": 2.233414061084257
+}

@@ -98,3 +98,19 @@ Sul server girano 4 processi R della tesi; Tctl 80 °C all'apertura. Al più 5 p
 [^diag]: results/costruzione/C1/diag_nuc.csv
 [^prof]: results/costruzione/C1/nuc_profile.json
 [^pred]: results/costruzione/C1/prediction.json
+
+# Esito (scritto dopo il calcolo, 2026-11-28; le sezioni sopra non sono cambiate)
+
+Da `results/costruzione/C1/D.json`, `A5.json`, `gates_sim.json`. Cancelli: tutti passati (G-REV nella riga di chiusura di `STATO.md`).
+
+| regola o attesa | valore | esito |
+|---|---|---|
+| 1, pezzo: D(Ynuc) − D(Yalt) | −0,911 (−1,348; −0,474) | entra |
+| 2, A1: D(Ynuc) | 0,824, se 0,401; D + 2 se = 1,625 | incerta |
+| 3, uscita di G1: estremo inferiore di D(Ynuc) | 0,155 | non scatta |
+| 4, A5 | −0,600 ± 0,066 | non regge |
+| 5, A2 | 2 voci oltre 0,806 (tumore M-4 1,74; stroma M-5 2,62) | non regge |
+| CP-RAND: D(Yrand) − D(Ynuc) | +0,884 (0,443; 1,325) | passa |
+| P1: D(Ynuc) circa 0,96 | 0,824 | registro |
+| P2: M-1 di Ynuc entro T_max | tumore 0,51, stroma −0,55 | confermata |
+| P3: guadagno dei 5 metodi scende | 0,62-0,71 contro 0,58-0,70 del banale | smentita |
