@@ -36,7 +36,7 @@ def real_cells(x, y, lab):
     return ids, cxy, pos
 
 
-def simulate(x, y, in_tissue, lab_v, umi_v, Xexp, real_type, par, P, types, spec, rng, type_source=None):
+def simulate(x, y, in_tissue, lab_v, umi_v, Xexp, real_type, par, P, types, spec, rng, type_source=None, bin_weight=None, keep_out=None):
     """Nucleo del simulatore (puro, testabile).
     x, y: centri dei quadratini (um); in_tissue: bool; lab_v: etichette dei nuclei veri per quadratino (0 = nessuno);
     umi_v: UMI veri per quadratino; Xexp: csr (cellule vere x geni) conteggi dei nuclei allargati, righe nell'ordine di ids di real_cells;
@@ -70,7 +70,14 @@ def simulate(x, y, in_tissue, lab_v, umi_v, Xexp, real_type, par, P, types, spec
     else:
         ctype = real_type[src]
     size = np.bincount(cell, minlength=n + 1)[1:]
-    if spec["dens"] == "B":
+    wtb = None                                                           # C1: peso per quadratino in tissue (densita' per distanza dal nucleo)
+    if bin_weight is not None:
+        assert spec["geo"] == "B" and spec["dens"] == "B" and spec["prof"] == "B"
+        wtb = np.asarray(bin_weight(x, y, tb, label), float); assert wtb.shape == (len(tb),) and bool((wtb > 0).all())
+        Wc = np.bincount(cell, weights=wtb, minlength=n + 1)[1:]
+    if spec["dens"] == "B" and wtb is not None:
+        ncnt = rng.poisson(par["rho_per_bin"] * (Wc / wtb.mean()))
+    elif spec["dens"] == "B":
         ncnt = rng.poisson(par["rho_per_bin"] * size)
     else:
         m_b = np.zeros(nb, np.int64); m_b[tb] = umi_v[tb]
@@ -78,13 +85,17 @@ def simulate(x, y, in_tissue, lab_v, umi_v, Xexp, real_type, par, P, types, spec
     # geni per cellula
     gi_all, cc_all, rows_all = [], [], []
     order = np.argsort(cell, kind="stable"); start = np.r_[0, np.cumsum(size)[:-1]]; tb_sorted = tb[order]
+    if wtb is not None: Gw = np.cumsum(wtb[order]); base = np.r_[0.0, Gw][start]
     if spec["prof"] == "B":
         for t in range(len(types)):
             w = np.flatnonzero(ctype == t)
             for c0 in range(0, len(w), 200):
                 ww = w[c0:c0 + 200]; Gm = rng.multinomial(ncnt[ww], P[t]); ci, gi = np.nonzero(Gm); mm = Gm[ci, gi]
                 cc = np.repeat(ww[ci], mm); cc_all.append(cc); gi_all.append(np.repeat(gi, mm))
-                if spec["dens"] == "B":                                   # stesso ordine di estrazione di S3_sim_B
+                if spec["dens"] == "B" and wtb is not None:              # C1: inversa della ripartizione dei pesi, stesse estrazioni
+                    uu = rng.random(len(cc)); pz = np.searchsorted(Gw, base[cc] + uu * Wc[cc], side="right")
+                    rows_all.append(tb_sorted[np.clip(pz, start[cc], start[cc] + size[cc] - 1)])
+                elif spec["dens"] == "B":                                 # stesso ordine di estrazione di S3_sim_B
                     off = (rng.random(len(cc)) * size[cc]).astype(np.int64); rows_all.append(tb_sorted[start[cc] + off])
         n_fallback = 0
     else:
@@ -110,6 +121,7 @@ def simulate(x, y, in_tissue, lab_v, umi_v, Xexp, real_type, par, P, types, spec
         assert len(rows) == len(cc), (len(rows), len(cc))
     diag = {"n_cells": int(n), "n_real_cells": int(len(ids)), "n_real_typed": int(len(typed)), "n_fallback_profile": int(n_fallback),
             "share_type_equals_source": float(np.mean(ctype == real_type[src])) if n else None}
+    if keep_out is not None: keep_out.update(cell_tb=cell, w_tb=wtb)
     return label, rows, gg, ctype, src, ids, diag
 
 
