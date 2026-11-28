@@ -7,7 +7,7 @@ generated: { by: geo-agent/progetto-master, at: 2026-11-27T19:30:00+01:00 }
 ---
 # Fase
 
-Sonda, budget 9 (proroga 7 -> 9, Luca 2026-11-25), usate 9: S1, S2, S5 (`infra`), S3b, S3c, S4, S6, S8, S9 (`misura`); RC (`riesame`) non conta. Prossima: G1. Nessuna terza proroga.
+Costruzione, budget 5 (G1, Luca «va bene», 2026-11-28), usate 0. Sonda chiusa: 9 sessioni (S1, S2, S5 `infra`; S3b, S3c, S4, S6, S8, S9 `misura`), RC e G1 non contano.
 
 # Dati (polmone 10x, CG000709, 1 blocco FFPE, 1 donatore)
 
@@ -65,11 +65,11 @@ S4: Y 1,771; G 3,014; U 2,636; A 0,961; AE 0,509. S6: Yalt 1,735 (1,190; 2,489),
 
 - Revisione indipendente: D di 13 bracci e M-1…M-6 dal basso su 10/10 aree, scarto 0; registrazione di X1 rifatta dal grezzo, p95 0,97/0,87/0,80 µm, passa. Testo: 284 geni, non 286; quota UMI di X1 42-90 %.
 - Yalt tocca tutte e tre le fasce di G1 (1,190; 2,489); caso 4 con δ = 1.
-- Proposta a Luca: costruzione, messaggio ristretto (disposizione dei tipi da una sezione vera non misurata, nessun generatore della disposizione), budget 5. Prima prova: Yalt + UMI addensati sul nucleo stimati dai dati, D e A5. Uscita: estremo inferiore di D > 2,151 → proposta di chiudere.
+- Deciso (Luca, «va bene»): costruzione, messaggio ristretto (tipi da una sezione vera non misurata, nessun generatore della disposizione), budget 5. Uscita: estremo inferiore di D > 2,151 dopo la prima prova → proposta di chiudere.
 
 # Prossima mossa
 
-Risposta di Luca su G1. Poi `chiudi --sessione G1 --riesame`, `cancello` con le sue parole, PAPER (messaggio, budget, decisione), commit.
+Costruzione 1 (A1, A5): Yalt + UMI addensati sul nucleo, concentrazione stimata dai dati, non copiata; misura D, A5, A2, A4. Prima: ricerca dell'esistente sulla concentrazione nucleare degli UMI (`docs/ESISTENTE.md`), regola prima del calcolo. Poi: 2 colpi sugli UMI, 1 su A5, 1 per `check full`.
 
 # Aperti
 

@@ -1,5 +1,5 @@
 {
-  "messaggio": "Un simulatore di Visium HD con verita' per cellula riproduce un tumore polmonare quanto una seconda sezione e ordina i metodi come la verita'.",
+  "messaggio": "Un simulatore Visium HD con verita' per cellula, sui tipi di una sezione vera, si avvicina a un'altra sezione e ordina i metodi come la verita'.",
   "misura": "D, distanza da H2 in unita' h sulle 12 voci (tumore e stroma x 6 misure dopo bin2cell + RCTD), polmone 10x; unita' indipendente: l'area",
   "verso": "basso",
   "pavimento": 3.151,
@@ -36,11 +36,11 @@
       "consenso": "Luca 2026-11-25, in chat: metodi «Regole di ENACT più bin2cell»; margine «Uno scambio di coppia: 0,2»; punteggio = guadagno, Luca 2026-11-26 in chat: «ok»"
     }
   ],
-  "fase": "sonda",
+  "fase": "costruzione",
   "budget": {
     "scommessa": 2,
     "sonda": 9,
-    "costruzione": null,
+    "costruzione": 5,
     "conferma": 2,
     "scrittura": null
   },
@@ -56,6 +56,14 @@
       "budget": 5,
       "consenso": "Luca 2026-11-20, G0: Firmo: sonda 5 sessioni, contratto com'e'",
       "righe": 2
+    },
+    {
+      "data": "2026-11-28",
+      "da": "sonda",
+      "a": "costruzione",
+      "budget": 5,
+      "consenso": "Luca, 2026-11-28, in chat sul riassunto di G1: «va bene» (costruzione con obiettivo ristretto, 5 sessioni, uscita dopo la prima prova se l'estremo inferiore di D > 2,151)",
+      "righe": 13
     }
   ],
   "proroghe": [
