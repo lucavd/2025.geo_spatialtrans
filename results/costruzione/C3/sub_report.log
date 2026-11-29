@@ -1,0 +1,52 @@
+ unit tissue     type  K  sub  prop  dens_rel  dens_t_rel  ig_share
+    0 tumour Lymphoid  3    0 0.217     0.795       0.720     0.362
+    0 tumour Lymphoid  3    1 0.286     0.696       0.720     0.060
+    0 tumour Lymphoid  3    2 0.497     0.697       0.720     0.060
+    1 tumour Lymphoid  4    0 0.162     0.904       0.597     0.433
+    1 tumour Lymphoid  4    1 0.107     0.833       0.597     0.429
+    1 tumour Lymphoid  4    2 0.416     0.467       0.597     0.028
+    1 tumour Lymphoid  4    3 0.315     0.500       0.597     0.176
+    2 tumour Lymphoid  1    0 1.000     0.825       0.825     0.231
+    3 tumour Lymphoid  3    0 0.364     0.622       0.738     0.081
+    3 tumour Lymphoid  3    1 0.322     0.985       0.738     0.509
+    3 tumour Lymphoid  3    2 0.313     0.658       0.738     0.303
+    4 tumour Lymphoid  3    0 0.452     0.875       0.730     0.079
+    4 tumour Lymphoid  3    1 0.254     0.662       0.730     0.330
+    4 tumour Lymphoid  3    2 0.294     0.547       0.730     0.279
+    5 stroma Lymphoid  3    0 0.443     1.663       1.553     0.015
+    5 stroma Lymphoid  3    1 0.367     1.274       1.553     0.141
+    5 stroma Lymphoid  3    2 0.191     1.895       1.553     0.413
+    6 stroma Lymphoid  3    0 0.350     1.365       1.096     0.026
+    6 stroma Lymphoid  3    1 0.396     0.748       1.096     0.230
+    6 stroma Lymphoid  3    2 0.254     1.411       1.096     0.547
+    7 stroma Lymphoid  3    0 0.441     1.236       1.457     0.280
+    7 stroma Lymphoid  3    1 0.333     1.194       1.457     0.078
+    7 stroma Lymphoid  3    2 0.225     2.261       1.457     0.513
+    8 stroma Lymphoid  2    0 0.794     0.706       0.738     0.011
+    8 stroma Lymphoid  2    1 0.206     0.820       0.738     0.257
+    9 stroma Lymphoid  2    0 0.585     1.075       1.457     0.162
+    9 stroma Lymphoid  2    1 0.415     1.979       1.457     0.492
+P2 per unita: {0: True, 1: True, 2: False, 3: True, 4: True, 5: True, 6: True, 7: True, 8: False, 9: False}  confermate: 7 su 10
+K>1 per tipo (aree su 10): {'Airway epithelium': 1, 'Alveolar epithelium': 0, 'Blood vessels': 1, 'Fibroblast lineage': 4, 'Hematopoietic stem cells': 0, 'Lymphatic EC': 0, 'Lymphoid': 9, 'Mesothelium': 0, 'Myeloid': 1, 'Smooth muscle': 2, 'Submucosal Gland': 0}
+tissue  type                    
+stroma  Airway epithelium           1.96
+        Alveolar epithelium         1.48
+        Blood vessels               0.71
+        Fibroblast lineage          0.70
+        Hematopoietic stem cells    0.87
+        Lymphatic EC                0.66
+        Lymphoid                    1.26
+        Mesothelium                 0.82
+        Myeloid                     1.11
+        Smooth muscle               0.53
+        Submucosal Gland            0.60
+tumour  Airway epithelium           1.40
+        Alveolar epithelium         1.16
+        Blood vessels               0.51
+        Fibroblast lineage          0.52
+        Hematopoietic stem cells    0.70
+        Lymphatic EC                0.42
+        Lymphoid                    0.72
+        Mesothelium                 0.58
+        Myeloid                     0.73
+        Smooth muscle               0.30

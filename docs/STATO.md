@@ -3,11 +3,11 @@ type: State
 title: "Stato di geo_spatialtrans"
 description: "Memoria fra le sessioni: fase, dati, numeri, bilancio dell'errore, minacce, strade fallite, prossima mossa."
 status: draft
-generated: { by: geo-agent/progetto-master, at: 2026-11-29T14:30:00+01:00 }
+generated: { by: geo-agent/progetto-master, at: 2026-11-29T17:20:00+01:00 }
 ---
 # Fase
 
-Costruzione, budget 5 (G1, Luca «va bene», 2026-11-28), usate 2: C1 avanza, C2 colpo. Sonda chiusa: 9 sessioni; RC e G1 non contano.
+Costruzione, budget 5 (G1), usate 3: C1 avanza, C2 colpo, C3 colpo per lo strumento (guadagno 0,624 contro 2 se non appaiati, circa 0,94) ma pezzo entrato per REGOLA_C3 (differenza appaiata −0,623, intervallo −1,116; −0,131). Allarmi dopo C3: due colpi di fila; TETTO (D 0,200 contro tetto 0,336): cancello G2.
 
 # Dati (polmone 10x, CG000709, 1 blocco FFPE, 1 donatore)
 
@@ -16,41 +16,38 @@ Costruzione, budget 5 (G1, Luca «va bene», 2026-11-28), usate 2: C1 avanza, C2
 
 # Metro (S3c)
 
-`tools/sonda/S3c_D.py`, bootstrap per coppie stratificato, B = 2000, seme 20261123, metodo (ii) f = 1,584. D = radice con segno della media dei 12 q. Pavimento D(B) 3,151, tetto 0,336, soglia 1,336.
+`tools/sonda/S3c_D.py`, bootstrap per coppie stratificato, B = 2000, seme 20261123, metodo (ii) f = 1,584. Pavimento D(B) 3,151, tetto 0,336, soglia 1,336.
 
-# Simulatore di oggi (dopo C2: invariato)
+# Simulatore di oggi (dopo C3)
 
-Ynuc (C1) = banale B + tipi dall'area successiva dello stesso tessuto in H2 (Yalt) + UMI addensati intorno ai nuclei (profilo per anello, `results/costruzione/C1/nuc_profile.json`). Codice: `bin_weight` in `S4_sim_arms.simulate`, `tools/sonda/C1_sim_nuc.py`. D 0,824 (0,155; 1,665), A1 incerta. C2 ha aggiunto `cell_profile` a `simulate` (assente = percorso di prima, G-ONE 10/10 bit per bit).
+Ysub = Ynuc (C1: tipi dall'area successiva di H2, UMI addensati intorno ai nuclei) + sottotipi per tipo largo (miscela di multinomiali, BIC, K ≤ 4, almeno 30 cellule, cellule dell'area sorgente) con profilo e densità di RNA del sottotipo. Codice: `tools/sonda/C3_sim_sub.py` (passo `fit`, parametri in `C3_costr/params/`), argomento `cell_scale` di `S4_sim_arms.simulate` (assente = percorso di prima, G-ONE 10/10). D 0,200 (−0,777; 1,103), se 0,470: A1 regge. Tumore −0,459, stroma 0,540.
 
-# C2 (`docs/costruzione/REGOLA_C2.md`, `results/costruzione/C2/`)
+# C3 (`docs/costruzione/REGOLA_C3.md`, `results/costruzione/C3/`)
 
-- Diagnostica prima della regola (`C2_diag_het.py`): la M-5 approssimata (argmax del quadratino da 8 µm) ordina V, AE, Ynuc come RCTD; il gamma indipendente per gene non la sposta anche con la dispersione del vero; la struttura del profilo (Ycp, Ymix) sì.
-- Ymix (pesi di miscela sui profili dei tipi, da cellule vere dell'area successiva): D 1,650, Ymix − Ynuc +0,827 (−0,163; 1,817): colpo. I singoletti di RCTD crollano (tumore 0,612, stroma 0,610; vero 0,812 e 0,775; 10 aree su 10): una miscela di tipi è un doppietto per RCTD. M-5 stroma 0,754 e M-3 0,573 come previsti.
-- Ycp (profili veri copiati, riferimento): D 0,541; M-5 stroma 0,722, ma singoletti sopra il vero (stroma 0,901).
-- Gm (gamma, dispersione del vero, controprova): D 0,528, Gm − Ynuc −0,296 (−0,633; 0,041), non oltre l'incertezza; singoletti del tumore 0,734 → 0,763 (q 3,04 → 0,64).
-- A5 invariata: Ymix −0,605, Ycp −0,803.
-- Lezione: la previsione senza M-4 era cieca sulla voce decisiva; prima di una corsa, pilota di RCTD su 2 aree.
-- Anomalia spiegata in REGOLA_C2 (pareggi di bin2cell decisi dall'espressione).
+- Diagnostica (`C3_diag_*.py`): stroma M-5, divario 0,291 = composizione 0,038 + accordo per tipo 0,253; linfoidi 0,90 contro 0,42. Densità per quadratino nel vero dipendente dal tipo (epitelio 31-33, muscolo liscio 6-7), uniforme nel simulatore. Profilo linfoide del banale per il 24,6 % immunoglobuline: la somma è dominata dalle plasmacellule.
+- Fattoriale: Ysp (profili) 0,647, Yden (densità) 0,577, Ysub (entrambi) 0,200; da soli non oltre l'incertezza, insieme sì (più della somma). CP-SUB passa di poco (−0,377; −0,699; −0,055).
+- Il BIC divide il linfoide in 9 aree sorgente su 10; gli altri tipi quasi sempre interi. P2 smentita (7/10), P3-P6 confermate.
+- G-REV: 163 quantità, scarto 0.
 
 # Check
 
-`check smoke` = `S3c_smoke.sh` + `S8_to_misura.py` + `S9_to_misura.py` + `C1_to_misura.py` + `C2_to_misura.py` (copiano, non ricalcolano). `check full` da scrivere: deve rifare C1 e A4.
+`check smoke` = `S3c_smoke.sh` + `S8_to_misura.py` + `S9_to_misura.py` + `C1_to_misura.py` + `C2_to_misura.py` + `C3_to_misura.py` (copiano, non ricalcolano). `check full` da scrivere: deve rifare C3 e A4.
 
-# Bilancio dell'errore (Ynuc, quote della somma dei q positivi, 11,35)
+# Bilancio dell'errore (Ysub, quote della somma dei q positivi, 4,00)
 
-1. Stroma M-5: 60 %. Scende solo con struttura dentro la cellula (q: Ycp 1,1, Ymix 1,9; Gm 5,3).
-2. Tumore M-4 (singoletti): 27 %. Simulato 0,734, V 0,812. Sale con Gm e Ycp, crolla con Ymix.
-3. Stroma M-6, tumore M-5: 5 % ciascuna. Tumore M-1: 2 %. Nessuna sessione.
+1. Stroma M-5: 70 % (q 2,81; Ynuc 6,84). Resta l'accordo dei linfoidi (0,52 contro 0,42) e la composizione (fuori perimetro per G1).
+2. Stroma M-4 (singoletti): 19 % (q 0,77; simulato 0,707, vero 0,775). La densità per tipo li abbassa nello stroma (Yden 1,17).
+3. Tumore M-1: 8 %. Tumore M-4: 2 %. Nessuna sessione.
 
-Le due voci grandi rispondono al profilo della cellula in versi legati: va cercata una forma che abbassi M-5 senza abbassare i singoletti.
+Su A1 altro lavoro non si distingue dal tetto. Restano A5 (−0,600, serve −0,2), A4 (3,108, catena U) e A2 (incerta).
 
 # Minacce alla validità
 
-1. Tipi tumorali: LuCA non li risolve (S9).
-2. Il valore di D e la sua voce più grande dipendono dalla catena di misura (S9); in C2 RCTD decide da solo l'esito (M-4).
-3. Con 5 aree per tessuto A1 resta incerta anche sotto la soglia: semi-ampiezza circa 0,75.
-4. Un donatore: tetto fra sezioni seriali.
-5. A5: su X1 si abbina circa un nucleo su cinque; il guadagno in X1 non dipende dalla distribuzione delle letture nella cellula (confermato in C1 e C2).
+1. Adattamento a H2: tutto è tarato su H2 e nel tumore D è sotto il tetto (−0,459 contro 0,321); solo la conferma su dati tenuti da parte lo distingue.
+2. Il guadagno di C3 viene soprattutto dal tumore: nello stroma Ysub − Ynuc ha estremo superiore +0,019 (G-REV).
+3. Criterio dell'esito: strumento non appaiato contro regole appaiate (C1-C3); da decidere a G2.
+4. Un donatore e 5 aree per tessuto; tipi tumorali non risolti da LuCA (S9).
+5. A5: su X1 si abbina circa un nucleo su cinque; il guadagno di A5 non risponde alla distribuzione delle letture (C1, C2, C3).
 
 # Strade fallite
 
@@ -58,16 +55,17 @@ Le due voci grandi rispondono al profilo della cellula in versi legati: va cerca
 - Tetto di S3 su aree non omologhe; A3 su X1; X2 non registrabile; fase per X1.
 - A5 con il coseno grezzo (S8); LuCA come rimedio ai tipi tumorali (S9).
 - Rapporto a due livelli nucleo/resto per M-1 (C1).
-- Miscela dei profili dei tipi come eterogeneità della cellula (C2, Ymix): RCTD la legge come doppietto.
+- Miscela dei profili dei tipi per cellula (C2, Ymix): RCTD la legge come doppietto.
 
 # Prossima mossa
 
-Costruzione 3 (A1), seconda e ultima prova sull'eterogeneità dentro il tipo: bersaglio stroma M-5 senza abbassare i singoletti. Candidati generativi da `results/costruzione/C2/esistente_C2.md` (gamma con dispersione dipendente dalla media e per gene, come Splatter e sctransform, partendo da Gm). Prima una prova pilota di RCTD su 2 aree per candidato, regola scritta prima; si corre solo se l'effetto atteso supera la semi-ampiezza appaiata (circa 0,35 h). Copiare i profili interi (Ycp) resta fuori senza una decisione di Luca.
+Cancello G2 con Luca: (1) quale criterio decide l'ingresso di un pezzo (raccomandato: l'appaiato delle regole); (2) soglia raggiunta sui dati di sviluppo: proseguire con le 2 sessioni di costruzione rimaste su A5 (classifica dei metodi) e sul check completo, poi conferma; oppure conferma subito; oppure chiudere.
 
 # Aperti
 
 - `results/F3.2/sheets/` non tracciato: lasciato com'è.
 - `tools/okf.py check` rosso da SC1.
 - REGOLA_S3c: 1,96 contro z = 1,959964 in f; nessun esito cambia.
+- `C2_D.py`, `C3_D.py`: D_se con F, differenze con f (uguali col metodo ii).
 - `.venv-enact` non ricostruibile da script; modelli CellTypist in `~/.celltypist`.
 - `results/misure.tsv`: la riga S9 registra solo A4.

@@ -1,0 +1,1050 @@
+arm,A,nuc_type,first,share
+AE,stroma,Airway epithelium,Airway epithelium,0.022698969778875276
+AE,stroma,Airway epithelium,Alveolar epithelium,0.10103689744795172
+AE,stroma,Airway epithelium,Blood vessels,0.00033365488655788696
+AE,stroma,Airway epithelium,Fibroblast lineage,0.003772779986635112
+AE,stroma,Airway epithelium,Lymphoid,0.0006011667030614004
+AE,stroma,Airway epithelium,Myeloid,0.0025796037795832076
+AE,stroma,Airway epithelium,Smooth muscle,0.0001774622892635315
+AE,stroma,Airway epithelium,Submucosal Gland,0.0023070097604259094
+AE,stroma,Alveolar epithelium,Alveolar epithelium,0.039906547224600554
+AE,stroma,Alveolar epithelium,Blood vessels,9.004952723998198e-05
+AE,stroma,Alveolar epithelium,Fibroblast lineage,0.000634230359317905
+AE,stroma,Alveolar epithelium,Hematopoietic stem cells,0.00024360535931790498
+AE,stroma,Alveolar epithelium,Lymphatic EC,0.00024360535931790498
+AE,stroma,Alveolar epithelium,Lymphoid,0.00024360535931790498
+AE,stroma,Alveolar epithelium,Myeloid,0.000570724054479964
+AE,stroma,Blood vessels,Airway epithelium,0.0010130613950305764
+AE,stroma,Blood vessels,Alveolar epithelium,0.007071490068433802
+AE,stroma,Blood vessels,Blood vessels,0.039545415531369005
+AE,stroma,Blood vessels,Fibroblast lineage,0.008085617577427488
+AE,stroma,Blood vessels,Lymphatic EC,0.0005997001499250374
+AE,stroma,Blood vessels,Lymphoid,0.0012832099767505225
+AE,stroma,Blood vessels,Myeloid,0.0024403514761771744
+AE,stroma,Blood vessels,Smooth muscle,0.0009340804342804238
+AE,stroma,Fibroblast lineage,Alveolar epithelium,0.010537285591744938
+AE,stroma,Fibroblast lineage,Blood vessels,0.001598028044382266
+AE,stroma,Fibroblast lineage,Fibroblast lineage,0.1628316990748065
+AE,stroma,Fibroblast lineage,Hematopoietic stem cells,0.000634230359317905
+AE,stroma,Fibroblast lineage,Lymphatic EC,0.0012989033672172463
+AE,stroma,Fibroblast lineage,Lymphoid,0.0032797733167820855
+AE,stroma,Fibroblast lineage,Mesothelium,0.0015113406801562155
+AE,stroma,Fibroblast lineage,Myeloid,0.006853366265213596
+AE,stroma,Fibroblast lineage,Smooth muscle,0.0023384922271084993
+AE,stroma,Hematopoietic stem cells,Alveolar epithelium,0.00024360535931790498
+AE,stroma,Hematopoietic stem cells,Fibroblast lineage,0.00024360535931790498
+AE,stroma,Hematopoietic stem cells,Lymphoid,0.000390625
+AE,stroma,Hematopoietic stem cells,Myeloid,0.00036019810895992794
+AE,stroma,Lymphatic EC,Airway epithelium,0.00042106764858143645
+AE,stroma,Lymphatic EC,Alveolar epithelium,0.000270148581719946
+AE,stroma,Lymphatic EC,Fibroblast lineage,0.002400547736351442
+AE,stroma,Lymphatic EC,Lymphatic EC,0.011698069823568727
+AE,stroma,Lymphatic EC,Myeloid,0.001121441077953715
+AE,stroma,Lymphatic EC,Smooth muscle,9.004952723998198e-05
+AE,stroma,Lymphoid,Airway epithelium,0.000598529937844968
+AE,stroma,Lymphoid,Alveolar epithelium,0.007248103911094464
+AE,stroma,Lymphoid,Blood vessels,0.0054764144203641426
+AE,stroma,Lymphoid,Fibroblast lineage,0.145540723570079
+AE,stroma,Lymphoid,Hematopoietic stem cells,0.0009230118677905945
+AE,stroma,Lymphoid,Lymphatic EC,0.006396354641580065
+AE,stroma,Lymphoid,Lymphoid,0.18072741166235257
+AE,stroma,Lymphoid,Mesothelium,0.0007209177235439552
+AE,stroma,Lymphoid,Myeloid,0.030171649651085812
+AE,stroma,Lymphoid,Smooth muscle,0.001645840958753483
+AE,stroma,Lymphoid,Submucosal Gland,0.0001774622892635315
+AE,stroma,Mesothelium,Airway epithelium,0.0001774622892635315
+AE,stroma,Mesothelium,Alveolar epithelium,0.00042370441379786897
+AE,stroma,Mesothelium,Lymphoid,0.00033365488655788696
+AE,stroma,Mesothelium,Mesothelium,0.000634230359317905
+AE,stroma,Mesothelium,Myeloid,0.0006335049615204056
+AE,stroma,Myeloid,Alveolar epithelium,0.00024360535931790498
+AE,stroma,Myeloid,Fibroblast lineage,0.0012942785432403518
+AE,stroma,Myeloid,Hematopoietic stem cells,0.000390625
+AE,stroma,Myeloid,Lymphatic EC,0.0002998500749625187
+AE,stroma,Myeloid,Myeloid,0.04605710811533401
+AE,stroma,Smooth muscle,Alveolar epithelium,0.00038989960220250073
+AE,stroma,Smooth muscle,Blood vessels,0.0013136368677905946
+AE,stroma,Smooth muscle,Fibroblast lineage,0.006858824693412249
+AE,stroma,Smooth muscle,Lymphatic EC,0.0004773123642260502
+AE,stroma,Smooth muscle,Lymphoid,0.0008116926485814364
+AE,stroma,Smooth muscle,Mesothelium,0.0006904750749625188
+AE,stroma,Smooth muscle,Myeloid,9.004952723998198e-05
+AE,stroma,Smooth muscle,Smooth muscle,0.11400849979238518
+AE,stroma,Submucosal Gland,Submucosal Gland,0.000709849157054126
+AE,tumour,Airway epithelium,Airway epithelium,0.017327718859667638
+AE,tumour,Airway epithelium,Alveolar epithelium,0.45993072858183337
+AE,tumour,Airway epithelium,Blood vessels,0.0003387067339862522
+AE,tumour,Airway epithelium,Fibroblast lineage,0.006693631905911268
+AE,tumour,Airway epithelium,Hematopoietic stem cells,0.0005169509573568311
+AE,tumour,Airway epithelium,Lymphatic EC,0.0002352941176470588
+AE,tumour,Airway epithelium,Lymphoid,0.002208052964167929
+AE,tumour,Airway epithelium,Mesothelium,0.0006587831404385933
+AE,tumour,Airway epithelium,Myeloid,0.010373667501736909
+AE,tumour,Airway epithelium,Smooth muscle,0.0002352941176470588
+AE,tumour,Airway epithelium,Submucosal Gland,0.0005998141662497319
+AE,tumour,Alveolar epithelium,Airway epithelium,0.00015220700152207
+AE,tumour,Alveolar epithelium,Alveolar epithelium,0.08820963972068359
+AE,tumour,Alveolar epithelium,Fibroblast lineage,0.00023286245452689563
+AE,tumour,Alveolar epithelium,Hematopoietic stem cells,0.00012944983818770226
+AE,tumour,Alveolar epithelium,Myeloid,0.0011656716331285755
+AE,tumour,Blood vessels,Airway epithelium,0.0002352941176470588
+AE,tumour,Blood vessels,Alveolar epithelium,0.011375842410596703
+AE,tumour,Blood vessels,Blood vessels,0.016668309807607237
+AE,tumour,Blood vessels,Fibroblast lineage,0.006461016792291914
+AE,tumour,Blood vessels,Hematopoietic stem cells,0.0002352941176470588
+AE,tumour,Blood vessels,Lymphoid,0.0014249954461703909
+AE,tumour,Blood vessels,Mesothelium,0.0002352941176470588
+AE,tumour,Blood vessels,Myeloid,0.0033789000579252616
+AE,tumour,Blood vessels,Smooth muscle,0.0008452828729027756
+AE,tumour,Fibroblast lineage,Airway epithelium,0.00012944983818770226
+AE,tumour,Fibroblast lineage,Alveolar epithelium,0.009373031655503287
+AE,tumour,Fibroblast lineage,Blood vessels,0.0005715691885131479
+AE,tumour,Fibroblast lineage,Fibroblast lineage,0.0685626550575181
+AE,tumour,Fibroblast lineage,Hematopoietic stem cells,0.0002352941176470588
+AE,tumour,Fibroblast lineage,Lymphatic EC,0.0001215066828675577
+AE,tumour,Fibroblast lineage,Lymphoid,0.0014744379973129225
+AE,tumour,Fibroblast lineage,Mesothelium,0.0005896632550415121
+AE,tumour,Fibroblast lineage,Myeloid,0.0014187474635305398
+AE,tumour,Fibroblast lineage,Smooth muscle,0.0005405565160851767
+AE,tumour,Hematopoietic stem cells,Airway epithelium,0.0002352941176470588
+AE,tumour,Hematopoietic stem cells,Alveolar epithelium,0.001141753720626771
+AE,tumour,Hematopoietic stem cells,Fibroblast lineage,0.00012944983818770226
+AE,tumour,Hematopoietic stem cells,Lymphoid,0.0003387067339862522
+AE,tumour,Hematopoietic stem cells,Myeloid,0.0005455319666646389
+AE,tumour,Lymphatic EC,Alveolar epithelium,0.0008485629314169167
+AE,tumour,Lymphatic EC,Blood vessels,0.0001215066828675577
+AE,tumour,Lymphatic EC,Fibroblast lineage,0.0002352941176470588
+AE,tumour,Lymphatic EC,Lymphatic EC,0.0005920949181616753
+AE,tumour,Lymphatic EC,Lymphoid,0.00012944983818770226
+AE,tumour,Lymphatic EC,Myeloid,0.0017968341619313186
+AE,tumour,Lymphoid,Airway epithelium,0.0001215066828675577
+AE,tumour,Lymphoid,Alveolar epithelium,0.008376476663459944
+AE,tumour,Lymphoid,Blood vessels,0.0017272901398678263
+AE,tumour,Lymphoid,Fibroblast lineage,0.026058133625788137
+AE,tumour,Lymphoid,Lymphatic EC,0.00012944983818770226
+AE,tumour,Lymphoid,Lymphoid,0.035677887940652395
+AE,tumour,Lymphoid,Mesothelium,0.0005293333022508911
+AE,tumour,Lymphoid,Myeloid,0.007419637667402351
+AE,tumour,Lymphoid,Smooth muscle,0.0013427551073317177
+AE,tumour,Mesothelium,Airway epithelium,0.0002352941176470588
+AE,tumour,Mesothelium,Alveolar epithelium,0.0006670386495321966
+AE,tumour,Mesothelium,Fibroblast lineage,0.0011248204032658434
+AE,tumour,Mesothelium,Myeloid,0.0010909518089901422
+AE,tumour,Myeloid,Airway epithelium,0.0002352941176470588
+AE,tumour,Myeloid,Alveolar epithelium,0.002063229179162692
+AE,tumour,Myeloid,Fibroblast lineage,0.0008192456510542666
+AE,tumour,Myeloid,Lymphoid,0.0004705882352941176
+AE,tumour,Myeloid,Myeloid,0.17444344875199927
+AE,tumour,Myeloid,Smooth muscle,0.0002816568397097723
+AE,tumour,Myeloid,Submucosal Gland,0.0002352941176470588
+AE,tumour,Smooth muscle,Alveolar epithelium,0.0011318030388528743
+AE,tumour,Smooth muscle,Blood vessels,0.0003590322342004568
+AE,tumour,Smooth muscle,Fibroblast lineage,0.0031062570580540376
+AE,tumour,Smooth muscle,Lymphoid,0.00048625063870231876
+AE,tumour,Smooth muscle,Myeloid,0.0004909137355083223
+AE,tumour,Smooth muscle,Smooth muscle,0.012376316220265365
+Gm,stroma,Airway epithelium,Airway epithelium,0.02855278823977181
+Gm,stroma,Airway epithelium,Alveolar epithelium,0.07218090395765939
+Gm,stroma,Airway epithelium,Blood vessels,0.0005046257359125315
+Gm,stroma,Airway epithelium,Fibroblast lineage,0.0011625081768059059
+Gm,stroma,Airway epithelium,Lymphoid,0.0001682085786375105
+Gm,stroma,Airway epithelium,Myeloid,0.00015220700152207
+Gm,stroma,Airway epithelium,Submucosal Gland,0.0004736722851404234
+Gm,stroma,Alveolar epithelium,Alveolar epithelium,0.038442088506427836
+Gm,stroma,Alveolar epithelium,Blood vessels,0.0001682085786375105
+Gm,stroma,Alveolar epithelium,Fibroblast lineage,0.000336417157275021
+Gm,stroma,Alveolar epithelium,Lymphoid,0.0001682085786375105
+Gm,stroma,Alveolar epithelium,Myeloid,0.00015220700152207
+Gm,stroma,Blood vessels,Alveolar epithelium,0.000813469682094017
+Gm,stroma,Blood vessels,Blood vessels,0.08718136144962044
+Gm,stroma,Blood vessels,Fibroblast lineage,0.008623563221284422
+Gm,stroma,Blood vessels,Lymphatic EC,0.0007578067036298931
+Gm,stroma,Blood vessels,Lymphoid,0.00014792899408284024
+Gm,stroma,Blood vessels,Myeloid,0.00030546370650291293
+Gm,stroma,Blood vessels,Smooth muscle,0.00032049154800863836
+Gm,stroma,Fibroblast lineage,Alveolar epithelium,0.00047262258168165056
+Gm,stroma,Fibroblast lineage,Blood vessels,0.0006045499986490502
+Gm,stroma,Fibroblast lineage,Fibroblast lineage,0.23614349544865734
+Gm,stroma,Fibroblast lineage,Lymphatic EC,0.00014792899408284024
+Gm,stroma,Fibroblast lineage,Lymphoid,0.0007727585772865608
+Gm,stroma,Fibroblast lineage,Mesothelium,0.00030118569906368317
+Gm,stroma,Fibroblast lineage,Myeloid,0.0006119955608860312
+Gm,stroma,Fibroblast lineage,Smooth muscle,0.0004544424040445261
+Gm,stroma,Hematopoietic stem cells,Alveolar epithelium,0.00015220700152207
+Gm,stroma,Lymphatic EC,Fibroblast lineage,0.00032041558015958053
+Gm,stroma,Lymphatic EC,Lymphatic EC,0.011588085008141853
+Gm,stroma,Lymphoid,Blood vessels,0.0006269289901212663
+Gm,stroma,Lymphoid,Fibroblast lineage,0.061746329799988266
+Gm,stroma,Lymphoid,Lymphatic EC,0.000464066566803191
+Gm,stroma,Lymphoid,Lymphoid,0.17154673732618542
+Gm,stroma,Lymphoid,Myeloid,0.00044806498968775045
+Gm,stroma,Lymphoid,Smooth muscle,0.0001725625539257981
+Gm,stroma,Mesothelium,Alveolar epithelium,0.0017309896986656668
+Gm,stroma,Mesothelium,Fibroblast lineage,0.00015220700152207
+Gm,stroma,Mesothelium,Mesothelium,0.00032041558015958053
+Gm,stroma,Mesothelium,Myeloid,0.00015220700152207
+Gm,stroma,Mesothelium,Smooth muscle,0.00015220700152207
+Gm,stroma,Myeloid,Fibroblast lineage,0.00015220700152207
+Gm,stroma,Myeloid,Myeloid,0.05206263708110357
+Gm,stroma,Myeloid,Smooth muscle,0.0001725625539257981
+Gm,stroma,Smooth muscle,Fibroblast lineage,0.0025498023103240385
+Gm,stroma,Smooth muscle,Lymphoid,0.0001725625539257981
+Gm,stroma,Smooth muscle,Myeloid,0.0001725625539257981
+Gm,stroma,Smooth muscle,Smooth muscle,0.21486987677284103
+Gm,stroma,Submucosal Gland,Submucosal Gland,0.0001532567049808429
+Gm,tumour,Airway epithelium,Airway epithelium,0.025393070547718322
+Gm,tumour,Airway epithelium,Alveolar epithelium,0.3514667887774716
+Gm,tumour,Airway epithelium,Blood vessels,0.0002679212727785795
+Gm,tumour,Airway epithelium,Fibroblast lineage,0.0012043869306732028
+Gm,tumour,Airway epithelium,Hematopoietic stem cells,0.0001335113484646195
+Gm,tumour,Airway epithelium,Lymphoid,0.000267022696929239
+Gm,tumour,Airway epithelium,Mesothelium,0.0005339563269148725
+Gm,tumour,Airway epithelium,Myeloid,0.0036048194024009663
+Gm,tumour,Alveolar epithelium,Airway epithelium,0.0004005340453938585
+Gm,tumour,Alveolar epithelium,Alveolar epithelium,0.09598617645822112
+Gm,tumour,Alveolar epithelium,Blood vessels,0.00013245033112582781
+Gm,tumour,Alveolar epithelium,Fibroblast lineage,0.00026490066225165563
+Gm,tumour,Alveolar epithelium,Lymphoid,0.0001335113484646195
+Gm,tumour,Alveolar epithelium,Myeloid,0.0005327171756888699
+Gm,tumour,Blood vessels,Alveolar epithelium,0.006646076362840825
+Gm,tumour,Blood vessels,Blood vessels,0.057625627749209374
+Gm,tumour,Blood vessels,Fibroblast lineage,0.006650320432195991
+Gm,tumour,Blood vessels,Lymphatic EC,0.0005317452252936837
+Gm,tumour,Blood vessels,Lymphoid,0.0005319233591808946
+Gm,tumour,Blood vessels,Myeloid,0.0010646719196652841
+Gm,tumour,Blood vessels,Smooth muscle,0.0005298013245033113
+Gm,tumour,Fibroblast lineage,Alveolar epithelium,0.0005349596621055785
+Gm,tumour,Fibroblast lineage,Blood vessels,0.00013245033112582781
+Gm,tumour,Fibroblast lineage,Fibroblast lineage,0.11651838724011845
+Gm,tumour,Fibroblast lineage,Mesothelium,0.00013245033112582781
+Gm,tumour,Fibroblast lineage,Myeloid,0.0001335113484646195
+Gm,tumour,Hematopoietic stem cells,Alveolar epithelium,0.00026694932238339336
+Gm,tumour,Hematopoietic stem cells,Hematopoietic stem cells,0.00026694932238339336
+Gm,tumour,Hematopoietic stem cells,Lymphoid,0.00013245033112582781
+Gm,tumour,Hematopoietic stem cells,Myeloid,0.0008009213416960258
+Gm,tumour,Lymphatic EC,Alveolar epithelium,0.002392253523598572
+Gm,tumour,Lymphatic EC,Blood vessels,0.00013245033112582781
+Gm,tumour,Lymphatic EC,Fibroblast lineage,0.0005329110019738406
+Gm,tumour,Lymphatic EC,Lymphatic EC,0.0037167568348568506
+Gm,tumour,Lymphatic EC,Lymphoid,0.0001335113484646195
+Gm,tumour,Lymphatic EC,Mesothelium,0.00013245033112582781
+Gm,tumour,Lymphatic EC,Myeloid,0.0007987836146206824
+Gm,tumour,Lymphoid,Alveolar epithelium,0.00040037160390440734
+Gm,tumour,Lymphoid,Fibroblast lineage,0.026832592282649014
+Gm,tumour,Lymphoid,Lymphoid,0.0596634707752399
+Gm,tumour,Lymphoid,Myeloid,0.0004004606708480129
+Gm,tumour,Lymphoid,Smooth muscle,0.000133422281521014
+Gm,tumour,Mesothelium,Alveolar epithelium,0.001326551971390016
+Gm,tumour,Mesothelium,Fibroblast lineage,0.0008009947162418713
+Gm,tumour,Mesothelium,Mesothelium,0.00026490066225165563
+Gm,tumour,Mesothelium,Myeloid,0.00039841201071627515
+Gm,tumour,Mesothelium,Smooth muscle,0.0001335113484646195
+Gm,tumour,Myeloid,Alveolar epithelium,0.00013245033112582781
+Gm,tumour,Myeloid,Fibroblast lineage,0.00013245033112582781
+Gm,tumour,Myeloid,Myeloid,0.18495826698083423
+Gm,tumour,Smooth muscle,Alveolar epithelium,0.000267022696929239
+Gm,tumour,Smooth muscle,Blood vessels,0.000133422281521014
+Gm,tumour,Smooth muscle,Fibroblast lineage,0.0008006227560696895
+Gm,tumour,Smooth muscle,Lymphoid,0.0001335113484646195
+Gm,tumour,Smooth muscle,Smooth muscle,0.04242748503702086
+V,stroma,Airway epithelium,Airway epithelium,0.021703111775051943
+V,stroma,Airway epithelium,Alveolar epithelium,0.10933757786303946
+V,stroma,Airway epithelium,Blood vessels,0.00022471910112359551
+V,stroma,Airway epithelium,Fibroblast lineage,0.005495268751068427
+V,stroma,Airway epithelium,Lymphoid,0.000580274656679151
+V,stroma,Airway epithelium,Myeloid,0.0027385199240986717
+V,stroma,Airway epithelium,Smooth muscle,8.888888888888889e-05
+V,stroma,Airway epithelium,Submucosal Gland,0.0025706940874035992
+V,stroma,Alveolar epithelium,Alveolar epithelium,0.03067697009007566
+V,stroma,Alveolar epithelium,Blood vessels,0.00044943820224719103
+V,stroma,Alveolar epithelium,Fibroblast lineage,0.0014331705861032342
+V,stroma,Alveolar epithelium,Myeloid,0.00035555555555555557
+V,stroma,Alveolar epithelium,Smooth muscle,0.00022471910112359551
+V,stroma,Blood vessels,Airway epithelium,0.0005674783127774087
+V,stroma,Blood vessels,Alveolar epithelium,0.006740111764632195
+V,stroma,Blood vessels,Blood vessels,0.039974717512731184
+V,stroma,Blood vessels,Fibroblast lineage,0.00852270042457744
+V,stroma,Blood vessels,Lymphatic EC,0.0010702560103212889
+V,stroma,Blood vessels,Lymphoid,0.0010422720149833927
+V,stroma,Blood vessels,Myeloid,0.0020122472066621743
+V,stroma,Blood vessels,Smooth muscle,0.001752037788861802
+V,stroma,Fibroblast lineage,Airway epithelium,0.0003427592116538132
+V,stroma,Fibroblast lineage,Alveolar epithelium,0.010276709992179828
+V,stroma,Fibroblast lineage,Blood vessels,0.0031993080491969027
+V,stroma,Fibroblast lineage,Fibroblast lineage,0.16939275866405348
+V,stroma,Fibroblast lineage,Hematopoietic stem cells,0.0004595640438672524
+V,stroma,Fibroblast lineage,Lymphatic EC,0.0024945270580233173
+V,stroma,Fibroblast lineage,Lymphoid,0.002357608868584323
+V,stroma,Fibroblast lineage,Mesothelium,0.0008289448436134149
+V,stroma,Fibroblast lineage,Myeloid,0.006257381594288401
+V,stroma,Fibroblast lineage,Smooth muscle,0.0025402022932355787
+V,stroma,Hematopoietic stem cells,Alveolar epithelium,0.0005572844191440017
+V,stroma,Hematopoietic stem cells,Fibroblast lineage,0.00022471910112359551
+V,stroma,Hematopoietic stem cells,Hematopoietic stem cells,0.0002881844380403458
+V,stroma,Hematopoietic stem cells,Myeloid,0.0004913857677902621
+V,stroma,Lymphatic EC,Blood vessels,0.0001713796058269066
+V,stroma,Lymphatic EC,Fibroblast lineage,0.002153062201601705
+V,stroma,Lymphatic EC,Lymphatic EC,0.011595444912644227
+V,stroma,Lymphatic EC,Mesothelium,0.00022471910112359551
+V,stroma,Lymphatic EC,Myeloid,0.0002881844380403458
+V,stroma,Lymphoid,Airway epithelium,0.000856898029134533
+V,stroma,Lymphoid,Alveolar epithelium,0.006730056197013357
+V,stroma,Lymphoid,Blood vessels,0.007999156883189352
+V,stroma,Lymphoid,Fibroblast lineage,0.15586786057120863
+V,stroma,Lymphoid,Hematopoietic stem cells,0.0016846075944311693
+V,stroma,Lymphoid,Lymphatic EC,0.00871379317046475
+V,stroma,Lymphoid,Lymphoid,0.1583850035883455
+V,stroma,Lymphoid,Mesothelium,0.0005763688760806916
+V,stroma,Lymphoid,Myeloid,0.03286903454733323
+V,stroma,Lymphoid,Smooth muscle,0.0011882280688381608
+V,stroma,Mesothelium,Alveolar epithelium,0.00031360799001248446
+V,stroma,Mesothelium,Fibroblast lineage,0.0012274088129875607
+V,stroma,Mesothelium,Myeloid,0.0005572844191440017
+V,stroma,Myeloid,Airway epithelium,0.00022471910112359551
+V,stroma,Myeloid,Alveolar epithelium,0.0011186017478152308
+V,stroma,Myeloid,Blood vessels,0.0002881844380403458
+V,stroma,Myeloid,Fibroblast lineage,0.0019156568154922906
+V,stroma,Myeloid,Myeloid,0.04227457360224358
+V,stroma,Smooth muscle,Airway epithelium,0.00022471910112359551
+V,stroma,Smooth muscle,Alveolar epithelium,8.888888888888889e-05
+V,stroma,Smooth muscle,Blood vessels,0.0037753716854195566
+V,stroma,Smooth muscle,Fibroblast lineage,0.008005390684014888
+V,stroma,Smooth muscle,Lymphatic EC,0.0003795066413662239
+V,stroma,Smooth muscle,Lymphoid,0.0006373418216450302
+V,stroma,Smooth muscle,Mesothelium,0.0002881844380403458
+V,stroma,Smooth muscle,Myeloid,0.00255395948541284
+V,stroma,Smooth muscle,Smooth muscle,0.10869383655001848
+V,stroma,Submucosal Gland,Submucosal Gland,0.000856898029134533
+V,tumour,Airway epithelium,Airway epithelium,0.020305676192541356
+V,tumour,Airway epithelium,Alveolar epithelium,0.4613699936365947
+V,tumour,Airway epithelium,Blood vessels,0.0006248646795840507
+V,tumour,Airway epithelium,Fibroblast lineage,0.010523922831049876
+V,tumour,Airway epithelium,Lymphoid,0.0020141627544563983
+V,tumour,Airway epithelium,Mesothelium,0.0006931590233629963
+V,tumour,Airway epithelium,Myeloid,0.01568432975509854
+V,tumour,Airway epithelium,Smooth muscle,0.00025174441425408425
+V,tumour,Alveolar epithelium,Alveolar epithelium,0.0767799038523557
+V,tumour,Alveolar epithelium,Blood vessels,0.00015037593984962408
+V,tumour,Alveolar epithelium,Fibroblast lineage,0.0008086162004369002
+V,tumour,Alveolar epithelium,Lymphoid,0.00015037593984962408
+V,tumour,Alveolar epithelium,Myeloid,0.002666069443383187
+V,tumour,Blood vessels,Alveolar epithelium,0.01217843339789805
+V,tumour,Blood vessels,Blood vessels,0.018413660209905237
+V,tumour,Blood vessels,Fibroblast lineage,0.00670029003866973
+V,tumour,Blood vessels,Hematopoietic stem cells,0.00022371364653243848
+V,tumour,Blood vessels,Lymphoid,0.0006508847402114376
+V,tumour,Blood vessels,Mesothelium,0.00022371364653243848
+V,tumour,Blood vessels,Myeloid,0.003631549968090668
+V,tumour,Blood vessels,Smooth muscle,0.00038706233038216843
+V,tumour,Fibroblast lineage,Alveolar epithelium,0.011340239892168166
+V,tumour,Fibroblast lineage,Blood vessels,0.0014987425679902865
+V,tumour,Fibroblast lineage,Fibroblast lineage,0.06792391079369174
+V,tumour,Fibroblast lineage,Lymphoid,0.0022067107923603667
+V,tumour,Fibroblast lineage,Myeloid,0.0022842441633189802
+V,tumour,Fibroblast lineage,Smooth muscle,0.00047448873973442667
+V,tumour,Hematopoietic stem cells,Alveolar epithelium,0.0004190950749655203
+V,tumour,Hematopoietic stem cells,Myeloid,0.0008789212513101047
+V,tumour,Hematopoietic stem cells,Smooth muscle,0.00022371364653243848
+V,tumour,Hematopoietic stem cells,Submucosal Gland,0.00022371364653243848
+V,tumour,Lymphatic EC,Alveolar epithelium,0.0008285709494450673
+V,tumour,Lymphatic EC,Blood vessels,0.00022371364653243848
+V,tumour,Lymphatic EC,Fibroblast lineage,0.0003511021815642856
+V,tumour,Lymphatic EC,Lymphatic EC,0.0006931590233629963
+V,tumour,Lymphatic EC,Myeloid,0.0008295928981604184
+V,tumour,Lymphoid,Alveolar epithelium,0.007761212403735793
+V,tumour,Lymphoid,Blood vessels,0.0019591426050552694
+V,tumour,Lymphoid,Fibroblast lineage,0.029213277561318873
+V,tumour,Lymphoid,Lymphatic EC,0.0003821656050955414
+V,tumour,Lymphoid,Lymphoid,0.03456750540812032
+V,tumour,Lymphoid,Mesothelium,0.0002777644748814712
+V,tumour,Lymphoid,Myeloid,0.005116000543289206
+V,tumour,Lymphoid,Smooth muscle,0.0004190950749655203
+V,tumour,Mesothelium,Alveolar epithelium,0.0012129741393854033
+V,tumour,Mesothelium,Fibroblast lineage,0.0006028465958183699
+V,tumour,Mesothelium,Mesothelium,0.00022371364653243848
+V,tumour,Mesothelium,Myeloid,0.001013197781396026
+V,tumour,Myeloid,Airway epithelium,0.0005657704883311491
+V,tumour,Myeloid,Alveolar epithelium,0.0034325135457657424
+V,tumour,Myeloid,Blood vessels,0.00044342531620317086
+V,tumour,Myeloid,Fibroblast lineage,0.00044846867910703974
+V,tumour,Myeloid,Lymphatic EC,0.00022371364653243848
+V,tumour,Myeloid,Lymphoid,0.0006711409395973154
+V,tumour,Myeloid,Myeloid,0.16986483468991392
+V,tumour,Myeloid,Smooth muscle,0.00015037593984962408
+V,tumour,Smooth muscle,Alveolar epithelium,0.0008344896234470454
+V,tumour,Smooth muscle,Blood vessels,0.00020273694880892042
+V,tumour,Smooth muscle,Fibroblast lineage,0.0018595579599945324
+V,tumour,Smooth muscle,Lymphatic EC,0.00015037593984962408
+V,tumour,Smooth muscle,Lymphoid,0.0005487957674693371
+V,tumour,Smooth muscle,Myeloid,0.00026871913511589623
+V,tumour,Smooth muscle,Smooth muscle,0.012753763631711105
+Ycp,stroma,Airway epithelium,Airway epithelium,0.016830799313829997
+Ycp,stroma,Airway epithelium,Alveolar epithelium,0.0622505379718141
+Ycp,stroma,Airway epithelium,Blood vessels,0.0006998404102242106
+Ycp,stroma,Airway epithelium,Fibroblast lineage,0.0034985244640237515
+Ycp,stroma,Airway epithelium,Lymphoid,0.0003414174711561102
+Ycp,stroma,Airway epithelium,Mesothelium,0.0006998404102242106
+Ycp,stroma,Airway epithelium,Myeloid,0.0025107445790557748
+Ycp,stroma,Airway epithelium,Submucosal Gland,0.0024671009601548804
+Ycp,stroma,Alveolar epithelium,Airway epithelium,0.0005206289406901604
+Ycp,stroma,Alveolar epithelium,Alveolar epithelium,0.05111857158128541
+Ycp,stroma,Alveolar epithelium,Fibroblast lineage,0.0010416867127647903
+Ycp,stroma,Alveolar epithelium,Lymphoid,0.0001597444089456869
+Ycp,stroma,Alveolar epithelium,Mesothelium,0.00017921146953405018
+Ycp,stroma,Alveolar epithelium,Myeloid,0.0016363782106335954
+Ycp,stroma,Blood vessels,Airway epithelium,0.00032441200324412003
+Ycp,stroma,Blood vessels,Alveolar epithelium,0.0078925733293394
+Ycp,stroma,Blood vessels,Blood vessels,0.06067899901272469
+Ycp,stroma,Blood vessels,Fibroblast lineage,0.0107844963733452
+Ycp,stroma,Blood vessels,Hematopoietic stem cells,0.0003154574132492113
+Ycp,stroma,Blood vessels,Lymphatic EC,0.0008161734029957166
+Ycp,stroma,Blood vessels,Lymphoid,0.004091160125710444
+Ycp,stroma,Blood vessels,Mesothelium,0.00015772870662460566
+Ycp,stroma,Blood vessels,Myeloid,0.003494452520007385
+Ycp,stroma,Blood vessels,Smooth muscle,0.002991720827939799
+Ycp,stroma,Fibroblast lineage,Airway epithelium,0.00017921146953405018
+Ycp,stroma,Fibroblast lineage,Alveolar epithelium,0.0042721786757137755
+Ycp,stroma,Fibroblast lineage,Blood vessels,0.0023934724006090167
+Ycp,stroma,Fibroblast lineage,Fibroblast lineage,0.2060471586241877
+Ycp,stroma,Fibroblast lineage,Hematopoietic stem cells,0.0004964528883623335
+Ycp,stroma,Fibroblast lineage,Lymphatic EC,0.0008392084747422238
+Ycp,stroma,Fibroblast lineage,Lymphoid,0.0052512062329328835
+Ycp,stroma,Fibroblast lineage,Mesothelium,0.0005394184141812225
+Ycp,stroma,Fibroblast lineage,Myeloid,0.0067360474691613974
+Ycp,stroma,Fibroblast lineage,Smooth muscle,0.003280106193038857
+Ycp,stroma,Hematopoietic stem cells,Alveolar epithelium,0.00036020694464717235
+Ycp,stroma,Hematopoietic stem cells,Fibroblast lineage,0.0005036234727781702
+Ycp,stroma,Hematopoietic stem cells,Hematopoietic stem cells,0.00016220600162206002
+Ycp,stroma,Hematopoietic stem cells,Lymphoid,0.00017921146953405018
+Ycp,stroma,Hematopoietic stem cells,Myeloid,0.0003407398840588091
+Ycp,stroma,Lymphatic EC,Airway epithelium,0.00016220600162206002
+Ycp,stroma,Lymphatic EC,Alveolar epithelium,0.0007186298837152728
+Ycp,stroma,Lymphatic EC,Blood vessels,0.0005199513535928593
+Ycp,stroma,Lymphatic EC,Fibroblast lineage,0.0019695011757633715
+Ycp,stroma,Lymphatic EC,Lymphatic EC,0.00830440340263386
+Ycp,stroma,Lymphatic EC,Lymphoid,0.000502945885680869
+Ycp,stroma,Lymphatic EC,Mesothelium,0.00015772870662460566
+Ycp,stroma,Lymphatic EC,Myeloid,0.002275124149674334
+Ycp,stroma,Lymphatic EC,Smooth muscle,0.00015772870662460566
+Ycp,stroma,Lymphoid,Airway epithelium,0.00032441200324412003
+Ycp,stroma,Lymphoid,Alveolar epithelium,0.002194800291919163
+Ycp,stroma,Lymphoid,Blood vessels,0.0040452802512694255
+Ycp,stroma,Lymphoid,Fibroblast lineage,0.09694185682733765
+Ycp,stroma,Lymphoid,Lymphatic EC,0.0028570258992327196
+Ycp,stroma,Lymphoid,Lymphoid,0.12284912858254886
+Ycp,stroma,Lymphoid,Mesothelium,0.0006606745923054748
+Ycp,stroma,Lymphoid,Myeloid,0.010006133575428884
+Ycp,stroma,Lymphoid,Smooth muscle,0.0024180768401634092
+Ycp,stroma,Lymphoid,Submucosal Gland,0.00017921146953405018
+Ycp,stroma,Mesothelium,Alveolar epithelium,0.0011589289893756069
+Ycp,stroma,Mesothelium,Fibroblast lineage,0.0008745745847608064
+Ycp,stroma,Mesothelium,Lymphoid,0.00017921146953405018
+Ycp,stroma,Mesothelium,Mesothelium,0.0003407398840588091
+Ycp,stroma,Mesothelium,Myeloid,0.000500484293004496
+Ycp,stroma,Mesothelium,Smooth muscle,0.0001597444089456869
+Ycp,stroma,Myeloid,Alveolar epithelium,0.0005394184141812225
+Ycp,stroma,Myeloid,Blood vessels,0.00018099547511312217
+Ycp,stroma,Myeloid,Fibroblast lineage,0.00035842293906810036
+Ycp,stroma,Myeloid,Myeloid,0.05082666881773236
+Ycp,stroma,Myeloid,Smooth muscle,0.0003407398840588091
+Ycp,stroma,Smooth muscle,Airway epithelium,0.0001597444089456869
+Ycp,stroma,Smooth muscle,Alveolar epithelium,0.0006389776357827476
+Ycp,stroma,Smooth muscle,Blood vessels,0.0026847546112014776
+Ycp,stroma,Smooth muscle,Fibroblast lineage,0.00850780281721825
+Ycp,stroma,Smooth muscle,Lymphatic EC,0.0008351770701000613
+Ycp,stroma,Smooth muscle,Lymphoid,0.001356037707532231
+Ycp,stroma,Smooth muscle,Mesothelium,0.00015772870662460566
+Ycp,stroma,Smooth muscle,Myeloid,0.0012204347888148223
+Ycp,stroma,Smooth muscle,Smooth muscle,0.20432753225716635
+Ycp,stroma,Submucosal Gland,Submucosal Gland,0.00032441200324412003
+Ycp,tumour,Airway epithelium,Airway epithelium,0.02498055821154658
+Ycp,tumour,Airway epithelium,Alveolar epithelium,0.31801847164414715
+Ycp,tumour,Airway epithelium,Fibroblast lineage,0.0048152064734078865
+Ycp,tumour,Airway epithelium,Hematopoietic stem cells,0.0005776615803086483
+Ycp,tumour,Airway epithelium,Lymphatic EC,0.0010057257536492388
+Ycp,tumour,Airway epithelium,Lymphoid,0.0011574992627235328
+Ycp,tumour,Airway epithelium,Mesothelium,0.0013131552998441
+Ycp,tumour,Airway epithelium,Myeloid,0.010961190523902787
+Ycp,tumour,Airway epithelium,Smooth muscle,0.00028499064493849816
+Ycp,tumour,Airway epithelium,Submucosal Gland,0.00014814814814814815
+Ycp,tumour,Alveolar epithelium,Airway epithelium,0.000136332651670075
+Ycp,tumour,Alveolar epithelium,Alveolar epithelium,0.10009720196000238
+Ycp,tumour,Alveolar epithelium,Blood vessels,0.00014814814814814815
+Ycp,tumour,Alveolar epithelium,Fibroblast lineage,0.0007263195735770715
+Ycp,tumour,Alveolar epithelium,Mesothelium,0.00014814814814814815
+Ycp,tumour,Alveolar epithelium,Myeloid,0.0030115854368239613
+Ycp,tumour,Blood vessels,Airway epithelium,0.00027266530334015
+Ycp,tumour,Blood vessels,Alveolar epithelium,0.016562170985914434
+Ycp,tumour,Blood vessels,Blood vessels,0.03914249898248565
+Ycp,tumour,Blood vessels,Fibroblast lineage,0.011251023875837318
+Ycp,tumour,Blood vessels,Hematopoietic stem cells,0.00014814814814814815
+Ycp,tumour,Blood vessels,Lymphoid,0.00042669968018157437
+Ycp,tumour,Blood vessels,Mesothelium,0.000136332651670075
+Ycp,tumour,Blood vessels,Myeloid,0.005830290138942472
+Ycp,tumour,Blood vessels,Smooth muscle,0.0008333937283331484
+Ycp,tumour,Fibroblast lineage,Alveolar epithelium,0.0071792684057630455
+Ycp,tumour,Fibroblast lineage,Blood vessels,0.0005774891788494152
+Ycp,tumour,Fibroblast lineage,Fibroblast lineage,0.10208466103311815
+Ycp,tumour,Fibroblast lineage,Lymphoid,0.0006939885999487232
+Ycp,tumour,Fibroblast lineage,Myeloid,0.0022973742066791864
+Ycp,tumour,Fibroblast lineage,Smooth muscle,0.0014196259269462865
+Ycp,tumour,Hematopoietic stem cells,Airway epithelium,0.0001392757660167131
+Ycp,tumour,Hematopoietic stem cells,Alveolar epithelium,0.0004280641733405904
+Ycp,tumour,Hematopoietic stem cells,Lymphoid,0.00029006526468455405
+Ycp,tumour,Hematopoietic stem cells,Myeloid,0.002156018891227298
+Ycp,tumour,Lymphatic EC,Airway epithelium,0.0001392757660167131
+Ycp,tumour,Lymphatic EC,Alveolar epithelium,0.001722835501433833
+Ycp,tumour,Lymphatic EC,Blood vessels,0.00014814814814814815
+Ycp,tumour,Lymphatic EC,Fibroblast lineage,0.0012987341326804308
+Ycp,tumour,Lymphatic EC,Lymphatic EC,0.0011492214913732667
+Ycp,tumour,Lymphatic EC,Lymphoid,0.00041850954462964733
+Ycp,tumour,Lymphatic EC,Myeloid,0.0024850757297313025
+Ycp,tumour,Lymphoid,Alveolar epithelium,0.005161930669771291
+Ycp,tumour,Lymphoid,Blood vessels,0.0017382244028738096
+Ycp,tumour,Lymphoid,Fibroblast lineage,0.034398028849072185
+Ycp,tumour,Lymphoid,Hematopoietic stem cells,0.000136332651670075
+Ycp,tumour,Lymphoid,Lymphatic EC,0.00014503263234227703
+Ycp,tumour,Lymphoid,Lymphoid,0.04131552024382612
+Ycp,tumour,Lymphoid,Mesothelium,0.0002843083983589901
+Ycp,tumour,Lymphoid,Myeloid,0.004688700336083729
+Ycp,tumour,Lymphoid,Smooth muscle,0.0009820947606930925
+Ycp,tumour,Mesothelium,Alveolar epithelium,0.0023008345254035235
+Ycp,tumour,Mesothelium,Fibroblast lineage,0.0011131803911578783
+Ycp,tumour,Mesothelium,Myeloid,0.0030436637324521613
+Ycp,tumour,Myeloid,Alveolar epithelium,0.0014073005853479383
+Ycp,tumour,Myeloid,Blood vessels,0.00044444444444444447
+Ycp,tumour,Myeloid,Fibroblast lineage,0.0005730968056828674
+Ycp,tumour,Myeloid,Lymphoid,0.00013995801259622114
+Ycp,tumour,Myeloid,Myeloid,0.1925724643933423
+Ycp,tumour,Smooth muscle,Alveolar epithelium,0.0018877013643468772
+Ycp,tumour,Smooth muscle,Blood vessels,0.00042375656583493627
+Ycp,tumour,Smooth muscle,Fibroblast lineage,0.0059274621693809785
+Ycp,tumour,Smooth muscle,Lymphoid,0.0008450798624435093
+Ycp,tumour,Smooth muscle,Mesothelium,0.00013995801259622114
+Ycp,tumour,Smooth muscle,Myeloid,0.0014187712789075454
+Ycp,tumour,Smooth muscle,Smooth muscle,0.032150956194944416
+Yden,stroma,Airway epithelium,Airway epithelium,0.02556921591905595
+Yden,stroma,Airway epithelium,Alveolar epithelium,0.08533755040494137
+Yden,stroma,Airway epithelium,Blood vessels,0.0004854368932038835
+Yden,stroma,Airway epithelium,Fibroblast lineage,0.00032362459546925567
+Yden,stroma,Airway epithelium,Mesothelium,0.00030557677616501144
+Yden,stroma,Airway epithelium,Myeloid,0.00016181229773462783
+Yden,stroma,Airway epithelium,Submucosal Gland,0.00016181229773462783
+Yden,stroma,Alveolar epithelium,Airway epithelium,0.00015278838808250572
+Yden,stroma,Alveolar epithelium,Alveolar epithelium,0.03721569057214944
+Yden,stroma,Alveolar epithelium,Fibroblast lineage,0.00017301038062283736
+Yden,stroma,Alveolar epithelium,Lymphoid,0.00015278838808250572
+Yden,stroma,Blood vessels,Airway epithelium,0.00017301038062283736
+Yden,stroma,Blood vessels,Alveolar epithelium,0.0004764129835517614
+Yden,stroma,Blood vessels,Blood vessels,0.08237846782508931
+Yden,stroma,Blood vessels,Fibroblast lineage,0.009457097315888553
+Yden,stroma,Blood vessels,Lymphatic EC,0.0015732348719836714
+Yden,stroma,Blood vessels,Lymphoid,0.0010808348959584647
+Yden,stroma,Blood vessels,Mesothelium,0.00014814814814814815
+Yden,stroma,Blood vessels,Myeloid,0.00017301038062283736
+Yden,stroma,Blood vessels,Smooth muscle,0.0009525340736413401
+Yden,stroma,Fibroblast lineage,Alveolar epithelium,0.000618783195322837
+Yden,stroma,Fibroblast lineage,Blood vessels,0.0007832102294066133
+Yden,stroma,Fibroblast lineage,Fibroblast lineage,0.2313297316891521
+Yden,stroma,Fibroblast lineage,Lymphoid,0.000309960445882776
+Yden,stroma,Fibroblast lineage,Mesothelium,0.00015278838808250572
+Yden,stroma,Fibroblast lineage,Myeloid,0.0010639247730969356
+Yden,stroma,Fibroblast lineage,Smooth muscle,0.0004785871567878488
+Yden,stroma,Hematopoietic stem cells,Fibroblast lineage,0.00015278838808250572
+Yden,stroma,Hematopoietic stem cells,Myeloid,0.0003139035524874796
+Yden,stroma,Lymphatic EC,Blood vessels,0.0001520912547528517
+Yden,stroma,Lymphatic EC,Fibroblast lineage,0.0006155372220477875
+Yden,stroma,Lymphatic EC,Lymphatic EC,0.01099811162772533
+Yden,stroma,Lymphatic EC,Lymphoid,0.00015278838808250572
+Yden,stroma,Lymphoid,Alveolar epithelium,0.00016181229773462783
+Yden,stroma,Lymphoid,Blood vessels,0.0001520912547528517
+Yden,stroma,Lymphoid,Fibroblast lineage,0.04055331641446589
+Yden,stroma,Lymphoid,Lymphatic EC,0.00014814814814814815
+Yden,stroma,Lymphoid,Lymphoid,0.19369227116450705
+Yden,stroma,Lymphoid,Mesothelium,0.00014814814814814815
+Yden,stroma,Lymphoid,Smooth muscle,0.0003048796428353574
+Yden,stroma,Mesothelium,Alveolar epithelium,0.0006403994545224767
+Yden,stroma,Mesothelium,Fibroblast lineage,0.00017301038062283736
+Yden,stroma,Mesothelium,Mesothelium,0.00015278838808250572
+Yden,stroma,Mesothelium,Myeloid,0.0005078330589803026
+Yden,stroma,Mesothelium,Smooth muscle,0.00015278838808250572
+Yden,stroma,Myeloid,Fibroblast lineage,0.00017301038062283736
+Yden,stroma,Myeloid,Myeloid,0.05210938952286511
+Yden,stroma,Smooth muscle,Blood vessels,0.00017301038062283736
+Yden,stroma,Smooth muscle,Fibroblast lineage,0.0019373034525335905
+Yden,stroma,Smooth muscle,Lymphoid,0.0003002394029009999
+Yden,stroma,Smooth muscle,Myeloid,0.00034602076124567473
+Yden,stroma,Smooth muscle,Smooth muscle,0.2141430014944087
+Yden,stroma,Submucosal Gland,Submucosal Gland,0.00045627376425855514
+Yden,tumour,Airway epithelium,Airway epithelium,0.006407395712634293
+Yden,tumour,Airway epithelium,Alveolar epithelium,0.40921034199314577
+Yden,tumour,Airway epithelium,Blood vessels,0.00013315579227696407
+Yden,tumour,Airway epithelium,Fibroblast lineage,0.0002689331174636579
+Yden,tumour,Airway epithelium,Myeloid,0.0008025876774027324
+Yden,tumour,Alveolar epithelium,Alveolar epithelium,0.08417507532921495
+Yden,tumour,Alveolar epithelium,Fibroblast lineage,0.00013577732518669383
+Yden,tumour,Alveolar epithelium,Myeloid,0.00040471044265035167
+Yden,tumour,Alveolar epithelium,Smooth muscle,0.00013577732518669383
+Yden,tumour,Blood vessels,Airway epithelium,0.00013458950201884252
+Yden,tumour,Blood vessels,Alveolar epithelium,0.01024067995604489
+Yden,tumour,Blood vessels,Blood vessels,0.04458742317867702
+Yden,tumour,Blood vessels,Fibroblast lineage,0.008234651359201765
+Yden,tumour,Blood vessels,Lymphatic EC,0.00027155465037338765
+Yden,tumour,Blood vessels,Lymphoid,0.00040352261948250047
+Yden,tumour,Blood vessels,Myeloid,0.0018817271844242846
+Yden,tumour,Blood vessels,Smooth muscle,0.0009416347409838433
+Yden,tumour,Fibroblast lineage,Alveolar epithelium,0.004009039576698687
+Yden,tumour,Fibroblast lineage,Blood vessels,0.00026631158455392814
+Yden,tumour,Fibroblast lineage,Fibroblast lineage,0.10969068103601125
+Yden,tumour,Fibroblast lineage,Lymphatic EC,0.00013577732518669383
+Yden,tumour,Fibroblast lineage,Lymphoid,0.0006621069040797431
+Yden,tumour,Fibroblast lineage,Myeloid,0.0003976313481783535
+Yden,tumour,Fibroblast lineage,Smooth muscle,0.00013458950201884252
+Yden,tumour,Hematopoietic stem cells,Alveolar epithelium,0.0005334086733650474
+Yden,tumour,Hematopoietic stem cells,Hematopoietic stem cells,0.00013315579227696407
+Yden,tumour,Hematopoietic stem cells,Lymphoid,0.00027155465037338765
+Yden,tumour,Hematopoietic stem cells,Myeloid,0.000535244702017586
+Yden,tumour,Lymphatic EC,Airway epithelium,0.00013577732518669383
+Yden,tumour,Lymphatic EC,Alveolar epithelium,0.0018865870648972134
+Yden,tumour,Lymphatic EC,Fibroblast lineage,0.000541921477578924
+Yden,tumour,Lymphatic EC,Lymphatic EC,0.0017624836945172896
+Yden,tumour,Lymphatic EC,Mesothelium,0.0002689331174636579
+Yden,tumour,Lymphatic EC,Myeloid,0.0009480656299711541
+Yden,tumour,Lymphoid,Alveolar epithelium,0.0009357434696796966
+Yden,tumour,Lymphoid,Fibroblast lineage,0.016149037907063242
+Yden,tumour,Lymphoid,Lymphoid,0.06983998601454111
+Yden,tumour,Lymphoid,Mesothelium,0.00013315579227696407
+Yden,tumour,Lymphoid,Myeloid,0.0002670970888111193
+Yden,tumour,Mesothelium,Alveolar epithelium,0.0012149168322082462
+Yden,tumour,Mesothelium,Mesothelium,0.00013577732518669383
+Yden,tumour,Mesothelium,Myeloid,0.0009407406489251289
+Yden,tumour,Myeloid,Alveolar epithelium,0.0004049563292243789
+Yden,tumour,Myeloid,Fibroblast lineage,0.00013577732518669383
+Yden,tumour,Myeloid,Myeloid,0.1860826594005222
+Yden,tumour,Smooth muscle,Alveolar epithelium,0.0006724557369461583
+Yden,tumour,Smooth muscle,Blood vessels,0.000265909265643268
+Yden,tumour,Smooth muscle,Fibroblast lineage,0.0008061033023711768
+Yden,tumour,Smooth muscle,Lymphoid,0.0002677452942958066
+Yden,tumour,Smooth muscle,Myeloid,0.0002677452942958066
+Yden,tumour,Smooth muscle,Smooth muscle,0.030797385662078246
+Ymix,stroma,Airway epithelium,Airway epithelium,0.0240569828786069
+Ymix,stroma,Airway epithelium,Alveolar epithelium,0.07198283970855807
+Ymix,stroma,Airway epithelium,Blood vessels,0.0006708636088174882
+Ymix,stroma,Airway epithelium,Fibroblast lineage,0.004221251134808153
+Ymix,stroma,Airway epithelium,Lymphatic EC,0.0001710863986313088
+Ymix,stroma,Airway epithelium,Lymphoid,0.0001710863986313088
+Ymix,stroma,Airway epithelium,Mesothelium,0.0001710863986313088
+Ymix,stroma,Airway epithelium,Myeloid,0.0010130364060801059
+Ymix,stroma,Airway epithelium,Smooth muscle,0.0001710863986313088
+Ymix,stroma,Airway epithelium,Submucosal Gland,0.0006284367635506678
+Ymix,stroma,Alveolar epithelium,Airway epithelium,0.00015710919088766695
+Ymix,stroma,Alveolar epithelium,Alveolar epithelium,0.026844293834437327
+Ymix,stroma,Alveolar epithelium,Blood vessels,0.00015760441292356187
+Ymix,stroma,Alveolar epithelium,Fibroblast lineage,0.00015760441292356187
+Ymix,stroma,Alveolar epithelium,Myeloid,0.0005169979720877924
+Ymix,stroma,Blood vessels,Airway epithelium,0.0006299224296583525
+Ymix,stroma,Blood vessels,Alveolar epithelium,0.007519120298536313
+Ymix,stroma,Blood vessels,Blood vessels,0.07249194803467005
+Ymix,stroma,Blood vessels,Fibroblast lineage,0.013593197977132007
+Ymix,stroma,Blood vessels,Lymphatic EC,0.0014702470906986294
+Ymix,stroma,Blood vessels,Lymphoid,0.0023149382916104336
+Ymix,stroma,Blood vessels,Mesothelium,0.00015760441292356187
+Ymix,stroma,Blood vessels,Myeloid,0.0031547677306148158
+Ymix,stroma,Blood vessels,Smooth muscle,0.0009511285501664218
+Ymix,stroma,Blood vessels,Submucosal Gland,0.00015710919088766695
+Ymix,stroma,Fibroblast lineage,Airway epithelium,0.0001710863986313088
+Ymix,stroma,Fibroblast lineage,Alveolar epithelium,0.003766208462635334
+Ymix,stroma,Fibroblast lineage,Blood vessels,0.0015677086744178628
+Ymix,stroma,Fibroblast lineage,Fibroblast lineage,0.2066142387224988
+Ymix,stroma,Fibroblast lineage,Lymphatic EC,0.0013007788998167715
+Ymix,stroma,Fibroblast lineage,Lymphoid,0.0014417974531754506
+Ymix,stroma,Fibroblast lineage,Mesothelium,0.0003093494812088426
+Ymix,stroma,Fibroblast lineage,Myeloid,0.005928462446613126
+Ymix,stroma,Fibroblast lineage,Smooth muscle,0.001753900674887268
+Ymix,stroma,Hematopoietic stem cells,Lymphoid,0.00015710919088766695
+Ymix,stroma,Hematopoietic stem cells,Myeloid,0.00034591157345648365
+Ymix,stroma,Lymphatic EC,Alveolar epithelium,0.00047281323877068556
+Ymix,stroma,Lymphatic EC,Fibroblast lineage,0.0006429091933302046
+Ymix,stroma,Lymphatic EC,Lymphatic EC,0.0125278376763232
+Ymix,stroma,Lymphatic EC,Lymphoid,0.00031520882584712374
+Ymix,stroma,Lymphoid,Airway epithelium,0.0004713275726630008
+Ymix,stroma,Lymphoid,Alveolar epithelium,0.0026766574638915066
+Ymix,stroma,Lymphoid,Blood vessels,0.0025002687465976513
+Ymix,stroma,Lymphoid,Fibroblast lineage,0.07952840951428877
+Ymix,stroma,Lymphoid,Lymphatic EC,0.0019196175425352923
+Ymix,stroma,Lymphoid,Lymphoid,0.14830954431959203
+Ymix,stroma,Lymphoid,Mesothelium,0.00111211619754879
+Ymix,stroma,Lymphoid,Myeloid,0.006752262899306821
+Ymix,stroma,Lymphoid,Smooth muscle,0.0017126039539930727
+Ymix,stroma,Mesothelium,Alveolar epithelium,0.0016062516548090836
+Ymix,stroma,Mesothelium,Fibroblast lineage,0.00031520882584712374
+Ymix,stroma,Mesothelium,Mesothelium,0.00015760441292356187
+Ymix,stroma,Mesothelium,Myeloid,0.0006573816231097414
+Ymix,stroma,Mesothelium,Smooth muscle,0.00015760441292356187
+Ymix,stroma,Myeloid,Alveolar epithelium,0.00017482517482517483
+Ymix,stroma,Myeloid,Fibroblast lineage,0.00015760441292356187
+Ymix,stroma,Myeloid,Myeloid,0.05214661599601426
+Ymix,stroma,Myeloid,Smooth muscle,0.0003324295877487367
+Ymix,stroma,Smooth muscle,Alveolar epithelium,0.0009586132412132232
+Ymix,stroma,Smooth muscle,Blood vessels,0.0018783244997438245
+Ymix,stroma,Smooth muscle,Fibroblast lineage,0.009841650846426353
+Ymix,stroma,Smooth muscle,Hematopoietic stem cells,0.00015710919088766695
+Ymix,stroma,Smooth muscle,Lymphatic EC,0.0006815847153631915
+Ymix,stroma,Smooth muscle,Lymphoid,0.0017426717992657021
+Ymix,stroma,Smooth muscle,Myeloid,0.0019519439062750013
+Ymix,stroma,Smooth muscle,Smooth muscle,0.2106246598881277
+Ymix,stroma,Smooth muscle,Submucosal Gland,0.00015710919088766695
+Ymix,stroma,Submucosal Gland,Submucosal Gland,0.0004713275726630008
+Ymix,tumour,Airway epithelium,Airway epithelium,0.013989155664519082
+Ymix,tumour,Airway epithelium,Alveolar epithelium,0.36060985075434665
+Ymix,tumour,Airway epithelium,Blood vessels,0.00039473684210526315
+Ymix,tumour,Airway epithelium,Fibroblast lineage,0.002793076784424456
+Ymix,tumour,Airway epithelium,Lymphoid,0.00013157894736842105
+Ymix,tumour,Airway epithelium,Myeloid,0.005728904315263571
+Ymix,tumour,Alveolar epithelium,Alveolar epithelium,0.0742236643804622
+Ymix,tumour,Alveolar epithelium,Myeloid,0.0013234967931213804
+Ymix,tumour,Blood vessels,Airway epithelium,0.00013368983957219252
+Ymix,tumour,Blood vessels,Alveolar epithelium,0.024028305285096953
+Ymix,tumour,Blood vessels,Blood vessels,0.05166640554493466
+Ymix,tumour,Blood vessels,Fibroblast lineage,0.011866509013342304
+Ymix,tumour,Blood vessels,Lymphatic EC,0.0010695187165775401
+Ymix,tumour,Blood vessels,Lymphoid,0.001065800191238446
+Ymix,tumour,Blood vessels,Mesothelium,0.00013368983957219252
+Ymix,tumour,Blood vessels,Myeloid,0.006267892016205633
+Ymix,tumour,Blood vessels,Smooth muscle,0.0018599989189249642
+Ymix,tumour,Fibroblast lineage,Alveolar epithelium,0.004508328143689922
+Ymix,tumour,Fibroblast lineage,Blood vessels,0.0004010695187165776
+Ymix,tumour,Fibroblast lineage,Fibroblast lineage,0.10283677696462434
+Ymix,tumour,Fibroblast lineage,Lymphoid,0.0006622516556291391
+Ymix,tumour,Fibroblast lineage,Myeloid,0.0013361393650693058
+Ymix,tumour,Fibroblast lineage,Smooth muscle,0.0006613802718717323
+Ymix,tumour,Hematopoietic stem cells,Alveolar epithelium,0.0010670283090474589
+Ymix,tumour,Hematopoietic stem cells,Lymphoid,0.00013368983957219252
+Ymix,tumour,Hematopoietic stem cells,Myeloid,0.0006714200831847891
+Ymix,tumour,Lymphatic EC,Airway epithelium,0.00013368983957219252
+Ymix,tumour,Lymphatic EC,Alveolar epithelium,0.003071509351264544
+Ymix,tumour,Lymphatic EC,Fibroblast lineage,0.0009344590665710959
+Ymix,tumour,Lymphatic EC,Lymphatic EC,0.004663398899912955
+Ymix,tumour,Lymphatic EC,Mesothelium,0.00013368983957219252
+Ymix,tumour,Lymphatic EC,Myeloid,0.001600429247539329
+Ymix,tumour,Lymphoid,Alveolar epithelium,0.0035931049296538398
+Ymix,tumour,Lymphoid,Blood vessels,0.0004010695187165776
+Ymix,tumour,Lymphoid,Fibroblast lineage,0.03075514299357409
+Ymix,tumour,Lymphoid,Lymphatic EC,0.00026614017069802033
+Ymix,tumour,Lymphoid,Lymphoid,0.04613000835106303
+Ymix,tumour,Lymphoid,Mesothelium,0.00013157894736842105
+Ymix,tumour,Lymphoid,Myeloid,0.002393626289480553
+Ymix,tumour,Lymphoid,Smooth muscle,0.0007938306029975601
+Ymix,tumour,Mesothelium,Alveolar epithelium,0.0019982786675936575
+Ymix,tumour,Mesothelium,Fibroblast lineage,0.0005326484660849987
+Ymix,tumour,Mesothelium,Mesothelium,0.0006694394929689047
+Ymix,tumour,Mesothelium,Myeloid,0.0003998300102702128
+Ymix,tumour,Mesothelium,Smooth muscle,0.00013245033112582781
+Ymix,tumour,Myeloid,Alveolar epithelium,0.0013292121317053144
+Ymix,tumour,Myeloid,Fibroblast lineage,0.0006617483965606902
+Ymix,tumour,Myeloid,Myeloid,0.18356220627256853
+Ymix,tumour,Smooth muscle,Alveolar epithelium,0.0008028801192026747
+Ymix,tumour,Smooth muscle,Blood vessels,0.00013368983957219252
+Ymix,tumour,Smooth muscle,Fibroblast lineage,0.0017259409546638133
+Ymix,tumour,Smooth muscle,Lymphoid,0.0006617483965606902
+Ymix,tumour,Smooth muscle,Myeloid,0.0002631578947368421
+Ymix,tumour,Smooth muscle,Smooth muscle,0.04256073297991982
+Ynuc,stroma,Airway epithelium,Airway epithelium,0.024037603316475968
+Ynuc,stroma,Airway epithelium,Alveolar epithelium,0.07905533468120922
+Ynuc,stroma,Airway epithelium,Fibroblast lineage,0.0011357107644178557
+Ynuc,stroma,Airway epithelium,Hematopoietic stem cells,0.00016420361247947455
+Ynuc,stroma,Airway epithelium,Lymphatic EC,0.00016420361247947455
+Ynuc,stroma,Airway epithelium,Lymphoid,0.00016420361247947455
+Ynuc,stroma,Airway epithelium,Myeloid,0.00031401634656187156
+Ynuc,stroma,Airway epithelium,Submucosal Gland,0.0003284072249589491
+Ynuc,stroma,Alveolar epithelium,Alveolar epithelium,0.03795268518255788
+Ynuc,stroma,Alveolar epithelium,Lymphatic EC,0.00015048908954100828
+Ynuc,stroma,Blood vessels,Alveolar epithelium,0.00044739106341583796
+Ynuc,stroma,Blood vessels,Blood vessels,0.08719496534992341
+Ynuc,stroma,Blood vessels,Fibroblast lineage,0.008377072154816576
+Ynuc,stroma,Blood vessels,Lymphatic EC,0.0016087877944469364
+Ynuc,stroma,Blood vessels,Lymphoid,0.0006134326957474779
+Ynuc,stroma,Blood vessels,Mesothelium,0.00047177237207945467
+Ynuc,stroma,Blood vessels,Smooth muscle,0.000928801753226572
+Ynuc,stroma,Fibroblast lineage,Alveolar epithelium,0.0004514672686230248
+Ynuc,stroma,Fibroblast lineage,Blood vessels,0.0003146927020204828
+Ynuc,stroma,Fibroblast lineage,Fibroblast lineage,0.23577459817059182
+Ynuc,stroma,Fibroblast lineage,Lymphatic EC,0.00014641288433382137
+Ynuc,stroma,Fibroblast lineage,Lymphoid,0.000299625468164794
+Ynuc,stroma,Fibroblast lineage,Mesothelium,0.00015048908954100828
+Ynuc,stroma,Fibroblast lineage,Myeloid,0.00030097817908201655
+Ynuc,stroma,Fibroblast lineage,Smooth muscle,0.00031720707733125947
+Ynuc,stroma,Hematopoietic stem cells,Alveolar epithelium,0.00015048908954100828
+Ynuc,stroma,Hematopoietic stem cells,Myeloid,0.0003146927020204828
+Ynuc,stroma,Lymphatic EC,Blood vessels,0.00014641288433382137
+Ynuc,stroma,Lymphatic EC,Fibroblast lineage,0.00047177237207945467
+Ynuc,stroma,Lymphatic EC,Lymphatic EC,0.010829471355798403
+Ynuc,stroma,Lymphatic EC,Lymphoid,0.00015048908954100828
+Ynuc,stroma,Lymphoid,Blood vessels,0.000299625468164794
+Ynuc,stroma,Lymphoid,Fibroblast lineage,0.022698992402460656
+Ynuc,stroma,Lymphoid,Lymphatic EC,0.00029282576866764275
+Ynuc,stroma,Lymphoid,Lymphoid,0.20931599883879484
+Ynuc,stroma,Lymphoid,Myeloid,0.000149812734082397
+Ynuc,stroma,Mesothelium,Alveolar epithelium,0.0023390901188433825
+Ynuc,stroma,Mesothelium,Fibroblast lineage,0.00015048908954100828
+Ynuc,stroma,Mesothelium,Myeloid,0.00030097817908201655
+Ynuc,stroma,Mesothelium,Smooth muscle,0.00015048908954100828
+Ynuc,stroma,Myeloid,Alveolar epithelium,0.0001707941929974381
+Ynuc,stroma,Myeloid,Myeloid,0.05140501739134472
+Ynuc,stroma,Myeloid,Smooth muscle,0.0001707941929974381
+Ynuc,stroma,Smooth muscle,Blood vessels,0.00032128328253844637
+Ynuc,stroma,Smooth muscle,Fibroblast lineage,0.0009794023904059709
+Ynuc,stroma,Smooth muscle,Lymphoid,0.000149812734082397
+Ynuc,stroma,Smooth muscle,Smooth muscle,0.21772727696438882
+Ynuc,stroma,Submucosal Gland,Submucosal Gland,0.00044943820224719103
+Ynuc,tumour,Airway epithelium,Airway epithelium,0.01726629445049607
+Ynuc,tumour,Airway epithelium,Alveolar epithelium,0.371213051772585
+Ynuc,tumour,Airway epithelium,Blood vessels,0.0001346801346801347
+Ynuc,tumour,Airway epithelium,Fibroblast lineage,0.0006568603819378573
+Ynuc,tumour,Airway epithelium,Lymphoid,0.0006563426951694134
+Ynuc,tumour,Airway epithelium,Mesothelium,0.0003937876339367791
+Ynuc,tumour,Airway epithelium,Myeloid,0.003044745985002667
+Ynuc,tumour,Airway epithelium,Smooth muscle,0.0001310615989515072
+Ynuc,tumour,Alveolar epithelium,Alveolar epithelium,0.0889039440869894
+Ynuc,tumour,Alveolar epithelium,Lymphoid,0.0001310615989515072
+Ynuc,tumour,Alveolar epithelium,Myeloid,0.0005254520699705436
+Ynuc,tumour,Alveolar epithelium,Smooth muscle,0.00013123359580052493
+Ynuc,tumour,Blood vessels,Alveolar epithelium,0.00671204959596011
+Ynuc,tumour,Blood vessels,Blood vessels,0.05994799609564276
+Ynuc,tumour,Blood vessels,Fibroblast lineage,0.005782039085209348
+Ynuc,tumour,Blood vessels,Lymphatic EC,0.0002627260349852718
+Ynuc,tumour,Blood vessels,Lymphoid,0.0002629859014658741
+Ynuc,tumour,Blood vessels,Mesothelium,0.00013123359580052493
+Ynuc,tumour,Blood vessels,Myeloid,0.000918981883619481
+Ynuc,tumour,Blood vessels,Smooth muscle,0.00039430634380160326
+Ynuc,tumour,Fibroblast lineage,Alveolar epithelium,0.0006599612308980408
+Ynuc,tumour,Fibroblast lineage,Fibroblast lineage,0.11493217081084077
+Ynuc,tumour,Fibroblast lineage,Lymphoid,0.0001310615989515072
+Ynuc,tumour,Fibroblast lineage,Myeloid,0.00013175230566534916
+Ynuc,tumour,Fibroblast lineage,Smooth muscle,0.00013175230566534916
+Ynuc,tumour,Hematopoietic stem cells,Alveolar epithelium,0.0006599612308980408
+Ynuc,tumour,Hematopoietic stem cells,Lymphoid,0.00013123359580052493
+Ynuc,tumour,Hematopoietic stem cells,Myeloid,0.0009322493292730959
+Ynuc,tumour,Lymphatic EC,Alveolar epithelium,0.0018423598562166358
+Ynuc,tumour,Lymphatic EC,Blood vessels,0.0002629859014658741
+Ynuc,tumour,Lymphatic EC,Fibroblast lineage,0.000657464242116495
+Ynuc,tumour,Lymphatic EC,Lymphatic EC,0.00460929364518757
+Ynuc,tumour,Lymphatic EC,Myeloid,0.0009234658422287393
+Ynuc,tumour,Lymphoid,Alveolar epithelium,0.00039335679370353934
+Ynuc,tumour,Lymphoid,Blood vessels,0.00013123359580052493
+Ynuc,tumour,Lymphoid,Fibroblast lineage,0.01715409981516005
+Ynuc,tumour,Lymphoid,Lymphoid,0.06825556533298419
+Ynuc,tumour,Lymphoid,Myeloid,0.0001310615989515072
+Ynuc,tumour,Lymphoid,Smooth muscle,0.00026298487836949375
+Ynuc,tumour,Mesothelium,Alveolar epithelium,0.0018450288418471992
+Ynuc,tumour,Mesothelium,Fibroblast lineage,0.0003942194972663991
+Ynuc,tumour,Mesothelium,Mesothelium,0.0005252810962179062
+Ynuc,tumour,Mesothelium,Myeloid,0.0003937007874015748
+Ynuc,tumour,Myeloid,Fibroblast lineage,0.00013123359580052493
+Ynuc,tumour,Myeloid,Myeloid,0.18279967939834185
+Ynuc,tumour,Myeloid,Smooth muscle,0.0001346801346801347
+Ynuc,tumour,Smooth muscle,Fibroblast lineage,0.0001310615989515072
+Ynuc,tumour,Smooth muscle,Smooth muscle,0.04371026659835923
+Ysp,stroma,Airway epithelium,Airway epithelium,0.036572560083013475
+Ysp,stroma,Airway epithelium,Alveolar epithelium,0.06648748614666927
+Ysp,stroma,Airway epithelium,Blood vessels,0.00033277870216306157
+Ysp,stroma,Airway epithelium,Fibroblast lineage,0.0009983361064891847
+Ysp,stroma,Airway epithelium,Lymphatic EC,0.00016638935108153079
+Ysp,stroma,Airway epithelium,Lymphoid,0.0004991680532445924
+Ysp,stroma,Airway epithelium,Mesothelium,0.0003220313744278343
+Ysp,stroma,Airway epithelium,Myeloid,0.00016638935108153079
+Ysp,stroma,Airway epithelium,Smooth muscle,0.00016638935108153079
+Ysp,stroma,Airway epithelium,Submucosal Gland,0.000311284046692607
+Ysp,stroma,Alveolar epithelium,Airway epithelium,0.0001556420233463035
+Ysp,stroma,Alveolar epithelium,Alveolar epithelium,0.03773456106248483
+Ysp,stroma,Blood vessels,Alveolar epithelium,0.004036239038271676
+Ysp,stroma,Blood vessels,Blood vessels,0.08751903644781667
+Ysp,stroma,Blood vessels,Fibroblast lineage,0.007227075003666948
+Ysp,stroma,Blood vessels,Lymphatic EC,0.0009126580077979486
+Ysp,stroma,Blood vessels,Lymphoid,0.0004972304093411796
+Ysp,stroma,Blood vessels,Mesothelium,0.0001556420233463035
+Ysp,stroma,Blood vessels,Myeloid,0.00029850746268656717
+Ysp,stroma,Blood vessels,Smooth muscle,0.0004891898620096363
+Ysp,stroma,Fibroblast lineage,Airway epithelium,0.00016638935108153079
+Ysp,stroma,Fibroblast lineage,Alveolar epithelium,0.000789349580024727
+Ysp,stroma,Fibroblast lineage,Blood vessels,0.0009234511417168759
+Ysp,stroma,Fibroblast lineage,Fibroblast lineage,0.2389767874298459
+Ysp,stroma,Fibroblast lineage,Lymphatic EC,0.00014760147601476013
+Ysp,stroma,Fibroblast lineage,Lymphoid,0.00016638935108153079
+Ysp,stroma,Fibroblast lineage,Myeloid,0.00014925373134328358
+Ysp,stroma,Fibroblast lineage,Smooth muscle,0.0006108460344543346
+Ysp,stroma,Hematopoietic stem cells,Fibroblast lineage,0.0003048957546895871
+Ysp,stroma,Hematopoietic stem cells,Myeloid,0.00031564308242481437
+Ysp,stroma,Lymphatic EC,Blood vessels,0.00014925373134328358
+Ysp,stroma,Lymphatic EC,Fibroblast lineage,0.00014925373134328358
+Ysp,stroma,Lymphatic EC,Lymphatic EC,0.011647443246491331
+Ysp,stroma,Lymphatic EC,Lymphoid,0.00016638935108153079
+Ysp,stroma,Lymphatic EC,Myeloid,0.00014925373134328358
+Ysp,stroma,Lymphoid,Alveolar epithelium,0.00031564308242481437
+Ysp,stroma,Lymphoid,Blood vessels,0.0001556420233463035
+Ysp,stroma,Lymphoid,Fibroblast lineage,0.08714525611917738
+Ysp,stroma,Lymphoid,Hematopoietic stem cells,0.000622568093385214
+Ysp,stroma,Lymphoid,Lymphatic EC,0.0012226668001043214
+Ysp,stroma,Lymphoid,Lymphoid,0.1351956900438299
+Ysp,stroma,Lymphoid,Myeloid,0.0029099971934365
+Ysp,stroma,Lymphoid,Smooth muscle,0.000616179801382194
+Ysp,stroma,Mesothelium,Alveolar epithelium,0.0015312133948252376
+Ysp,stroma,Mesothelium,Fibroblast lineage,0.00031564308242481437
+Ysp,stroma,Mesothelium,Mesothelium,0.00029850746268656717
+Ysp,stroma,Mesothelium,Myeloid,0.00014925373134328358
+Ysp,stroma,Myeloid,Fibroblast lineage,0.0001707941929974381
+Ysp,stroma,Myeloid,Myeloid,0.05134640954487165
+Ysp,stroma,Smooth muscle,Blood vessels,0.00045888552270736716
+Ysp,stroma,Smooth muscle,Fibroblast lineage,0.004066169623938761
+Ysp,stroma,Smooth muscle,Myeloid,0.00014760147601476013
+Ysp,stroma,Smooth muscle,Smooth muscle,0.2131598001334182
+Ysp,stroma,Submucosal Gland,Submucosal Gland,0.000311284046692607
+Ysp,tumour,Airway epithelium,Airway epithelium,0.01991971949440343
+Ysp,tumour,Airway epithelium,Alveolar epithelium,0.36758097219967123
+Ysp,tumour,Airway epithelium,Blood vessels,0.0001326259946949602
+Ysp,tumour,Airway epithelium,Fibroblast lineage,0.0013269175273218038
+Ysp,tumour,Airway epithelium,Lymphatic EC,0.00013166556945358788
+Ysp,tumour,Airway epithelium,Lymphoid,0.00039430509670243877
+Ysp,tumour,Airway epithelium,Mesothelium,0.0001326259946949602
+Ysp,tumour,Airway epithelium,Myeloid,0.0021218587543760177
+Ysp,tumour,Airway epithelium,Smooth muscle,0.00013166556945358788
+Ysp,tumour,Alveolar epithelium,Airway epithelium,0.00013166556945358788
+Ysp,tumour,Alveolar epithelium,Alveolar epithelium,0.08842340918938031
+Ysp,tumour,Alveolar epithelium,Fibroblast lineage,0.0001326259946949602
+Ysp,tumour,Alveolar epithelium,Myeloid,0.0001326259946949602
+Ysp,tumour,Alveolar epithelium,Smooth muscle,0.00013166556945358788
+Ysp,tumour,Blood vessels,Alveolar epithelium,0.006465612564110693
+Ysp,tumour,Blood vessels,Blood vessels,0.05857764123447151
+Ysp,tumour,Blood vessels,Fibroblast lineage,0.0071280509259271695
+Ysp,tumour,Blood vessels,Lymphatic EC,0.000921660812212497
+Ysp,tumour,Blood vessels,Lymphoid,0.00013131976362442546
+Ysp,tumour,Blood vessels,Mesothelium,0.00013166556945358788
+Ysp,tumour,Blood vessels,Myeloid,0.000789995242758909
+Ysp,tumour,Blood vessels,Smooth muscle,0.00026333113890717575
+Ysp,tumour,Fibroblast lineage,Alveolar epithelium,0.0010620232962022138
+Ysp,tumour,Fibroblast lineage,Fibroblast lineage,0.11604133790219036
+Ysp,tumour,Fibroblast lineage,Myeloid,0.00013131976362442546
+Ysp,tumour,Fibroblast lineage,Smooth muscle,0.0001326259946949602
+Ysp,tumour,Hematopoietic stem cells,Alveolar epithelium,0.0009326106045819832
+Ysp,tumour,Hematopoietic stem cells,Hematopoietic stem cells,0.00013166556945358788
+Ysp,tumour,Hematopoietic stem cells,Lymphoid,0.00013166556945358788
+Ysp,tumour,Hematopoietic stem cells,Myeloid,0.00039855764330203714
+Ysp,tumour,Lymphatic EC,Alveolar epithelium,0.002906995131489523
+Ysp,tumour,Lymphatic EC,Blood vessels,0.0002672397057149934
+Ysp,tumour,Lymphatic EC,Fibroblast lineage,0.0009233146751495757
+Ysp,tumour,Lymphatic EC,Lymphatic EC,0.0026401012316036926
+Ysp,tumour,Lymphatic EC,Lymphoid,0.00013166556945358788
+Ysp,tumour,Lymphatic EC,Myeloid,0.0014558063702544896
+Ysp,tumour,Lymphoid,Alveolar epithelium,0.0013240500300762369
+Ysp,tumour,Lymphoid,Fibroblast lineage,0.03723642504043874
+Ysp,tumour,Lymphoid,Lymphatic EC,0.0001326259946949602
+Ysp,tumour,Lymphoid,Lymphoid,0.04691540942618102
+Ysp,tumour,Lymphoid,Myeloid,0.0005295316010973002
+Ysp,tumour,Mesothelium,Alveolar epithelium,0.002114666366576379
+Ysp,tumour,Mesothelium,Fibroblast lineage,0.00039561132777297356
+Ysp,tumour,Mesothelium,Mesothelium,0.0005266622778143515
+Ysp,tumour,Mesothelium,Myeloid,0.0002668920738484493
+Ysp,tumour,Myeloid,Fibroblast lineage,0.00013166556945358788
+Ysp,tumour,Myeloid,Myeloid,0.1834832767015659
+Ysp,tumour,Myeloid,Smooth muscle,0.0002704530087897228
+Ysp,tumour,Smooth muscle,Alveolar epithelium,0.00013131976362442546
+Ysp,tumour,Smooth muscle,Fibroblast lineage,0.0009233183272243392
+Ysp,tumour,Smooth muscle,Myeloid,0.00013131976362442546
+Ysp,tumour,Smooth muscle,Smooth muscle,0.04296621793013281
+Ysub,stroma,Airway epithelium,Airway epithelium,0.033773268098558795
+Ysub,stroma,Airway epithelium,Alveolar epithelium,0.07875665389603106
+Ysub,stroma,Airway epithelium,Fibroblast lineage,0.0006392952007293127
+Ysub,stroma,Airway epithelium,Lymphoid,0.0003273322422258593
+Ysub,stroma,Airway epithelium,Mesothelium,0.00031727595214211553
+Ysub,stroma,Alveolar epithelium,Airway epithelium,0.00030721966205837174
+Ysub,stroma,Alveolar epithelium,Alveolar epithelium,0.0369941072289239
+Ysub,stroma,Alveolar epithelium,Fibroblast lineage,0.00031727595214211553
+Ysub,stroma,Blood vessels,Airway epithelium,0.00016366612111292964
+Ysub,stroma,Blood vessels,Alveolar epithelium,0.005861167891543109
+Ysub,stroma,Blood vessels,Blood vessels,0.0786048289219069
+Ysub,stroma,Blood vessels,Fibroblast lineage,0.00640622513051414
+Ysub,stroma,Blood vessels,Lymphatic EC,0.0006585462167182773
+Ysub,stroma,Blood vessels,Lymphoid,0.0014944047099148439
+Ysub,stroma,Blood vessels,Smooth muscle,0.0009379025807734481
+Ysub,stroma,Fibroblast lineage,Airway epithelium,0.0001583531274742676
+Ysub,stroma,Fibroblast lineage,Alveolar epithelium,0.0014437005306410626
+Ysub,stroma,Fibroblast lineage,Blood vessels,0.0006114319027261119
+Ysub,stroma,Fibroblast lineage,Fibroblast lineage,0.2338677736448334
+Ysub,stroma,Fibroblast lineage,Lymphatic EC,0.00016366612111292964
+Ysub,stroma,Fibroblast lineage,Lymphoid,0.00048568536970012687
+Ysub,stroma,Fibroblast lineage,Mesothelium,0.00015060240963855423
+Ysub,stroma,Fibroblast lineage,Myeloid,0.0004595579467513761
+Ysub,stroma,Fibroblast lineage,Smooth muscle,0.0009328814541197288
+Ysub,stroma,Hematopoietic stem cells,Myeloid,0.0004655727895326393
+Ysub,stroma,Lymphatic EC,Blood vessels,0.00015060240963855423
+Ysub,stroma,Lymphatic EC,Fibroblast lineage,0.00015360983102918587
+Ysub,stroma,Lymphatic EC,Lymphatic EC,0.010940764497917126
+Ysub,stroma,Lymphatic EC,Lymphoid,0.00030721966205837174
+Ysub,stroma,Lymphoid,Airway epithelium,0.00047505938242280285
+Ysub,stroma,Lymphoid,Alveolar epithelium,0.0001583531274742676
+Ysub,stroma,Lymphoid,Blood vessels,0.00015060240963855423
+Ysub,stroma,Lymphoid,Fibroblast lineage,0.1096591008245568
+Ysub,stroma,Lymphoid,Hematopoietic stem cells,0.00047505938242280285
+Ysub,stroma,Lymphoid,Lymphatic EC,0.0015322836712833138
+Ysub,stroma,Lymphoid,Lymphoid,0.12317325806402177
+Ysub,stroma,Lymphoid,Myeloid,0.0014887998492912392
+Ysub,stroma,Lymphoid,Smooth muscle,0.00031196295850345347
+Ysub,stroma,Mesothelium,Airway epithelium,0.00015360983102918587
+Ysub,stroma,Mesothelium,Alveolar epithelium,0.000826663767291346
+Ysub,stroma,Mesothelium,Mesothelium,0.00017286084701815038
+Ysub,stroma,Myeloid,Myeloid,0.05254854944712278
+Ysub,stroma,Smooth muscle,Blood vessels,0.00015360983102918587
+Ysub,stroma,Smooth muscle,Fibroblast lineage,0.0025612477436145397
+Ysub,stroma,Smooth muscle,Hematopoietic stem cells,0.00017286084701815038
+Ysub,stroma,Smooth muscle,Lymphoid,0.0009476810406485543
+Ysub,stroma,Smooth muscle,Myeloid,0.00017286084701815038
+Ysub,stroma,Smooth muscle,Smooth muscle,0.20885663149865205
+Ysub,stroma,Submucosal Gland,Submucosal Gland,0.0001583531274742676
+Ysub,tumour,Airway epithelium,Airway epithelium,0.008529445142856655
+Ysub,tumour,Airway epithelium,Alveolar epithelium,0.40495437318190586
+Ysub,tumour,Airway epithelium,Blood vessels,0.00013236267372600927
+Ysub,tumour,Airway epithelium,Fibroblast lineage,0.0005293581019553114
+Ysub,tumour,Airway epithelium,Lymphoid,0.0001309757694826457
+Ysub,tumour,Airway epithelium,Myeloid,0.00013236267372600927
+Ysub,tumour,Alveolar epithelium,Alveolar epithelium,0.08621316322989103
+Ysub,tumour,Alveolar epithelium,Myeloid,0.00040395658709562534
+Ysub,tumour,Blood vessels,Alveolar epithelium,0.010217983436881713
+Ysub,tumour,Blood vessels,Blood vessels,0.04509568546399548
+Ysub,tumour,Blood vessels,Fibroblast lineage,0.00793085851437308
+Ysub,tumour,Blood vessels,Lymphatic EC,0.0012134105668018722
+Ysub,tumour,Blood vessels,Lymphoid,0.0008053858599248818
+Ysub,tumour,Blood vessels,Mesothelium,0.00013540961408259986
+Ysub,tumour,Blood vessels,Myeloid,0.0010810825637492644
+Ysub,tumour,Blood vessels,Smooth muscle,0.00040432231191421444
+Ysub,tumour,Fibroblast lineage,Alveolar epithelium,0.004245195404116757
+Ysub,tumour,Fibroblast lineage,Fibroblast lineage,0.10949316641622409
+Ysub,tumour,Fibroblast lineage,Lymphoid,0.0006635926353415043
+Ysub,tumour,Fibroblast lineage,Myeloid,0.0005310760603438625
+Ysub,tumour,Fibroblast lineage,Smooth muscle,0.0006739664593830071
+Ysub,tumour,Hematopoietic stem cells,Airway epithelium,0.00013386880856760375
+Ysub,tumour,Hematopoietic stem cells,Alveolar epithelium,0.0003983823324726658
+Ysub,tumour,Hematopoietic stem cells,Lymphoid,0.00013504388926401082
+Ysub,tumour,Hematopoietic stem cells,Myeloid,0.000530745006198675
+Ysub,tumour,Lymphatic EC,Alveolar epithelium,0.002958987714719184
+Ysub,tumour,Lymphatic EC,Fibroblast lineage,0.0005393662011782252
+Ysub,tumour,Lymphatic EC,Lymphatic EC,0.0017512359624651014
+Ysub,tumour,Lymphatic EC,Mesothelium,0.00013504388926401082
+Ysub,tumour,Lymphatic EC,Myeloid,0.0014782898155255232
+Ysub,tumour,Lymphatic EC,Smooth muscle,0.00013540961408259986
+Ysub,tumour,Lymphoid,Alveolar epithelium,0.0018739130262195476
+Ysub,tumour,Lymphoid,Blood vessels,0.0001309757694826457
+Ysub,tumour,Lymphoid,Fibroblast lineage,0.030236037194315807
+Ysub,tumour,Lymphoid,Lymphoid,0.052415757237281466
+Ysub,tumour,Lymphoid,Mesothelium,0.0001309757694826457
+Ysub,tumour,Lymphoid,Myeloid,0.0005267961170155409
+Ysub,tumour,Lymphoid,Smooth muscle,0.0004002541921328493
+Ysub,tumour,Mesothelium,Alveolar epithelium,0.000937382808832302
+Ysub,tumour,Mesothelium,Fibroblast lineage,0.0003983823324726658
+Ysub,tumour,Mesothelium,Mesothelium,0.00013504388926401082
+Ysub,tumour,Myeloid,Myeloid,0.18675035729113937
+Ysub,tumour,Myeloid,Smooth muscle,0.00013236267372600927
+Ysub,tumour,Smooth muscle,Alveolar epithelium,0.0006676607551228694
+Ysub,tumour,Smooth muscle,Blood vessels,0.00040179499764784543
+Ysub,tumour,Smooth muscle,Fibroblast lineage,0.0014785429634300708
+Ysub,tumour,Smooth muscle,Lymphoid,0.00040468803673280343
+Ysub,tumour,Smooth muscle,Smooth muscle,0.031265569044192455

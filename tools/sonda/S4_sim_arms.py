@@ -10,6 +10,7 @@ interruttore per componente; ogni componente e' B (come S3_sim_B) oppure V (pres
   prof B: geni ~ Multinomiale(n, profilo medio del tipo, parametri di B)
        V: geni ~ Multinomiale(n, profilo della cellula vera sorgente = conteggi del suo nucleo allargato da bin2cell in V, normalizzati);
           se quella cellula ha < 20 UMI si usa il profilo medio del tipo
+C3: cell_scale(ctype) -> fattore per cellula sul numero dei suoi UMI (totale atteso invariato); assente = invariato.
 C2: cell_profile(ww, t, n) -> geni per trascritto delle cellule ww (ordine di ww, n ciascuna), solo con prof B; assente = invariato.
 Bracci: Y (typ V), G (geo V), U (dens V), A (geo, typ, dens V), AE (A + prof V). Seme default_rng([20261129, id del braccio, i, k]).
 Fuori tessuto zero conteggi; nessuno spostamento, striscia o fondo. Uscite nel formato di F3.1 in $S4_ROOT/runs/<braccio>/<unit>_k<k>/
@@ -37,7 +38,7 @@ def real_cells(x, y, lab):
     return ids, cxy, pos
 
 
-def simulate(x, y, in_tissue, lab_v, umi_v, Xexp, real_type, par, P, types, spec, rng, type_source=None, bin_weight=None, keep_out=None, cell_profile=None):
+def simulate(x, y, in_tissue, lab_v, umi_v, Xexp, real_type, par, P, types, spec, rng, type_source=None, bin_weight=None, keep_out=None, cell_profile=None, cell_scale=None):
     """Nucleo del simulatore (puro, testabile).
     x, y: centri dei quadratini (um); in_tissue: bool; lab_v: etichette dei nuclei veri per quadratino (0 = nessuno);
     umi_v: UMI veri per quadratino; Xexp: csr (cellule vere x geni) conteggi dei nuclei allargati, righe nell'ordine di ids di real_cells;
@@ -77,8 +78,12 @@ def simulate(x, y, in_tissue, lab_v, umi_v, Xexp, real_type, par, P, types, spec
         assert spec["geo"] == "B" and spec["dens"] == "B" and spec["prof"] == "B"
         wtb = np.asarray(bin_weight(x, y, tb, label), float); assert wtb.shape == (len(tb),) and bool((wtb > 0).all())
         Wc = np.bincount(cell, weights=wtb, minlength=n + 1)[1:]
+    if cell_scale is not None:                                           # C3: densita' di RNA per cellula, totale atteso invariato
+        assert wtb is not None; sc_c = np.asarray(cell_scale(ctype), float); assert sc_c.shape == (n,) and bool((sc_c > 0).all())
+        Ws = Wc * sc_c; Ws = Ws * (Wc.sum() / Ws.sum())
+        if keep_out is not None: keep_out["scale"] = sc_c
     if spec["dens"] == "B" and wtb is not None:
-        ncnt = rng.poisson(par["rho_per_bin"] * (Wc / wtb.mean()))
+        ncnt = rng.poisson(par["rho_per_bin"] * ((Wc if cell_scale is None else Ws) / wtb.mean()))
     elif spec["dens"] == "B":
         ncnt = rng.poisson(par["rho_per_bin"] * size)
     else:

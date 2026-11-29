@@ -102,3 +102,29 @@ Server all'apertura: carico 0,08, Tctl 40 °C, un solo processo R di un altro pr
 [^conf]: results/costruzione/C3/diag/confusion.csv
 [^dens]: results/costruzione/C3/diag/per_type_area.csv
 [^lymph]: results/costruzione/C3/diag/lymph_cells.parquet
+
+# Esito (scritto dopo il calcolo, 2026-11-29; le sezioni sopra non sono cambiate)
+
+Da `results/costruzione/C3/D.json`, `per_measure.csv`, `A5_Ysub.json`, `gates_sim.json`, `subtypes.csv`, `P2.json`, `after/confusion.csv`, `grev_C3.csv`. Cancelli: G-CODE 16/16, G-ONE 10/10, G-ID e G-TRUTH 30/30 (UMI totali entro 0,04 %), G-INT 0 su 66 valori di C2, G-MD5 (310 file), G-A5ID, G-REV (sotto-agente con codice proprio: 163 quantità, 30 dal basso, scarto massimo 0).
+
+| regola o attesa | valore | esito |
+|---|---|---|
+| 1, pezzo: D(Ysub) − D(Ynuc) | −0,623 (−1,116; −0,131) | entra |
+| 2, CP-SUB: D(Ysub) − D(Yden) | −0,377 (−0,699; −0,055) | passa: entra Ysub |
+| 3, A1: D(Ysub) | 0,200, se 0,470; D + 2 se = 1,141 | regge |
+| 4, uscita di G1: estremo inferiore di D(Ysub) | −0,777 | non scatta |
+| 5, A5 (Ysub) | −0,600 ± 0,065 | non regge |
+| 6, A2 (Ysub) | 2 voci oltre 0,806, tutte e 12 indeterminate (se 2,32) | non regge per la regola di S9; incerta nel quadro |
+| 8, ablazioni | Ysp − Ynuc −0,177 (−0,436; 0,082); Yden − Ynuc −0,246 (−0,694; 0,201) | nessuna oltre l'incertezza da sola |
+| P1: D(Ysub) circa 0,45 | 0,200 (−0,777; 1,103); Ysp 0,647; Yden 0,577 | registro |
+| P2: K ≥ 2 linfoide con sottotipo Ig > 0,3 e Ig < 0,1 | 7 aree su 10 (area 2: K = 1; aree 8 e 9: soglie mancate, 0,257 e 0,162) | smentita |
+| P3: accordo linfoide stroma < 0,75 | Ysp 0,592, Ysub 0,519 (Ynuc 0,899, vero 0,423) | confermata |
+| P4: tumore M-4 di Yden sopra Ynuc | 4 aree su 5 | confermata |
+| P5: stroma M-4 di Ysub < 0,85 | 0,707 (vero 0,775) | confermata |
+| P6: CP-SUB passa | vedi sopra | confermata |
+
+Per tessuto: tumore D(Ysub) −0,459 (Ynuc 0,620, tetto 0,321); stroma 0,540 (Ynuc 0,986). Voci (q) di Ysub: stroma M-5 2,81 (Ynuc 6,84), stroma M-4 0,77 (−0,32), tumore M-4 0,09 (3,04), tumore M-1 0,33.
+
+Rilievi del revisore: nello stroma da solo Ysub − Ynuc ha estremo superiore +0,019; con l'ordine degli indici bootstrap invertito l'estremo superiore di Ysub − Ynuc passa da −0,131 a −0,101 e quello di CP-SUB resta vicino a 0 (−0,055 col seme dichiarato); in `C3_D.py` (come in `C2_D.py`) D_se usa F e le differenze usano f: oggi uguali (1,5838), divergerebbero col metodo (i).
+
+Esito dello strumento: `progetto.py chiudi` registra «colpo» con il suo criterio (guadagno oltre 2 errori standard non appaiati: 0,624 contro circa 0,94). La regola 1 di questa pagina, scritta prima, usa la differenza appaiata e fa entrare Ysub. Il simulatore resta Ysub; la scelta del criterio va a Luca al cancello G2 (allarme TETTO dello strumento).

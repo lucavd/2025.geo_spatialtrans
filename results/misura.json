@@ -1,31 +1,31 @@
 {
- "valore": 0.8235655637603532,
- "se": 0.4006592345955231,
+ "valore": 0.20022639442760648,
+ "se": 0.47033536976821727,
  "voci": {
-  "stroma M-5": 2.6155,
-  "tumour M-4": 1.7439,
-  "stroma M-6": 0.7862,
-  "tumour M-5": 0.7706,
-  "tumour M-1": 0.506,
-  "tumour M-2": -0.5404,
-  "stroma M-1": -0.5513,
-  "stroma M-4": -0.5617,
-  "stroma M-2": -0.5742,
-  "tumour M-6": -0.6371,
-  "stroma M-3": -0.821,
-  "tumour M-3": -0.9433
+  "stroma M-5": 1.675,
+  "stroma M-4": 0.8776,
+  "tumour M-1": 0.5722,
+  "tumour M-4": 0.292,
+  "tumour M-5": -0.4904,
+  "tumour M-2": -0.5253,
+  "stroma M-1": -0.5538,
+  "stroma M-2": -0.5637,
+  "tumour M-6": -0.6063,
+  "stroma M-6": -0.7561,
+  "stroma M-3": -0.7957,
+  "tumour M-3": -0.8913
  },
  "affermazioni": {
   "A5": {
    "valore": -0.600000000000001,
-   "se": 0.06577357434061787,
+   "se": 0.06486941899508769,
    "punteggio": "guadagno sulla verita permutata",
-   "simulatore": "Ynuc"
+   "simulatore": "Ysub"
   },
   "A2": {
    "valore": 2,
-   "se": 2.3408755284155642,
-   "simulatore": "Ynuc"
+   "se": 2.3195861975112053,
+   "simulatore": "Ysub"
   },
   "A4": {
    "valore": 3.1082044941062543,
@@ -35,11 +35,11 @@
     "se": 0.48522305203733634,
     "esito": "non regge"
    },
-   "nota": "catene U e C misurate su B in S9; non misurata con il simulatore di C1"
+   "nota": "catene U e C misurate su B in S9; non misurata con il simulatore di C3"
   }
  },
- "fonte": "results/costruzione/C1/D.json",
+ "fonte": "results/costruzione/C3/D.json",
  "tetto_misurato": 0.336461,
- "nota": "A1 = D(Ynuc), simulatore dopo la regola 1 di REGOLA_C1; stimatore appaiato (S3c), intervallo ii",
+ "nota": "A1 = D(Ysub), simulatore dopo le regole 1 e 2 di REGOLA_C3; stimatore appaiato (S3c), intervallo ii",
  "controlli_passati": true
 }

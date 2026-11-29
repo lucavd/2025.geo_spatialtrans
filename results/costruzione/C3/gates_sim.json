@@ -1,0 +1,12 @@
+{
+ "G-ONE": true,
+ "G-ID": true,
+ "G-TRUTH": true,
+ "n": {
+  "Y0": 10,
+  "Ysub": 10,
+  "Ysp": 10,
+  "Yden": 10
+ },
+ "umi_total_rel_max": 0.0003804534923368408
+}
