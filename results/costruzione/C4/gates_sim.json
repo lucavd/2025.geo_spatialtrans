@@ -1,0 +1,15 @@
+{
+ "G-ONE": true,
+ "G-GEO": true,
+ "n": {
+  "Y0": 10,
+  "Ygeo": 10,
+  "Ypos": 10
+ },
+ "umi_total_rel_max": 0.003260822306923039,
+ "n_cells_mean": {
+  "Y0": 1920.9,
+  "Ygeo": 1929.5,
+  "Ypos": 1929.8
+ }
+}

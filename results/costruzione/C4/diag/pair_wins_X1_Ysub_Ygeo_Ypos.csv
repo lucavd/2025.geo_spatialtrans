@@ -1,0 +1,9 @@
+arm,tissue,n,cluster_gt_area,b2c_gt_naive,b2c_gt_gene
+X1,stroma,5,5,5,5
+X1,tumour,5,5,4,4
+Ygeo,stroma,5,0,2,2
+Ygeo,tumour,5,0,0,0
+Ypos,stroma,5,0,2,2
+Ypos,tumour,5,0,0,0
+Ysub,stroma,5,0,0,0
+Ysub,tumour,5,0,0,0
