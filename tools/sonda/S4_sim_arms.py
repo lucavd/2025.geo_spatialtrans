@@ -10,6 +10,7 @@ interruttore per componente; ogni componente e' B (come S3_sim_B) oppure V (pres
   prof B: geni ~ Multinomiale(n, profilo medio del tipo, parametri di B)
        V: geni ~ Multinomiale(n, profilo della cellula vera sorgente = conteggi del suo nucleo allargato da bin2cell in V, normalizzati);
           se quella cellula ha < 20 UMI si usa il profilo medio del tipo
+C4: bin_weight anche con geo V (nuclei veri di un'area sorgente, tools/sonda/C4_sim_geo.py).
 C3: cell_scale(ctype) -> fattore per cellula sul numero dei suoi UMI (totale atteso invariato); assente = invariato.
 C2: cell_profile(ww, t, n) -> geni per trascritto delle cellule ww (ordine di ww, n ciascuna), solo con prof B; assente = invariato.
 Bracci: Y (typ V), G (geo V), U (dens V), A (geo, typ, dens V), AE (A + prof V). Seme default_rng([20261129, id del braccio, i, k]).
@@ -75,7 +76,7 @@ def simulate(x, y, in_tissue, lab_v, umi_v, Xexp, real_type, par, P, types, spec
     size = np.bincount(cell, minlength=n + 1)[1:]
     wtb = None                                                           # C1: peso per quadratino in tissue (densita' per distanza dal nucleo)
     if bin_weight is not None:
-        assert spec["geo"] == "B" and spec["dens"] == "B" and spec["prof"] == "B"
+        assert spec["dens"] == "B" and spec["prof"] == "B"                     # C4: anche con geo V
         wtb = np.asarray(bin_weight(x, y, tb, label), float); assert wtb.shape == (len(tb),) and bool((wtb > 0).all())
         Wc = np.bincount(cell, weights=wtb, minlength=n + 1)[1:]
     if cell_scale is not None:                                           # C3: densita' di RNA per cellula, totale atteso invariato
