@@ -1,0 +1,467 @@
+{
+ "fits": {
+  "tumour M5": {
+   "slope_fit": 1.7397123641237093,
+   "r": 0.4710407751199926,
+   "slope_ratio": 1.659211676878568
+  },
+  "tumour M6": {
+   "slope_fit": 0.5526940343863529,
+   "r": 0.5035118669298148,
+   "slope_ratio": -0.02760864687845565
+  },
+  "stroma M5": {
+   "slope_fit": 2.6741171636497394,
+   "r": 0.8567557019976144,
+   "slope_ratio": 2.5376909546018336
+  },
+  "stroma M6": {
+   "slope_fit": 0.39750395337724753,
+   "r": 0.4902967875220947,
+   "slope_ratio": 0.615351212275108
+  }
+ },
+ "D": {
+  "Gm_fit": 0.775624116509224,
+  "Gm_ratio": 0.7716715687120009,
+  "Ycp_fit": -0.33940768327750265,
+  "Ycp_ratio": -0.34646868824322846,
+  "Ymix_fit": 0.3808963561093951,
+  "Ymix_ratio": 0.37310255064174014,
+  "Ynuc": 0.8235655637603532
+ },
+ "q": [
+  {
+   "A": "tumour",
+   "arm": "Gm_fit",
+   "measure": "M-1",
+   "q": 0.25599304188179006
+  },
+  {
+   "A": "tumour",
+   "arm": "Gm_fit",
+   "measure": "M-2",
+   "q": -0.2919822409912787
+  },
+  {
+   "A": "tumour",
+   "arm": "Gm_fit",
+   "measure": "M-3",
+   "q": -0.8512983229198221
+  },
+  {
+   "A": "tumour",
+   "arm": "Gm_fit",
+   "measure": "M-4",
+   "q": 3.0410815885423617
+  },
+  {
+   "A": "tumour",
+   "arm": "Gm_fit",
+   "measure": "M-5",
+   "q": 0.34453312891388
+  },
+  {
+   "A": "tumour",
+   "arm": "Gm_fit",
+   "measure": "M-6",
+   "q": -0.4028683221652265
+  },
+  {
+   "A": "tumour",
+   "arm": "Gm_ratio",
+   "measure": "M-1",
+   "q": 0.25599304188179006
+  },
+  {
+   "A": "tumour",
+   "arm": "Gm_ratio",
+   "measure": "M-2",
+   "q": -0.2919822409912787
+  },
+  {
+   "A": "tumour",
+   "arm": "Gm_ratio",
+   "measure": "M-3",
+   "q": -0.8512983229198221
+  },
+  {
+   "A": "tumour",
+   "arm": "Gm_ratio",
+   "measure": "M-4",
+   "q": 3.0410815885423617
+  },
+  {
+   "A": "tumour",
+   "arm": "Gm_ratio",
+   "measure": "M-5",
+   "q": 0.35600472141147305
+  },
+  {
+   "A": "tumour",
+   "arm": "Gm_ratio",
+   "measure": "M-6",
+   "q": -0.4060840315373995
+  },
+  {
+   "A": "tumour",
+   "arm": "Ycp_fit",
+   "measure": "M-1",
+   "q": 0.25599304188179006
+  },
+  {
+   "A": "tumour",
+   "arm": "Ycp_fit",
+   "measure": "M-2",
+   "q": -0.2919822409912787
+  },
+  {
+   "A": "tumour",
+   "arm": "Ycp_fit",
+   "measure": "M-3",
+   "q": -1.0468530607777147
+  },
+  {
+   "A": "tumour",
+   "arm": "Ycp_fit",
+   "measure": "M-4",
+   "q": 3.0410815885423617
+  },
+  {
+   "A": "tumour",
+   "arm": "Ycp_fit",
+   "measure": "M-5",
+   "q": -0.9054615481905954
+  },
+  {
+   "A": "tumour",
+   "arm": "Ycp_fit",
+   "measure": "M-6",
+   "q": -0.17072054139601658
+  },
+  {
+   "A": "tumour",
+   "arm": "Ycp_ratio",
+   "measure": "M-1",
+   "q": 0.25599304188179006
+  },
+  {
+   "A": "tumour",
+   "arm": "Ycp_ratio",
+   "measure": "M-2",
+   "q": -0.2919822409912787
+  },
+  {
+   "A": "tumour",
+   "arm": "Ycp_ratio",
+   "measure": "M-3",
+   "q": -1.0468530607777147
+  },
+  {
+   "A": "tumour",
+   "arm": "Ycp_ratio",
+   "measure": "M-4",
+   "q": 3.0410815885423617
+  },
+  {
+   "A": "tumour",
+   "arm": "Ycp_ratio",
+   "measure": "M-5",
+   "q": -0.863146130699431
+  },
+  {
+   "A": "tumour",
+   "arm": "Ycp_ratio",
+   "measure": "M-6",
+   "q": -0.40474688670697956
+  },
+  {
+   "A": "tumour",
+   "arm": "Ymix_fit",
+   "measure": "M-1",
+   "q": 0.25599304188179006
+  },
+  {
+   "A": "tumour",
+   "arm": "Ymix_fit",
+   "measure": "M-2",
+   "q": -0.2919822409912787
+  },
+  {
+   "A": "tumour",
+   "arm": "Ymix_fit",
+   "measure": "M-3",
+   "q": -0.4406145860306102
+  },
+  {
+   "A": "tumour",
+   "arm": "Ymix_fit",
+   "measure": "M-4",
+   "q": 3.0410815885423617
+  },
+  {
+   "A": "tumour",
+   "arm": "Ymix_fit",
+   "measure": "M-5",
+   "q": -0.7144848377109573
+  },
+  {
+   "A": "tumour",
+   "arm": "Ymix_fit",
+   "measure": "M-6",
+   "q": -0.12272037399224166
+  },
+  {
+   "A": "tumour",
+   "arm": "Ymix_ratio",
+   "measure": "M-1",
+   "q": 0.25599304188179006
+  },
+  {
+   "A": "tumour",
+   "arm": "Ymix_ratio",
+   "measure": "M-2",
+   "q": -0.2919822409912787
+  },
+  {
+   "A": "tumour",
+   "arm": "Ymix_ratio",
+   "measure": "M-3",
+   "q": -0.4406145860306102
+  },
+  {
+   "A": "tumour",
+   "arm": "Ymix_ratio",
+   "measure": "M-4",
+   "q": 3.0410815885423617
+  },
+  {
+   "A": "tumour",
+   "arm": "Ymix_ratio",
+   "measure": "M-5",
+   "q": -0.6732642429737408
+  },
+  {
+   "A": "tumour",
+   "arm": "Ymix_ratio",
+   "measure": "M-6",
+   "q": -0.407510341056525
+  },
+  {
+   "A": "stroma",
+   "arm": "Gm_fit",
+   "measure": "M-1",
+   "q": -0.30391673411112535
+  },
+  {
+   "A": "stroma",
+   "arm": "Gm_fit",
+   "measure": "M-2",
+   "q": -0.3296846028117459
+  },
+  {
+   "A": "stroma",
+   "arm": "Gm_fit",
+   "measure": "M-3",
+   "q": -0.6028635479249339
+  },
+  {
+   "A": "stroma",
+   "arm": "Gm_fit",
+   "measure": "M-4",
+   "q": -0.3154859369115317
+  },
+  {
+   "A": "stroma",
+   "arm": "Gm_fit",
+   "measure": "M-5",
+   "q": 6.284424324866021
+  },
+  {
+   "A": "stroma",
+   "arm": "Gm_fit",
+   "measure": "M-6",
+   "q": 0.3911808649601847
+  },
+  {
+   "A": "stroma",
+   "arm": "Gm_ratio",
+   "measure": "M-1",
+   "q": -0.30391673411112535
+  },
+  {
+   "A": "stroma",
+   "arm": "Gm_ratio",
+   "measure": "M-2",
+   "q": -0.3296846028117459
+  },
+  {
+   "A": "stroma",
+   "arm": "Gm_ratio",
+   "measure": "M-3",
+   "q": -0.6028635479249339
+  },
+  {
+   "A": "stroma",
+   "arm": "Gm_ratio",
+   "measure": "M-4",
+   "q": -0.3154859369115317
+  },
+  {
+   "A": "stroma",
+   "arm": "Gm_ratio",
+   "measure": "M-5",
+   "q": 6.31230760901372
+  },
+  {
+   "A": "stroma",
+   "arm": "Gm_ratio",
+   "measure": "M-6",
+   "q": 0.28165257585977765
+  },
+  {
+   "A": "stroma",
+   "arm": "Ycp_fit",
+   "measure": "M-1",
+   "q": -0.30391673411112535
+  },
+  {
+   "A": "stroma",
+   "arm": "Ycp_fit",
+   "measure": "M-2",
+   "q": -0.3296846028117459
+  },
+  {
+   "A": "stroma",
+   "arm": "Ycp_fit",
+   "measure": "M-3",
+   "q": -0.7199731531932414
+  },
+  {
+   "A": "stroma",
+   "arm": "Ycp_fit",
+   "measure": "M-4",
+   "q": -0.3154859369115317
+  },
+  {
+   "A": "stroma",
+   "arm": "Ycp_fit",
+   "measure": "M-5",
+   "q": -0.3906302771800538
+  },
+  {
+   "A": "stroma",
+   "arm": "Ycp_fit",
+   "measure": "M-6",
+   "q": -0.20473744047446682
+  },
+  {
+   "A": "stroma",
+   "arm": "Ycp_ratio",
+   "measure": "M-1",
+   "q": -0.30391673411112535
+  },
+  {
+   "A": "stroma",
+   "arm": "Ycp_ratio",
+   "measure": "M-2",
+   "q": -0.3296846028117459
+  },
+  {
+   "A": "stroma",
+   "arm": "Ycp_ratio",
+   "measure": "M-3",
+   "q": -0.7199731531932414
+  },
+  {
+   "A": "stroma",
+   "arm": "Ycp_ratio",
+   "measure": "M-4",
+   "q": -0.3154859369115317
+  },
+  {
+   "A": "stroma",
+   "arm": "Ycp_ratio",
+   "measure": "M-5",
+   "q": -0.19191338317916445
+  },
+  {
+   "A": "stroma",
+   "arm": "Ycp_ratio",
+   "measure": "M-6",
+   "q": -0.2698591242377405
+  },
+  {
+   "A": "stroma",
+   "arm": "Ymix_fit",
+   "measure": "M-1",
+   "q": -0.30391673411112535
+  },
+  {
+   "A": "stroma",
+   "arm": "Ymix_fit",
+   "measure": "M-2",
+   "q": -0.3296846028117459
+  },
+  {
+   "A": "stroma",
+   "arm": "Ymix_fit",
+   "measure": "M-3",
+   "q": 0.19695711540123734
+  },
+  {
+   "A": "stroma",
+   "arm": "Ymix_fit",
+   "measure": "M-4",
+   "q": -0.3154859369115317
+  },
+  {
+   "A": "stroma",
+   "arm": "Ymix_fit",
+   "measure": "M-5",
+   "q": 0.9824421421686328
+  },
+  {
+   "A": "stroma",
+   "arm": "Ymix_fit",
+   "measure": "M-6",
+   "q": -0.21660016626554965
+  },
+  {
+   "A": "stroma",
+   "arm": "Ymix_ratio",
+   "measure": "M-1",
+   "q": -0.30391673411112535
+  },
+  {
+   "A": "stroma",
+   "arm": "Ymix_ratio",
+   "measure": "M-2",
+   "q": -0.3296846028117459
+  },
+  {
+   "A": "stroma",
+   "arm": "Ymix_ratio",
+   "measure": "M-3",
+   "q": 0.19695711540123734
+  },
+  {
+   "A": "stroma",
+   "arm": "Ymix_ratio",
+   "measure": "M-4",
+   "q": -0.3154859369115317
+  },
+  {
+   "A": "stroma",
+   "arm": "Ymix_ratio",
+   "measure": "M-5",
+   "q": 1.1763393613653703
+  },
+  {
+   "A": "stroma",
+   "arm": "Ymix_ratio",
+   "measure": "M-6",
+   "q": -0.23744626275973452
+  }
+ ]
+}

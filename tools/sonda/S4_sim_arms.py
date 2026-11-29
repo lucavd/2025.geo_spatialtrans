@@ -10,6 +10,7 @@ interruttore per componente; ogni componente e' B (come S3_sim_B) oppure V (pres
   prof B: geni ~ Multinomiale(n, profilo medio del tipo, parametri di B)
        V: geni ~ Multinomiale(n, profilo della cellula vera sorgente = conteggi del suo nucleo allargato da bin2cell in V, normalizzati);
           se quella cellula ha < 20 UMI si usa il profilo medio del tipo
+C2: cell_profile(ww, t, n) -> geni per trascritto delle cellule ww (ordine di ww, n ciascuna), solo con prof B; assente = invariato.
 Bracci: Y (typ V), G (geo V), U (dens V), A (geo, typ, dens V), AE (A + prof V). Seme default_rng([20261129, id del braccio, i, k]).
 Fuori tessuto zero conteggi; nessuno spostamento, striscia o fondo. Uscite nel formato di F3.1 in $S4_ROOT/runs/<braccio>/<unit>_k<k>/
 (bins, X, genes, cells) piu' S4_check.json e cells_src.parquet (cellula vera sorgente, solo per controllo).
@@ -36,13 +37,14 @@ def real_cells(x, y, lab):
     return ids, cxy, pos
 
 
-def simulate(x, y, in_tissue, lab_v, umi_v, Xexp, real_type, par, P, types, spec, rng, type_source=None, bin_weight=None, keep_out=None):
+def simulate(x, y, in_tissue, lab_v, umi_v, Xexp, real_type, par, P, types, spec, rng, type_source=None, bin_weight=None, keep_out=None, cell_profile=None):
     """Nucleo del simulatore (puro, testabile).
     x, y: centri dei quadratini (um); in_tissue: bool; lab_v: etichette dei nuclei veri per quadratino (0 = nessuno);
     umi_v: UMI veri per quadratino; Xexp: csr (cellule vere x geni) conteggi dei nuclei allargati, righe nell'ordine di ids di real_cells;
     real_type: array (cellule vere) di indici di tipo in `types` o -1 se non tipizzata; par: parametri di B; P: profili (tipi x geni).
     Restituisce label (nucleo per quadratino), righe/colonne dei trascritti, tipo per cellula, sorgente per cellula, diagnostica."""
     nb = len(x); tb = np.flatnonzero(in_tissue); ids, cxy, pos = real_cells(x, y, lab_v)
+    if cell_profile is not None: assert spec["prof"] == "B"
     cxy_t = cxy                                                          # S6: type_source = (baricentri, tipi) di un'altra sorgente
     if type_source is not None:                                          # dei tipi, solo con geometria B e tipi veri (braccio Y)
         assert spec["geo"] == "B" and spec["typ"] == "V"; cxy_t, real_type = type_source
@@ -91,7 +93,10 @@ def simulate(x, y, in_tissue, lab_v, umi_v, Xexp, real_type, par, P, types, spec
             w = np.flatnonzero(ctype == t)
             for c0 in range(0, len(w), 200):
                 ww = w[c0:c0 + 200]; Gm = rng.multinomial(ncnt[ww], P[t]); ci, gi = np.nonzero(Gm); mm = Gm[ci, gi]
-                cc = np.repeat(ww[ci], mm); cc_all.append(cc); gi_all.append(np.repeat(gi, mm))
+                cc = np.repeat(ww[ci], mm); cc_all.append(cc)
+                if cell_profile is None: gi_all.append(np.repeat(gi, mm))
+                else:                                                    # C2: geni da un profilo per cellula, flusso separato; stesse
+                    g2 = np.asarray(cell_profile(ww, t, ncnt[ww]), np.int64); assert len(g2) == len(cc); gi_all.append(g2)  # cellule e quadratini
                 if spec["dens"] == "B" and wtb is not None:              # C1: inversa della ripartizione dei pesi, stesse estrazioni
                     uu = rng.random(len(cc)); pz = np.searchsorted(Gw, base[cc] + uu * Wc[cc], side="right")
                     rows_all.append(tb_sorted[np.clip(pz, start[cc], start[cc] + size[cc] - 1)])
