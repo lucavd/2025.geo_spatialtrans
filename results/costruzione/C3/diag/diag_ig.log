@@ -1,0 +1,12 @@
+
+stroma | profilo del banale (params): quota Ig nel profilo linfoide = 0.246
+  geni piu' alti del profilo linfoide: IGKC 0.164, IGHG1 0.053, IGHA1 0.015, TMSB4X 0.007, JCHAIN 0.007, CD74 0.005, B2M 0.005, MT-CO3 0.005
+  cellule linfoidi vere: n=4038, quota con Ig>30%: 0.264; UMI mediani Ig-alte 396, Ig-basse 238
+  quota degli UMI linfoidi totali dalle cellule Ig-alte: 0.374
+  istogramma della quota Ig per cellula (bordi 0,.05,.1,.3,.5,.7,1): [1431, 349, 1192, 694, 344, 28]
+
+tumour | profilo del banale (params): quota Ig nel profilo linfoide = 0.231
+  geni piu' alti del profilo linfoide: IGKC 0.151, IGHG1 0.057, IGHA1 0.010, MT-CO3 0.009, TMSB4X 0.008, MT-ATP6 0.006, CD74 0.005, B2M 0.005
+  cellule linfoidi vere: n=1320, quota con Ig>30%: 0.238; UMI mediani Ig-alte 409, Ig-basse 234
+  quota degli UMI linfoidi totali dalle cellule Ig-alte: 0.323
+  istogramma della quota Ig per cellula (bordi 0,.05,.1,.3,.5,.7,1): [406, 173, 426, 220, 87, 8]

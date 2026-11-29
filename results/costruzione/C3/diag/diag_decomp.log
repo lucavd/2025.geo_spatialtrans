@@ -1,0 +1,29 @@
+stroma Ynuc M5 arm 0.875 V 0.584 | arm cond x V comp 0.837 | gap 0.291: composizione 0.038, accordo per tipo 0.253
+stroma Gm M5 arm 0.841 V 0.584 | arm cond x V comp 0.779 | gap 0.257: composizione 0.061, accordo per tipo 0.196
+stroma Ycp M5 arm 0.722 V 0.584 | arm cond x V comp 0.636 | gap 0.138: composizione 0.086, accordo per tipo 0.052
+stroma Ymix M5 arm 0.754 V 0.584 | arm cond x V comp 0.694 | gap 0.170: composizione 0.060, accordo per tipo 0.110
+stroma AE M5 arm 0.619 V 0.584 | arm cond x V comp 0.613 | gap 0.035: composizione 0.006, accordo per tipo 0.029
+stroma accordo per tipo (V, Ynuc, Gm, Ycp):
+arm                     V  Ynuc    Gm   Ycp    AE
+nuc_type                                         
+Airway epithelium    0.15  0.23  0.28  0.19  0.17
+Alveolar epithelium  0.93  1.00  0.98  0.94  0.95
+Blood vessels        0.65  0.88  0.89  0.66  0.65
+Fibroblast lineage   0.85  0.99  0.99  0.90  0.85
+Lymphoid             0.42  0.90  0.73  0.51  0.48
+Myeloid              0.92  0.99  0.99  0.97  0.95
+Smooth muscle        0.87  0.99  0.99  0.93  0.91
+tumour Ynuc M5 arm 0.581 V 0.402 | arm cond x V comp 0.479 | gap 0.179: composizione 0.102, accordo per tipo 0.077
+tumour Gm M5 arm 0.587 V 0.402 | arm cond x V comp 0.480 | gap 0.185: composizione 0.107, accordo per tipo 0.078
+tumour Ycp M5 arm 0.533 V 0.402 | arm cond x V comp 0.435 | gap 0.132: composizione 0.099, accordo per tipo 0.033
+tumour Ymix M5 arm 0.520 V 0.402 | arm cond x V comp 0.435 | gap 0.119: composizione 0.086, accordo per tipo 0.033
+tumour AE M5 arm 0.414 V 0.402 | arm cond x V comp 0.404 | gap 0.012: composizione 0.010, accordo per tipo 0.002
+tumour accordo per tipo (V, Ynuc, Gm, Ycp):
+arm                     V  Ynuc    Gm   Ycp    AE
+nuc_type                                         
+Airway epithelium    0.04  0.04  0.07  0.07  0.03
+Alveolar epithelium  0.95  0.99  0.98  0.96  0.98
+Blood vessels        0.43  0.81  0.78  0.52  0.41
+Fibroblast lineage   0.79  0.99  0.99  0.89  0.83
+Lymphoid             0.43  0.79  0.68  0.47  0.44
+Myeloid              0.97  1.00  1.00  0.99  0.98

@@ -1,0 +1,67 @@
+                M5  dis_second_is_nuc  singlet  singlet_agree  singlet_dis
+A      arm                                                                
+stroma AE    0.619              0.226    0.761          0.795        0.673
+       Gm    0.841              0.109    0.710          0.748        0.362
+       V     0.584              0.246    0.671          0.735        0.551
+       Ycp   0.722              0.169    0.860          0.903        0.727
+       Ymix  0.754              0.153    0.494          0.556        0.210
+       Ynuc  0.875              0.079    0.659          0.663        0.410
+tumour AE    0.414              0.239    0.852          0.862        0.828
+       Gm    0.587              0.175    0.739          0.679        0.778
+       V     0.402              0.261    0.771          0.806        0.721
+       Ycp   0.533              0.194    0.837          0.848        0.798
+       Ymix  0.520              0.162    0.539          0.475        0.550
+       Ynuc  0.581              0.176    0.701          0.613        0.771
+
+stroma: disaccordi piu' frequenti nel vero (quota dei quadratini con nucleo)
+arm                                        AE     Gm      V    Ycp   Ymix   Ynuc
+nuc_type           first                                                        
+Lymphoid           Fibroblast lineage   0.146  0.062  0.156  0.097  0.080  0.023
+Airway epithelium  Alveolar epithelium  0.101  0.072  0.109  0.062  0.072  0.079
+Lymphoid           Myeloid              0.030  0.000  0.033  0.010  0.007  0.000
+Fibroblast lineage Alveolar epithelium  0.011  0.000  0.010  0.004  0.004  0.000
+Lymphoid           Lymphatic EC         0.006  0.000  0.009  0.003  0.002  0.000
+Blood vessels      Fibroblast lineage   0.008  0.009  0.009  0.011  0.014  0.008
+Smooth muscle      Fibroblast lineage   0.007  0.003  0.008  0.009  0.010  0.001
+Lymphoid           Blood vessels        0.005  0.001  0.008  0.004  0.003  0.000
+stroma: composizione per tipo del nucleo
+arm                          AE     Gm      V    Ycp   Ymix   Ynuc
+nuc_type                                                          
+Airway epithelium         0.134  0.103  0.143  0.089  0.103  0.105
+Alveolar epithelium       0.042  0.039  0.033  0.055  0.028  0.038
+Blood vessels             0.061  0.098  0.062  0.092  0.102  0.100
+Fibroblast lineage        0.191  0.240  0.198  0.230  0.223  0.238
+Hematopoietic stem cells  0.001  0.000  0.002  0.002  0.001  0.000
+Lymphatic EC              0.016  0.012  0.014  0.015  0.014  0.012
+Lymphoid                  0.380  0.235  0.375  0.242  0.245  0.233
+Mesothelium               0.002  0.003  0.002  0.003  0.003  0.003
+Myeloid                   0.048  0.052  0.046  0.052  0.053  0.052
+Smooth muscle             0.125  0.218  0.125  0.220  0.228  0.219
+Submucosal Gland          0.001  0.000  0.001  0.000  0.000  0.000
+
+tumour: disaccordi piu' frequenti nel vero (quota dei quadratini con nucleo)
+arm                                        AE     Gm      V    Ycp   Ymix   Ynuc
+nuc_type           first                                                        
+Airway epithelium  Alveolar epithelium  0.460  0.351  0.461  0.318  0.361  0.371
+Lymphoid           Fibroblast lineage   0.026  0.027  0.029  0.034  0.031  0.017
+Airway epithelium  Myeloid              0.010  0.004  0.016  0.011  0.006  0.003
+Blood vessels      Alveolar epithelium  0.011  0.007  0.012  0.017  0.024  0.007
+Fibroblast lineage Alveolar epithelium  0.009  0.001  0.011  0.007  0.005  0.001
+Airway epithelium  Fibroblast lineage   0.007  0.001  0.011  0.005  0.003  0.001
+Lymphoid           Alveolar epithelium  0.008  0.000  0.008  0.005  0.004  0.000
+Blood vessels      Fibroblast lineage   0.006  0.007  0.007  0.011  0.012  0.006
+tumour: composizione per tipo del nucleo
+arm                          AE     Gm      V    Ycp   Ymix   Ynuc
+nuc_type                                                          
+Airway epithelium         0.499  0.383  0.511  0.363  0.384  0.393
+Alveolar epithelium       0.090  0.097  0.081  0.104  0.076  0.090
+Blood vessels             0.041  0.074  0.042  0.075  0.098  0.074
+Fibroblast lineage        0.083  0.117  0.086  0.114  0.110  0.116
+Hematopoietic stem cells  0.002  0.001  0.002  0.003  0.002  0.002
+Lymphatic EC              0.004  0.008  0.003  0.007  0.011  0.008
+Lymphoid                  0.081  0.087  0.080  0.089  0.084  0.086
+Mesothelium               0.003  0.003  0.003  0.006  0.004  0.003
+Myeloid                   0.179  0.185  0.176  0.195  0.186  0.183
+Smooth muscle             0.018  0.044  0.017  0.043  0.046  0.044
+
+controllo M-5: max |diff| = 0.0  mancanti: 0  n chain NaN: 0

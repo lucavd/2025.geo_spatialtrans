@@ -1,0 +1,48 @@
+
+stroma: medie per braccio
+          umi  n_exp_bins  nn_dist  other  fibro  n_nbr  fibro_nbr  lymph_nbr
+arm                                                                          
+V     319.007      19.217    7.074  0.301  0.094  6.792      0.106      0.800
+Ycp   361.278      24.263    8.497  0.274  0.093  2.591      0.127      0.744
+Ynuc  359.166      24.110    8.415  0.127  0.049  2.596      0.101      0.808
+stroma: quota di altri marcatori per quartile di UMI (colonne)
+umi_q      0      1      2      3
+arm                              
+V      0.323  0.341  0.324  0.218
+Ycp    0.266  0.278  0.291  0.262
+Ynuc   0.128  0.128  0.126  0.126
+stroma: quota di marcatori dei fibroblasti per quota di vicini fibroblastici
+fn        0  0-.25  .25-.5   .5-1
+arm                              
+V     0.067  0.132   0.150  0.162
+Ycp   0.087  0.097   0.105  0.130
+Ynuc  0.049  0.053   0.050  0.050
+fn       0  0-.25  .25-.5  .5-1
+arm                            
+V     2401    887     427   140
+Ycp   1722    126     256   178
+Ynuc  1787     99     201   137
+
+tumour: medie per braccio
+          umi  n_exp_bins  nn_dist  other  fibro  n_nbr  fibro_nbr  lymph_nbr
+arm                                                                          
+V     336.722      20.777    7.381  0.302  0.088  5.413      0.131      0.705
+Ycp   642.623      29.215    9.277  0.306  0.092  2.235      0.126      0.606
+Ynuc  640.574      29.159    9.195  0.150  0.051  2.255      0.106      0.683
+tumour: quota di altri marcatori per quartile di UMI (colonne)
+umi_q      0      1      2      3
+arm                              
+V      0.367  0.340  0.271  0.229
+Ycp    0.290  0.301  0.296  0.339
+Ynuc   0.150  0.151  0.150  0.150
+tumour: quota di marcatori dei fibroblasti per quota di vicini fibroblastici
+fn        0  0-.25  .25-.5   .5-1
+arm                              
+V     0.069  0.105   0.128  0.159
+Ycp   0.088  0.069   0.097  0.129
+Ynuc  0.050  0.049   0.053  0.050
+fn      0  0-.25  .25-.5  .5-1
+arm                           
+V     804    205     169    71
+Ycp   512     35      81    47
+Ynuc  529     21      71    38
