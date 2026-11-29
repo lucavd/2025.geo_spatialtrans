@@ -99,3 +99,28 @@ Un'area (H2 tumore 1) in `/mnt/micron/geo_spatialtrans/C4_costr_dev`, nessuna mi
 [^nn]: results/costruzione/C4/diag/ratio_by_nn_X1_B_Ynuc_Ysub_H2real_H1real.csv
 [^rad]: results/costruzione/C4/diag/radial_X1_B_Ynuc_Ysub_H2real_H1real.csv
 [^s4]: results/sonda/S4/D.json
+
+# Esito (scritto dopo il calcolo, 2026-11-29; le sezioni sopra non sono cambiate)
+
+Da `results/costruzione/C4/A5.json`, `D.json`, `gates_sim.json`, `diag/*_X1_Ysub_Ygeo_Ypos.csv`, `grev_C4.json`. Cancelli: G-CODE 16/16; G-ONE 10/10 (Y0 = Ysub bit per bit); G-GEO 30/30 (UMI totali entro 0,33 % di Ysub); G-INT: D e intervalli di C3 ritrovati (84 valori, scarto 0), A5(Ysub) = C3, G-PAIR, G-MD5 (424 file); G-REV (sotto-agente con codice proprio: 208 quantità, scarto massimo 1,1e-16).
+
+Correzione dello strumento di un cancello: il confronto «A5 di Y0 per area = Ysub di C3» in `C4_A5.py` dava falso perché prendeva Y0 dal JSON e Ysub da un CSV riletto (la rilettura del CSV in pandas non restituisce sempre l'ultima cifra binaria). Rilette entrambe dai CSV, le 50 righe coincidono esattamente (punteggio, punteggio permutato, cellule tenute); A5 identico (−0,600, se 0,06487). Il cancello è passato nella sostanza; il codice non è stato cambiato dopo il calcolo.
+
+| regola o attesa | valore | esito |
+|---|---|---|
+| 1, pezzo: A5(Ygeo) − A5(Ysub) | 0,000 (−0,004; 0,004) | non entra: colpo sull'ipotesi; il simulatore resta Ysub |
+| 2, CP-SHAPE: A5(Ygeo) − A5(Ypos) | −0,017 (−0,182; 0,148) | non passa |
+| 3, A5 (Ysub) | −0,600 ± 0,065 | non regge |
+| 4, A1 (Ysub) | 0,200, se 0,470 | regge (con Ygeo: −0,487, se 0,772, reggerebbe) |
+| 5, uscita di G1 | estremo inferiore −0,777 | non scatta |
+| 6, A2 (Ysub) | 2, se 2,32 | come C3 |
+| P1: A5(Ygeo) circa −0,3 | −0,600 (Ypos −0,583) | registro |
+| P2: rapporto b2c / E-naive di Ygeo fra 0,85 e 0,97, Ypos sotto | Ygeo 0,908 stroma, 0,862 tumore; Ypos 0,907 e 0,858 (sotto di 0,0007 e 0,004, senza incertezza) | confermata alla lettera; forma e posizione non si distinguono |
+| P3: E-cluster > E-area in ≥ 7/10 | 0/10 | smentita |
+| P4: b2c > E-naive in ≥ 7/10 | 2/10 (2 stroma, 0 tumore) | smentita |
+| P5: D(Ygeo) − D(Ysub) contiene 0 | −0,687 (−1,877; 0,502) | confermata |
+| P6: CP-SHAPE passa | vedi sopra | smentita |
+
+Guadagni medi (Ysub → Ygeo): b2c 0,622 → 0,646, E-naive 0,670 → 0,671, E-area 0,717 → 0,737, E-cluster 0,693 → 0,703; X1: 0,199; 0,187; 0,205; 0,208. Classifica invariata, tau 0,4. La geometria di Ygeo è quella del vero: allungamento mediano 1,69 e 1,59 (X1 1,71 e 1,61), vicini entro 6 µm 0,31 e 0,15 (X1 0,27 e 0,14).
+
+Lettura: il meccanismo dei punti 3 e 5 si è spostato come previsto (P2), ma la classifica no; quindi nel simulato la classifica non dipende dal rapporto dei conteggi. Ipotesi per il bilancio, non provata: nel simulato la verità di una cellula sono i suoi UMI realizzati, di cui i conteggi assegnati sono un sottoinsieme; il coseno cresce con la quota raccolta (tau fra conteggi e guadagno 0,8 in 20 aree su 20 di B). In X1 la verità è una misura indipendente (Xenium). Regola 8: nessuna seconda prova sulla geometria; il residuo va a Luca prima della conferma.

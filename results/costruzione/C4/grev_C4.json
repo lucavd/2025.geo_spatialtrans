@@ -1,0 +1,1261 @@
+{
+ "quantities": [
+  {
+   "name": "A5.arms.Ysub.T5",
+   "recorded": 0.9999999999999999,
+   "recomputed": 0.9999999999999999,
+   "abs_diff": 0
+  },
+  {
+   "name": "A5.arms.Ysub.S5c",
+   "recorded": 0.39999999999999925,
+   "recomputed": 0.39999999999999925,
+   "abs_diff": 0
+  },
+  {
+   "name": "A5.arms.Ysub.A5",
+   "recorded": -0.600000000000001,
+   "recomputed": -0.600000000000001,
+   "abs_diff": 0
+  },
+  {
+   "name": "A5.arms.Ysub.T5_se",
+   "recorded": 0.06043894798237686,
+   "recomputed": 0.06043894798237686,
+   "abs_diff": 0
+  },
+  {
+   "name": "A5.arms.Ysub.S5c_se",
+   "recorded": 0.030470341659726622,
+   "recomputed": 0.030470341659726622,
+   "abs_diff": 0
+  },
+  {
+   "name": "A5.arms.Ysub.A5_se",
+   "recorded": 0.06486941899508769,
+   "recomputed": 0.06486941899508769,
+   "abs_diff": 0
+  },
+  {
+   "name": "A5.arms.Ygeo.T5",
+   "recorded": 0.9999999999999999,
+   "recomputed": 0.9999999999999999,
+   "abs_diff": 0
+  },
+  {
+   "name": "A5.arms.Ygeo.S5c",
+   "recorded": 0.39999999999999925,
+   "recomputed": 0.39999999999999925,
+   "abs_diff": 0
+  },
+  {
+   "name": "A5.arms.Ygeo.A5",
+   "recorded": -0.600000000000001,
+   "recomputed": -0.600000000000001,
+   "abs_diff": 0
+  },
+  {
+   "name": "A5.arms.Ygeo.T5_se",
+   "recorded": 0.06043894798237686,
+   "recomputed": 0.06043894798237686,
+   "abs_diff": 0
+  },
+  {
+   "name": "A5.arms.Ygeo.S5c_se",
+   "recorded": 0.030556617179044593,
+   "recomputed": 0.030556617179044593,
+   "abs_diff": 0
+  },
+  {
+   "name": "A5.arms.Ygeo.A5_se",
+   "recorded": 0.06505133233008334,
+   "recomputed": 0.06505133233008334,
+   "abs_diff": 0
+  },
+  {
+   "name": "A5.arms.Ypos.T5",
+   "recorded": 0.9999999999999999,
+   "recomputed": 0.9999999999999999,
+   "abs_diff": 0
+  },
+  {
+   "name": "A5.arms.Ypos.S5c",
+   "recorded": 0.41699999999999937,
+   "recomputed": 0.41699999999999937,
+   "abs_diff": 0
+  },
+  {
+   "name": "A5.arms.Ypos.A5",
+   "recorded": -0.5830000000000007,
+   "recomputed": -0.5830000000000007,
+   "abs_diff": 0
+  },
+  {
+   "name": "A5.arms.Ypos.T5_se",
+   "recorded": 0.06043894798237686,
+   "recomputed": 0.06043894798237686,
+   "abs_diff": 0
+  },
+  {
+   "name": "A5.arms.Ypos.S5c_se",
+   "recorded": 0.08798561379064726,
+   "recomputed": 0.08798561379064726,
+   "abs_diff": 0
+  },
+  {
+   "name": "A5.arms.Ypos.A5_se",
+   "recorded": 0.1068808179919459,
+   "recomputed": 0.1068808179919459,
+   "abs_diff": 0
+  },
+  {
+   "name": "A5.diff.Ygeo-Ysub.delta",
+   "recorded": 0,
+   "recomputed": 0,
+   "abs_diff": 0
+  },
+  {
+   "name": "A5.diff.Ygeo-Ysub.se",
+   "recorded": 0.002236067977499791,
+   "recomputed": 0.002236067977499791,
+   "abs_diff": 0
+  },
+  {
+   "name": "A5.diff.Ygeo-Ysub.lo",
+   "recorded": -0.004472135954999582,
+   "recomputed": -0.004472135954999582,
+   "abs_diff": 0
+  },
+  {
+   "name": "A5.diff.Ygeo-Ysub.hi",
+   "recorded": 0.004472135954999582,
+   "recomputed": 0.004472135954999582,
+   "abs_diff": 0
+  },
+  {
+   "name": "A5.diff.Ygeo-Ysub.share_boot_pos",
+   "recorded": 0.0005,
+   "recomputed": 0.0005,
+   "abs_diff": 0
+  },
+  {
+   "name": "A5.diff.Ygeo-Ypos.delta",
+   "recorded": -0.017000000000000237,
+   "recomputed": -0.017000000000000237,
+   "abs_diff": 0
+  },
+  {
+   "name": "A5.diff.Ygeo-Ypos.se",
+   "recorded": 0.08262076370560639,
+   "recomputed": 0.08262076370560639,
+   "abs_diff": 0
+  },
+  {
+   "name": "A5.diff.Ygeo-Ypos.lo",
+   "recorded": -0.18224152741121302,
+   "recomputed": -0.18224152741121302,
+   "abs_diff": 0
+  },
+  {
+   "name": "A5.diff.Ygeo-Ypos.hi",
+   "recorded": 0.14824152741121255,
+   "recomputed": 0.14824152741121255,
+   "abs_diff": 0
+  },
+  {
+   "name": "A5.diff.Ygeo-Ypos.share_boot_pos",
+   "recorded": 0.001,
+   "recomputed": 0.001,
+   "abs_diff": 0
+  },
+  {
+   "name": "A5.diff.Ypos-Ysub.delta",
+   "recorded": 0.017000000000000237,
+   "recomputed": 0.017000000000000237,
+   "abs_diff": 0
+  },
+  {
+   "name": "A5.diff.Ypos-Ysub.se",
+   "recorded": 0.08273924637948861,
+   "recomputed": 0.08273924637948861,
+   "abs_diff": 0
+  },
+  {
+   "name": "A5.diff.Ypos-Ysub.lo",
+   "recorded": -0.14847849275897698,
+   "recomputed": -0.14847849275897698,
+   "abs_diff": 0
+  },
+  {
+   "name": "A5.diff.Ypos-Ysub.hi",
+   "recorded": 0.18247849275897746,
+   "recomputed": 0.18247849275897746,
+   "abs_diff": 0
+  },
+  {
+   "name": "A5.diff.Ypos-Ysub.share_boot_pos",
+   "recorded": 0.3285,
+   "recomputed": 0.3285,
+   "abs_diff": 0
+  },
+  {
+   "name": "cells.H2_stroma_3_k0.score.E-naive",
+   "recorded": 0.8052658119036062,
+   "recomputed": 0.8052658119036062,
+   "abs_diff": 0
+  },
+  {
+   "name": "cells.H2_stroma_3_k0.score_shuf.E-naive",
+   "recorded": 0.0769421877066763,
+   "recomputed": 0.0769421877066763,
+   "abs_diff": 0
+  },
+  {
+   "name": "cells.H2_stroma_3_k0.score.E-area",
+   "recorded": 0.8969856573802915,
+   "recomputed": 0.8969856573802915,
+   "abs_diff": 0
+  },
+  {
+   "name": "cells.H2_stroma_3_k0.score_shuf.E-area",
+   "recorded": 0.0896544559165227,
+   "recomputed": 0.08965445591652271,
+   "abs_diff": 1.3877787807814457e-17
+  },
+  {
+   "name": "cells.H2_stroma_3_k0.score.E-gene",
+   "recorded": 0.8089931206157497,
+   "recomputed": 0.8089931206157497,
+   "abs_diff": 0
+  },
+  {
+   "name": "cells.H2_stroma_3_k0.score_shuf.E-gene",
+   "recorded": 0.0772137908609801,
+   "recomputed": 0.0772137908609801,
+   "abs_diff": 0
+  },
+  {
+   "name": "cells.H2_stroma_3_k0.score.E-cluster",
+   "recorded": 0.8633565204639508,
+   "recomputed": 0.8633565204639508,
+   "abs_diff": 0
+  },
+  {
+   "name": "cells.H2_stroma_3_k0.score_shuf.E-cluster",
+   "recorded": 0.0943962867806342,
+   "recomputed": 0.09439628678063428,
+   "abs_diff": 6.938893903907228e-17
+  },
+  {
+   "name": "cells.H2_stroma_3_k0.score.b2c",
+   "recorded": 0.7814670155982547,
+   "recomputed": 0.7814670155982547,
+   "abs_diff": 0
+  },
+  {
+   "name": "cells.H2_stroma_3_k0.score_shuf.b2c",
+   "recorded": 0.0769593038946832,
+   "recomputed": 0.07695930389468324,
+   "abs_diff": 4.163336342344337e-17
+  },
+  {
+   "name": "cells.H2_stroma_3_k0.n_kept",
+   "recorded": 1504,
+   "recomputed": 1504,
+   "abs_diff": 0
+  },
+  {
+   "name": "cells.H2_tumour_1_k0.score.E-naive",
+   "recorded": 0.8452560600673126,
+   "recomputed": 0.8452560600673126,
+   "abs_diff": 0
+  },
+  {
+   "name": "cells.H2_tumour_1_k0.score_shuf.E-naive",
+   "recorded": 0.2790212777052844,
+   "recomputed": 0.2790212777052844,
+   "abs_diff": 0
+  },
+  {
+   "name": "cells.H2_tumour_1_k0.score.E-area",
+   "recorded": 0.9231970742538732,
+   "recomputed": 0.9231970742538733,
+   "abs_diff": 1.1102230246251565e-16
+  },
+  {
+   "name": "cells.H2_tumour_1_k0.score_shuf.E-area",
+   "recorded": 0.30430824054277,
+   "recomputed": 0.30430824054277006,
+   "abs_diff": 5.551115123125783e-17
+  },
+  {
+   "name": "cells.H2_tumour_1_k0.score.E-gene",
+   "recorded": 0.85071195385297,
+   "recomputed": 0.85071195385297,
+   "abs_diff": 0
+  },
+  {
+   "name": "cells.H2_tumour_1_k0.score_shuf.E-gene",
+   "recorded": 0.285352922046136,
+   "recomputed": 0.28535292204613605,
+   "abs_diff": 5.551115123125783e-17
+  },
+  {
+   "name": "cells.H2_tumour_1_k0.score.E-cluster",
+   "recorded": 0.8986856069787115,
+   "recomputed": 0.8986856069787115,
+   "abs_diff": 0
+  },
+  {
+   "name": "cells.H2_tumour_1_k0.score_shuf.E-cluster",
+   "recorded": 0.3125768680593169,
+   "recomputed": 0.3125768680593169,
+   "abs_diff": 0
+  },
+  {
+   "name": "cells.H2_tumour_1_k0.score.b2c",
+   "recorded": 0.8235668292629168,
+   "recomputed": 0.8235668292629168,
+   "abs_diff": 0
+  },
+  {
+   "name": "cells.H2_tumour_1_k0.score_shuf.b2c",
+   "recorded": 0.2777055869576629,
+   "recomputed": 0.2777055869576629,
+   "abs_diff": 0
+  },
+  {
+   "name": "cells.H2_tumour_1_k0.n_kept",
+   "recorded": 1778,
+   "recomputed": 1778,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.f",
+   "recorded": 1.5837842021560746,
+   "recomputed": 1.5837842021560746,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.tumour+stroma.D.T",
+   "recorded": 0.3364611045162183,
+   "recomputed": 0.3364611045162183,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.tumour+stroma.D_ci.T.lo",
+   "recorded": -0.26274951541627384,
+   "recomputed": -0.26274951541627384,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.tumour+stroma.D_ci.T.hi",
+   "recorded": 0.8209872335207868,
+   "recomputed": 0.8209872335207868,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.tumour+stroma.D.B",
+   "recorded": 3.1508896553657353,
+   "recomputed": 3.1508896553657353,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.tumour+stroma.D_ci.B.lo",
+   "recorded": 2.9083584624916123,
+   "recomputed": 2.9083584624916123,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.tumour+stroma.D_ci.B.hi",
+   "recorded": 3.4399546444404523,
+   "recomputed": 3.4399546444404523,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.tumour+stroma.D.Ysub",
+   "recorded": 0.20022639442760648,
+   "recomputed": 0.20022639442760648,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.tumour+stroma.D_ci.Ysub.lo",
+   "recorded": -0.7767440660930358,
+   "recomputed": -0.7767440660930358,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.tumour+stroma.D_ci.Ysub.hi",
+   "recorded": 1.1034447465254025,
+   "recomputed": 1.1034447465254025,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.tumour+stroma.D_se.Ysub",
+   "recorded": 0.47033536976821727,
+   "recomputed": 0.47033536976821727,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.tumour+stroma.D.Ygeo",
+   "recorded": -0.48706388843625226,
+   "recomputed": -0.48706388843625226,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.tumour+stroma.D_ci.Ygeo.lo",
+   "recorded": -2.1797852964583493,
+   "recomputed": -2.1797852964583493,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.tumour+stroma.D_ci.Ygeo.hi",
+   "recorded": 0.666860675950777,
+   "recomputed": 0.666860675950777,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.tumour+stroma.D_se.Ygeo",
+   "recorded": 0.7717520878003826,
+   "recomputed": 0.7717520878003826,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.tumour+stroma.diff.Ygeo-Ysub.delta",
+   "recorded": -0.6872902828638587,
+   "recomputed": -0.6872902828638587,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.tumour+stroma.diff.Ygeo-Ysub.w",
+   "recorded": 1.1893074017006453,
+   "recomputed": 1.1893074017006453,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.tumour+stroma.diff.Ygeo-Ysub.lo",
+   "recorded": -1.876597684564504,
+   "recomputed": -1.876597684564504,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.tumour+stroma.diff.Ygeo-Ysub.hi",
+   "recorded": 0.5020171188367866,
+   "recomputed": 0.5020171188367866,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.tumour+stroma.diff.Ygeo-Ysub.same_sign_share",
+   "recorded": 0.6685,
+   "recomputed": 0.6685,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.tumour+stroma.diff.Ygeo-T.delta",
+   "recorded": -0.8235249929524706,
+   "recomputed": -0.8235249929524706,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.tumour+stroma.diff.Ygeo-T.w",
+   "recorded": 1.6546909546948252,
+   "recomputed": 1.6546909546948252,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.tumour+stroma.diff.Ygeo-T.lo",
+   "recorded": -2.478215947647296,
+   "recomputed": -2.478215947647296,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.tumour+stroma.diff.Ygeo-T.hi",
+   "recorded": 0.8311659617423546,
+   "recomputed": 0.8311659617423546,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.tumour+stroma.diff.Ygeo-T.same_sign_share",
+   "recorded": 0.3875,
+   "recomputed": 0.3875,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.tumour.D.T",
+   "recorded": 0.32094955409656284,
+   "recomputed": 0.32094955409656284,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.tumour.D_ci.T.lo",
+   "recorded": -0.7968105222416046,
+   "recomputed": -0.7968105222416046,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.tumour.D_ci.T.hi",
+   "recorded": 1.1755143776235075,
+   "recomputed": 1.1755143776235075,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.tumour.D.B",
+   "recorded": 3.4045721968577003,
+   "recomputed": 3.4045721968577003,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.tumour.D_ci.B.lo",
+   "recorded": 3.032902413303879,
+   "recomputed": 3.032902413303879,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.tumour.D_ci.B.hi",
+   "recorded": 3.815052027936694,
+   "recomputed": 3.815052027936694,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.tumour.D.Ysub",
+   "recorded": -0.45929411368123557,
+   "recomputed": -0.45929411368123557,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.tumour.D_ci.Ysub.lo",
+   "recorded": -2.046530933343919,
+   "recomputed": -2.046530933343919,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.tumour.D_ci.Ysub.hi",
+   "recorded": 0.9710156412146522,
+   "recomputed": 0.9710156412146522,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.tumour.D_se.Ysub",
+   "recorded": 0.9660786854599327,
+   "recomputed": 0.9660786854599327,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.tumour.D.Ygeo",
+   "recorded": -0.6593398439526367,
+   "recomputed": -0.6593398439526367,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.tumour.D_ci.Ygeo.lo",
+   "recorded": -1.7872680978588797,
+   "recomputed": -1.7872680978588797,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.tumour.D_ci.Ygeo.hi",
+   "recorded": 1.6145603424959223,
+   "recomputed": 1.6145603424959223,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.tumour.D_se.Ygeo",
+   "recorded": 1.022605192089015,
+   "recomputed": 1.022605192089015,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.tumour.diff.Ygeo-Ysub.delta",
+   "recorded": -0.2000457302714011,
+   "recomputed": -0.2000457302714011,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.tumour.diff.Ygeo-Ysub.w",
+   "recorded": 1.7308188423300732,
+   "recomputed": 1.7308188423300732,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.tumour.diff.Ygeo-Ysub.lo",
+   "recorded": -1.9308645726014744,
+   "recomputed": -1.9308645726014744,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.tumour.diff.Ygeo-Ysub.hi",
+   "recorded": 1.530773112058672,
+   "recomputed": 1.530773112058672,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.tumour.diff.Ygeo-Ysub.same_sign_share",
+   "recorded": 0.6595,
+   "recomputed": 0.6595,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.tumour.diff.Ygeo-T.delta",
+   "recorded": -0.9802893980491996,
+   "recomputed": -0.9802893980491996,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.tumour.diff.Ygeo-T.w",
+   "recorded": 2.2718395059928227,
+   "recomputed": 2.2718395059928227,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.tumour.diff.Ygeo-T.lo",
+   "recorded": -3.2521289040420225,
+   "recomputed": -3.2521289040420225,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.tumour.diff.Ygeo-T.hi",
+   "recorded": 1.2915501079436231,
+   "recomputed": 1.2915501079436231,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.tumour.diff.Ygeo-T.same_sign_share",
+   "recorded": 0.6265,
+   "recomputed": 0.6265,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.stroma.D.T",
+   "recorded": 0.3512883906845835,
+   "recomputed": 0.3512883906845835,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.stroma.D_ci.T.lo",
+   "recorded": -0.0018538269859553203,
+   "recomputed": -0.0018538269859553203,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.stroma.D_ci.T.hi",
+   "recorded": 0.7738458555044294,
+   "recomputed": 0.7738458555044294,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.stroma.D.B",
+   "recorded": 2.8749085893233435,
+   "recomputed": 2.8749085893233435,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.stroma.D_ci.B.lo",
+   "recorded": 2.663121855791819,
+   "recomputed": 2.663121855791819,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.stroma.D_ci.B.hi",
+   "recorded": 3.3857683478678613,
+   "recomputed": 3.3857683478678613,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.stroma.D.Ysub",
+   "recorded": 0.5395667715057986,
+   "recomputed": 0.5395667715057986,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.stroma.D_ci.Ysub.lo",
+   "recorded": -0.5146645060164257,
+   "recomputed": -0.5146645060164257,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.stroma.D_ci.Ysub.hi",
+   "recorded": 1.6465255485004315,
+   "recomputed": 1.6465255485004315,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.stroma.D_se.Ysub",
+   "recorded": 0.4897473126045735,
+   "recomputed": 0.4897473126045735,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.stroma.D.Ygeo",
+   "recorded": -0.19933246853886308,
+   "recomputed": -0.19933246853886308,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.stroma.D_ci.Ygeo.lo",
+   "recorded": -2.091017162068166,
+   "recomputed": -2.091017162068166,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.stroma.D_ci.Ygeo.hi",
+   "recorded": 1.2525181148054516,
+   "recomputed": 1.2525181148054516,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.stroma.D_se.Ygeo",
+   "recorded": 0.9499035825678221,
+   "recomputed": 0.9499035825678221,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.stroma.diff.Ygeo-Ysub.delta",
+   "recorded": -0.7388992400446617,
+   "recomputed": -0.7388992400446617,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.stroma.diff.Ygeo-Ysub.w",
+   "recorded": 1.479342103416564,
+   "recomputed": 1.479342103416564,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.stroma.diff.Ygeo-Ysub.lo",
+   "recorded": -2.2182413434612256,
+   "recomputed": -2.2182413434612256,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.stroma.diff.Ygeo-Ysub.hi",
+   "recorded": 0.7404428633719022,
+   "recomputed": 0.7404428633719022,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.stroma.diff.Ygeo-Ysub.same_sign_share",
+   "recorded": 0.7265,
+   "recomputed": 0.7265,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.stroma.diff.Ygeo-T.delta",
+   "recorded": -0.5506208592234466,
+   "recomputed": -0.5506208592234466,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.stroma.diff.Ygeo-T.w",
+   "recorded": 1.8353204105352252,
+   "recomputed": 1.8353204105352252,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.stroma.diff.Ygeo-T.lo",
+   "recorded": -2.3859412697586717,
+   "recomputed": -2.3859412697586717,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.stroma.diff.Ygeo-T.hi",
+   "recorded": 1.2846995513117787,
+   "recomputed": 1.2846995513117787,
+   "abs_diff": 0
+  },
+  {
+   "name": "D.stroma.diff.Ygeo-T.same_sign_share",
+   "recorded": 0.3025,
+   "recomputed": 0.3025,
+   "abs_diff": 0
+  },
+  {
+   "name": "wins.X1.stroma.n",
+   "recorded": 5,
+   "recomputed": 5,
+   "abs_diff": 0
+  },
+  {
+   "name": "wins.X1.stroma.cluster_gt_area",
+   "recorded": 5,
+   "recomputed": 5,
+   "abs_diff": 0
+  },
+  {
+   "name": "wins.X1.stroma.b2c_gt_naive",
+   "recorded": 5,
+   "recomputed": 5,
+   "abs_diff": 0
+  },
+  {
+   "name": "wins.X1.tumour.n",
+   "recorded": 5,
+   "recomputed": 5,
+   "abs_diff": 0
+  },
+  {
+   "name": "wins.X1.tumour.cluster_gt_area",
+   "recorded": 5,
+   "recomputed": 5,
+   "abs_diff": 0
+  },
+  {
+   "name": "wins.X1.tumour.b2c_gt_naive",
+   "recorded": 4,
+   "recomputed": 4,
+   "abs_diff": 0
+  },
+  {
+   "name": "wins.Ygeo.stroma.n",
+   "recorded": 5,
+   "recomputed": 5,
+   "abs_diff": 0
+  },
+  {
+   "name": "wins.Ygeo.stroma.cluster_gt_area",
+   "recorded": 0,
+   "recomputed": 0,
+   "abs_diff": 0
+  },
+  {
+   "name": "wins.Ygeo.stroma.b2c_gt_naive",
+   "recorded": 2,
+   "recomputed": 2,
+   "abs_diff": 0
+  },
+  {
+   "name": "wins.Ygeo.tumour.n",
+   "recorded": 5,
+   "recomputed": 5,
+   "abs_diff": 0
+  },
+  {
+   "name": "wins.Ygeo.tumour.cluster_gt_area",
+   "recorded": 0,
+   "recomputed": 0,
+   "abs_diff": 0
+  },
+  {
+   "name": "wins.Ygeo.tumour.b2c_gt_naive",
+   "recorded": 0,
+   "recomputed": 0,
+   "abs_diff": 0
+  },
+  {
+   "name": "wins.Ypos.stroma.n",
+   "recorded": 5,
+   "recomputed": 5,
+   "abs_diff": 0
+  },
+  {
+   "name": "wins.Ypos.stroma.cluster_gt_area",
+   "recorded": 0,
+   "recomputed": 0,
+   "abs_diff": 0
+  },
+  {
+   "name": "wins.Ypos.stroma.b2c_gt_naive",
+   "recorded": 2,
+   "recomputed": 2,
+   "abs_diff": 0
+  },
+  {
+   "name": "wins.Ypos.tumour.n",
+   "recorded": 5,
+   "recomputed": 5,
+   "abs_diff": 0
+  },
+  {
+   "name": "wins.Ypos.tumour.cluster_gt_area",
+   "recorded": 0,
+   "recomputed": 0,
+   "abs_diff": 0
+  },
+  {
+   "name": "wins.Ypos.tumour.b2c_gt_naive",
+   "recorded": 0,
+   "recomputed": 0,
+   "abs_diff": 0
+  },
+  {
+   "name": "wins.Ysub.stroma.n",
+   "recorded": 5,
+   "recomputed": 5,
+   "abs_diff": 0
+  },
+  {
+   "name": "wins.Ysub.stroma.cluster_gt_area",
+   "recorded": 0,
+   "recomputed": 0,
+   "abs_diff": 0
+  },
+  {
+   "name": "wins.Ysub.stroma.b2c_gt_naive",
+   "recorded": 0,
+   "recomputed": 0,
+   "abs_diff": 0
+  },
+  {
+   "name": "wins.Ysub.tumour.n",
+   "recorded": 5,
+   "recomputed": 5,
+   "abs_diff": 0
+  },
+  {
+   "name": "wins.Ysub.tumour.cluster_gt_area",
+   "recorded": 0,
+   "recomputed": 0,
+   "abs_diff": 0
+  },
+  {
+   "name": "wins.Ysub.tumour.b2c_gt_naive",
+   "recorded": 0,
+   "recomputed": 0,
+   "abs_diff": 0
+  },
+  {
+   "name": "diag.Ygeo.H2_stroma_1_k0.gain_E-naive",
+   "recorded": 0.648228384776191,
+   "recomputed": 0.648228384776191,
+   "abs_diff": 0
+  },
+  {
+   "name": "diag.Ygeo.H2_stroma_1_k0.gain_E-area",
+   "recorded": 0.7379528201665755,
+   "recomputed": 0.7379528201665755,
+   "abs_diff": 0
+  },
+  {
+   "name": "diag.Ygeo.H2_stroma_1_k0.gain_E-gene",
+   "recorded": 0.6526982675481136,
+   "recomputed": 0.6526982675481136,
+   "abs_diff": 0
+  },
+  {
+   "name": "diag.Ygeo.H2_stroma_1_k0.gain_E-cluster",
+   "recorded": 0.6937305961650992,
+   "recomputed": 0.6937305961650992,
+   "abs_diff": 0
+  },
+  {
+   "name": "diag.Ygeo.H2_stroma_1_k0.gain_b2c",
+   "recorded": 0.6605803067066353,
+   "recomputed": 0.6605803067066353,
+   "abs_diff": 0
+  },
+  {
+   "name": "diag.Ygeo.H2_stroma_2_k0.gain_E-naive",
+   "recorded": 0.7540049299342251,
+   "recomputed": 0.7540049299342251,
+   "abs_diff": 0
+  },
+  {
+   "name": "diag.Ygeo.H2_stroma_2_k0.gain_E-area",
+   "recorded": 0.842992990161254,
+   "recomputed": 0.842992990161254,
+   "abs_diff": 0
+  },
+  {
+   "name": "diag.Ygeo.H2_stroma_2_k0.gain_E-gene",
+   "recorded": 0.7586158233816833,
+   "recomputed": 0.7586158233816833,
+   "abs_diff": 0
+  },
+  {
+   "name": "diag.Ygeo.H2_stroma_2_k0.gain_E-cluster",
+   "recorded": 0.799705880053388,
+   "recomputed": 0.799705880053388,
+   "abs_diff": 0
+  },
+  {
+   "name": "diag.Ygeo.H2_stroma_2_k0.gain_b2c",
+   "recorded": 0.7351947706198863,
+   "recomputed": 0.7351947706198863,
+   "abs_diff": 0
+  },
+  {
+   "name": "diag.Ygeo.H2_stroma_3_k0.gain_E-naive",
+   "recorded": 0.7283236241969299,
+   "recomputed": 0.7283236241969299,
+   "abs_diff": 0
+  },
+  {
+   "name": "diag.Ygeo.H2_stroma_3_k0.gain_E-area",
+   "recorded": 0.8073312014637688,
+   "recomputed": 0.8073312014637688,
+   "abs_diff": 0
+  },
+  {
+   "name": "diag.Ygeo.H2_stroma_3_k0.gain_E-gene",
+   "recorded": 0.7317793297547696,
+   "recomputed": 0.7317793297547696,
+   "abs_diff": 0
+  },
+  {
+   "name": "diag.Ygeo.H2_stroma_3_k0.gain_E-cluster",
+   "recorded": 0.7689602336833165,
+   "recomputed": 0.7689602336833165,
+   "abs_diff": 0
+  },
+  {
+   "name": "diag.Ygeo.H2_stroma_3_k0.gain_b2c",
+   "recorded": 0.7045077117035715,
+   "recomputed": 0.7045077117035715,
+   "abs_diff": 0
+  },
+  {
+   "name": "diag.Ygeo.H2_stroma_4_k0.gain_E-naive",
+   "recorded": 0.7278973323368572,
+   "recomputed": 0.7278973323368572,
+   "abs_diff": 0
+  },
+  {
+   "name": "diag.Ygeo.H2_stroma_4_k0.gain_E-area",
+   "recorded": 0.8219785693737583,
+   "recomputed": 0.8219785693737583,
+   "abs_diff": 0
+  },
+  {
+   "name": "diag.Ygeo.H2_stroma_4_k0.gain_E-gene",
+   "recorded": 0.7291812219577422,
+   "recomputed": 0.7291812219577422,
+   "abs_diff": 0
+  },
+  {
+   "name": "diag.Ygeo.H2_stroma_4_k0.gain_E-cluster",
+   "recorded": 0.7763115057744192,
+   "recomputed": 0.7763115057744192,
+   "abs_diff": 0
+  },
+  {
+   "name": "diag.Ygeo.H2_stroma_4_k0.gain_b2c",
+   "recorded": 0.7294691445554659,
+   "recomputed": 0.7294691445554659,
+   "abs_diff": 0
+  },
+  {
+   "name": "diag.Ygeo.H2_stroma_5_k0.gain_E-naive",
+   "recorded": 0.7001663489009793,
+   "recomputed": 0.7001663489009793,
+   "abs_diff": 0
+  },
+  {
+   "name": "diag.Ygeo.H2_stroma_5_k0.gain_E-area",
+   "recorded": 0.7716387390045318,
+   "recomputed": 0.7716387390045318,
+   "abs_diff": 0
+  },
+  {
+   "name": "diag.Ygeo.H2_stroma_5_k0.gain_E-gene",
+   "recorded": 0.7033306132240024,
+   "recomputed": 0.7033306132240024,
+   "abs_diff": 0
+  },
+  {
+   "name": "diag.Ygeo.H2_stroma_5_k0.gain_E-cluster",
+   "recorded": 0.7374225325361798,
+   "recomputed": 0.7374225325361798,
+   "abs_diff": 0
+  },
+  {
+   "name": "diag.Ygeo.H2_stroma_5_k0.gain_b2c",
+   "recorded": 0.661778107263419,
+   "recomputed": 0.661778107263419,
+   "abs_diff": 0
+  },
+  {
+   "name": "diag.Ygeo.H2_tumour_1_k0.gain_E-naive",
+   "recorded": 0.5662347823620282,
+   "recomputed": 0.5662347823620282,
+   "abs_diff": 0
+  },
+  {
+   "name": "diag.Ygeo.H2_tumour_1_k0.gain_E-area",
+   "recorded": 0.6188888337111031,
+   "recomputed": 0.6188888337111031,
+   "abs_diff": 0
+  },
+  {
+   "name": "diag.Ygeo.H2_tumour_1_k0.gain_E-gene",
+   "recorded": 0.5653590318068341,
+   "recomputed": 0.5653590318068341,
+   "abs_diff": 0
+  },
+  {
+   "name": "diag.Ygeo.H2_tumour_1_k0.gain_E-cluster",
+   "recorded": 0.5861087389193946,
+   "recomputed": 0.5861087389193946,
+   "abs_diff": 0
+  },
+  {
+   "name": "diag.Ygeo.H2_tumour_1_k0.gain_b2c",
+   "recorded": 0.5458612423052539,
+   "recomputed": 0.5458612423052539,
+   "abs_diff": 0
+  },
+  {
+   "name": "diag.Ygeo.H2_tumour_2_k0.gain_E-naive",
+   "recorded": 0.6871450962491747,
+   "recomputed": 0.6871450962491747,
+   "abs_diff": 0
+  },
+  {
+   "name": "diag.Ygeo.H2_tumour_2_k0.gain_E-area",
+   "recorded": 0.746136114606837,
+   "recomputed": 0.746136114606837,
+   "abs_diff": 0
+  },
+  {
+   "name": "diag.Ygeo.H2_tumour_2_k0.gain_E-gene",
+   "recorded": 0.6911055946634892,
+   "recomputed": 0.6911055946634892,
+   "abs_diff": 0
+  },
+  {
+   "name": "diag.Ygeo.H2_tumour_2_k0.gain_E-cluster",
+   "recorded": 0.7161221846009101,
+   "recomputed": 0.7161221846009101,
+   "abs_diff": 0
+  },
+  {
+   "name": "diag.Ygeo.H2_tumour_2_k0.gain_b2c",
+   "recorded": 0.6591477688490648,
+   "recomputed": 0.6591477688490648,
+   "abs_diff": 0
+  },
+  {
+   "name": "diag.Ygeo.H2_tumour_3_k0.gain_E-naive",
+   "recorded": 0.6448393265771486,
+   "recomputed": 0.6448393265771486,
+   "abs_diff": 0
+  },
+  {
+   "name": "diag.Ygeo.H2_tumour_3_k0.gain_E-area",
+   "recorded": 0.6861703017157023,
+   "recomputed": 0.6861703017157023,
+   "abs_diff": 0
+  },
+  {
+   "name": "diag.Ygeo.H2_tumour_3_k0.gain_E-gene",
+   "recorded": 0.6479694242244202,
+   "recomputed": 0.6479694242244202,
+   "abs_diff": 0
+  },
+  {
+   "name": "diag.Ygeo.H2_tumour_3_k0.gain_E-cluster",
+   "recorded": 0.6668243941986985,
+   "recomputed": 0.6668243941986985,
+   "abs_diff": 0
+  },
+  {
+   "name": "diag.Ygeo.H2_tumour_3_k0.gain_b2c",
+   "recorded": 0.5922450299950147,
+   "recomputed": 0.5922450299950147,
+   "abs_diff": 0
+  },
+  {
+   "name": "diag.Ygeo.H2_tumour_4_k0.gain_E-naive",
+   "recorded": 0.6088896817613088,
+   "recomputed": 0.6088896817613088,
+   "abs_diff": 0
+  },
+  {
+   "name": "diag.Ygeo.H2_tumour_4_k0.gain_E-area",
+   "recorded": 0.6552078529113222,
+   "recomputed": 0.6552078529113222,
+   "abs_diff": 0
+  },
+  {
+   "name": "diag.Ygeo.H2_tumour_4_k0.gain_E-gene",
+   "recorded": 0.6106968779069101,
+   "recomputed": 0.6106968779069101,
+   "abs_diff": 0
+  },
+  {
+   "name": "diag.Ygeo.H2_tumour_4_k0.gain_E-cluster",
+   "recorded": 0.6276102129726997,
+   "recomputed": 0.6276102129726997,
+   "abs_diff": 0
+  },
+  {
+   "name": "diag.Ygeo.H2_tumour_4_k0.gain_b2c",
+   "recorded": 0.5743611763281155,
+   "recomputed": 0.5743611763281155,
+   "abs_diff": 0
+  },
+  {
+   "name": "diag.Ygeo.H2_tumour_5_k0.gain_E-naive",
+   "recorded": 0.6420766303581371,
+   "recomputed": 0.6420766303581371,
+   "abs_diff": 0
+  },
+  {
+   "name": "diag.Ygeo.H2_tumour_5_k0.gain_E-area",
+   "recorded": 0.6773338974722695,
+   "recomputed": 0.6773338974722695,
+   "abs_diff": 0
+  },
+  {
+   "name": "diag.Ygeo.H2_tumour_5_k0.gain_E-gene",
+   "recorded": 0.6458974467243846,
+   "recomputed": 0.6458974467243846,
+   "abs_diff": 0
+  },
+  {
+   "name": "diag.Ygeo.H2_tumour_5_k0.gain_E-cluster",
+   "recorded": 0.6576794200321774,
+   "recomputed": 0.6576794200321774,
+   "abs_diff": 0
+  },
+  {
+   "name": "diag.Ygeo.H2_tumour_5_k0.gain_b2c",
+   "recorded": 0.594048410820665,
+   "recomputed": 0.594048410820665,
+   "abs_diff": 0
+  },
+  {
+   "name": "ratio_all_mean.X1.tumour (recorded=old diag file C3-era)",
+   "recorded": 0.8782282180944982,
+   "recomputed": 0.8782282180944982,
+   "abs_diff": 0
+  },
+  {
+   "name": "ratio_all_mean.X1.stroma (recorded=old diag file C3-era)",
+   "recorded": 0.9305798414684212,
+   "recomputed": 0.9305798414684212,
+   "abs_diff": 0
+  },
+  {
+   "name": "ratio_all_mean.Ysub.tumour (recorded=old diag file C3-era)",
+   "recorded": 0.7932960179616153,
+   "recomputed": 0.7932960179616153,
+   "abs_diff": 0
+  },
+  {
+   "name": "ratio_all_mean.Ysub.stroma (recorded=old diag file C3-era)",
+   "recorded": 0.7922723914579807,
+   "recomputed": 0.7922723914579807,
+   "abs_diff": 0
+  },
+  {
+   "name": "ratio_all.Ygeo.H2_tumour_1_k0 (bottom-up)",
+   "recorded": 0.9160736588341224,
+   "recomputed": 0.9160736588341224,
+   "abs_diff": 0
+  },
+  {
+   "name": "n_nuc.Ygeo.H2_tumour_1_k0",
+   "recorded": 2127,
+   "recomputed": 2127,
+   "abs_diff": 0
+  }
+ ],
+ "n_quantities": 208,
+ "max_abs_diff": 1.1102230246251565e-16,
+ "discrepancies": [],
+ "not_recomputed": [
+  "Medie per braccio e tessuto di ratio_all per Ygeo e Ypos: non c'e' un valore registrato a piena precisione (C4_diag_geom.py le stampa soltanto). Le ho ricalcolate dalle righe per area (in notes), e per X1 e Ysub le ho confrontate col file diag dell'era C3.",
+  "ratio_all ricalcolato dal basso solo per Ygeo H2_tumour_1_k0, come richiesto; per le altre aree vale il valore del file diag.",
+  "Le quantita' a monte (cos_*, cosshuf_*, exp_b2c.npy, conteggi ENACT, area_values M1-M6) le ho prese come date: non ho rigirato ENACT/bin2cell ne' le misure."
+ ],
+ "notes": "Tutte le 208 quantita' ricalcolate con codice mio (/tmp/grev_c4/grev.py sul server, nessun import da tools/sonda) coincidono con i valori registrati: scarto massimo 1.11e-16. Ordine delle estrazioni bootstrap di A5 verificato su S9_A.a5_core: rng.integers(100) per la divisione, poi r(h1) e poi r(h2), ognuna con una rng.choice per il tumore e poi una per lo stroma: e' quello del compito, nessun adeguamento. Anche le 2000 repliche (T5,S5c,A5) di A5_boot.csv coincidono replica per replica per Ysub, Ygeo, Ypos (max 1.1e-16). Letture (non correzioni): A5(Ygeo) = A5(Ysub) = -0,600 (se 0,065), T5 = 1 in tutte le 100 divisioni; differenza appaiata Ygeo-Ysub = 0 esatto con se 0,0022 (lo -0,0045 <= 0: la regola del pezzo lo>0 non passa); Ygeo-Ypos -0,017 [-0,182, 0,148]. D tumore+stroma: D(Ygeo) -0,487, D(Ysub) 0,200, differenza -0,687 [-1,877, 0,502] (contiene 0: P5 confermata); anche T, B, intervalli (metodo ii, f=1,5838) e se sono identici per i tre gruppi. M-4 tenuto in entrambi i tessuti (media dei singoletti di V < 0,99). P2: medie di ratio_all Ygeo 0,862 (tumore) e 0,908 (stroma), entrambe in [0,85; 0,97]; Ypos 0,858 e 0,907, sotto Ygeo in entrambi i tessuti ma di soli 0,004 e 0,0007 (differenza piccola, senza incertezza calcolata). X1 0,9306/0,8782 e Ysub 0,7923/0,7933 coincidono col file diag precedente (C3) e con i valori arrotondati della regola. P3: E-cluster > E-area in Ygeo 0/10; P4: b2c > E-naive 2/10 (2 stroma, 0 tumore), sia dal file pair_wins, sia dai gain_* del file per area, sia dai gain ricalcolati dai cells.parquet. ratio_all bottom-up Ygeo H2_tumour_1_k0: 63079/68858 = 0,91607 su 2127 cellule (2155 nuclei in bins.label, 2127 presenti in ENACT naive; 1241 geni di ENACT, tutti nel pannello). L'unione assign-lookup l'ho fatta per indice di riga (gli indici coincidono), non per posizione. Nota sul processo: durante la revisione il main agent ha committato i file (61ff89a, 18:32); all'inizio erano non tracciati. Il working tree coincide con HEAD, quindi i confronti valgono per il contenuto committato. Non ho modificato nulla nel repo. Artefatti: grev_C4_quantities.csv (tabella completa), grev.py (script), grev_C4_extra.txt (diagnostiche)."
+}
