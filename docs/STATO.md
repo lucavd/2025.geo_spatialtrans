@@ -7,7 +7,7 @@ generated: { by: geo-agent/progetto-master, at: 2026-11-29T17:20:00+01:00 }
 ---
 # Fase
 
-Costruzione, budget 5 (G1), usate 3: C1 avanza, C2 colpo, C3 colpo per lo strumento (guadagno 0,624 contro 2 se non appaiati, circa 0,94) ma pezzo entrato per REGOLA_C3 (differenza appaiata −0,623, intervallo −1,116; −0,131). Allarmi dopo C3: due colpi di fila; TETTO (D 0,200 contro tetto 0,336): cancello G2.
+Costruzione, budget 5 (G1), usate 3: C1 avanza, C2 colpo, C3 avanza (differenza appaiata −0,623, intervallo −1,116; −0,131; lo strumento non appaiato dava colpo). Cancello G2 (Luca, 2026-11-29, «ok» e «ok»): decide la differenza appaiata (`chiudi --appaiato LO,HI`); costruzione continua con 2 sessioni, poi conferma. Allarme TETTO su A1: atteso, non si lavora più su A1.
 
 # Dati (polmone 10x, CG000709, 1 blocco FFPE, 1 donatore)
 
@@ -45,7 +45,7 @@ Su A1 altro lavoro non si distingue dal tetto. Restano A5 (−0,600, serve −0,
 
 1. Adattamento a H2: tutto è tarato su H2 e nel tumore D è sotto il tetto (−0,459 contro 0,321); solo la conferma su dati tenuti da parte lo distingue.
 2. Il guadagno di C3 viene soprattutto dal tumore: nello stroma Ysub − Ynuc ha estremo superiore +0,019 (G-REV).
-3. Criterio dell'esito: strumento non appaiato contro regole appaiate (C1-C3); da decidere a G2.
+3. Criterio dell'esito: deciso a G2, differenza appaiata; i `*_to_misura.py` e la chiusura devono passarla a `chiudi --appaiato`.
 4. Un donatore e 5 aree per tessuto; tipi tumorali non risolti da LuCA (S9).
 5. A5: su X1 si abbina circa un nucleo su cinque; il guadagno di A5 non risponde alla distribuzione delle letture (C1, C2, C3).
 
@@ -59,7 +59,7 @@ Su A1 altro lavoro non si distingue dal tetto. Restano A5 (−0,600, serve −0,
 
 # Prossima mossa
 
-Cancello G2 con Luca: (1) quale criterio decide l'ingresso di un pezzo (raccomandato: l'appaiato delle regole); (2) soglia raggiunta sui dati di sviluppo: proseguire con le 2 sessioni di costruzione rimaste su A5 (classifica dei metodi) e sul check completo, poi conferma; oppure conferma subito; oppure chiudere.
+Costruzione 4 (A5, classifica dei metodi: −0,600, serve −0,2) con il simulatore Ysub; poi costruzione 5 con `check full` (rifà C3 e A4); poi conferma. Prima di C4: bilancio dell'errore di A5 (S8, S9, C1-C3 dicono che non risponde alla distribuzione delle letture).
 
 # Aperti
 

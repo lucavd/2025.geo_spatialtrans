@@ -18,7 +18,8 @@ Il check scrive results/misura.json: {"valore": x, "se": s, "voci": {"nome": v, 
 Quadro dell'articolo: per ogni affermazione il valore di oggi contro il numero che serve. 'regge' se l'intervallo
 valore +/- 2 se sta tutto dalla parte giusta, 'non regge' se sta tutto dalla parte sbagliata, altrimenti 'incerta'.
 Esito di una sessione: in costruzione 'avanza' se l'affermazione servita batte il suo migliore valore tenuto di oltre
-2 errori standard e raggiunge l'atteso, altrimenti 'colpo'; nelle altre fasi 'misura'; 'contratto' nella scommessa;
+2 errori standard (oppure, con --appaiato LO,HI, se l'intervallo appaiato della differenza sta tutto dalla parte giusta:
+decisione di Luca del 2026-11-29) e raggiunge l'atteso, altrimenti 'colpo'; nelle altre fasi 'misura'; 'contratto' nella scommessa;
 'infra' o 'riesame' se dichiarati.
 """
 import argparse
@@ -406,7 +407,12 @@ def cmd_chiudi(a):
             guadagno = (valore - rif[0]) * s
             margine = 2 * max(se or 0.0, rif[1])
             raggiunto = a.atteso is None or (valore - a.atteso) * s >= 0
-            esito = "avanza" if guadagno > margine and raggiunto else "colpo"
+            if a.appaiato:                                       # Luca, 2026-11-29 (C3, G2): decide la differenza appaiata
+                lo, hi = (float(v) for v in a.appaiato.split(","))
+                oltre = min(lo * s, hi * s) > 0
+            else:
+                oltre = guadagno > margine
+            esito = "avanza" if oltre and raggiunto else "colpo"
     riga = {"data": oggi_iso(), "sessione": a.sessione, "fase": fase, "affermazione": aff, "ipotesi": a.ipotesi,
             "atteso": "" if a.atteso is None else a.atteso, "valore": "" if valore is None else valore,
             "se": "" if se is None else se, "esito": esito, "nota": a.nota}
@@ -480,6 +486,7 @@ def main():
     z.add_argument("--infra", action="store_true")
     z.add_argument("--riesame", action="store_true")
     z.add_argument("--nota", default="")
+    z.add_argument("--appaiato", help="LO,HI: intervallo appaiato di (valore - riferimento); se dato decide l'esito (decisione di Luca, 2026-11-29)")
     z.set_defaults(f=cmd_chiudi)
     g = sub.add_parser("cancello")
     g.add_argument("--fase", required=True, choices=FASI)

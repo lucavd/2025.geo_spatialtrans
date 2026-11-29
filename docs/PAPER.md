@@ -61,3 +61,4 @@ Scommessa 2; sonda 5; costruzione 5 (G1); conferma 2; scrittura firmata a G3.
 - 2026-11-25 (S6): δ = 1 h (RIESAME_C §1.4); sonda a 9.
 - 2026-11-25/27 (S8, S9): A3 tolta; A5 con ENACT e bin2cell, margine 0,2, guadagno; A4 con LuCA e CellTypist.
 - 2026-11-28 (G1): «va bene»: costruzione 5, esito B, tipi da un'area non misurata, nessun generatore della disposizione; uscita: estremo inferiore di D > 2,151 dopo la prima prova.
+- 2026-11-29 (C3, G2): «ok»: un pezzo entra con la differenza appaiata; costruzione con le 2 sessioni rimaste (A5, check completo), poi conferma.
