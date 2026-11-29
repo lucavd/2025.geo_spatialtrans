@@ -113,3 +113,27 @@ Server libero all'apertura (carico 0,07, Tctl 40 °C). 10 processi per la catena
 [^c1pm]: results/costruzione/C1/per_measure.csv
 [^diag]: results/costruzione/C2/diag_het.csv
 [^pred]: results/costruzione/C2/prediction.json
+
+# Esito (scritto dopo il calcolo, 2026-11-29; le sezioni sopra non sono cambiate)
+
+Da `results/costruzione/C2/D.json`, `A5_Ymix.json`, `A5_Ycp.json`, `gates_sim.json`, `per_measure.csv`. Cancelli: G-CODE 16/16, G-ONE 10/10, G-ID e G-TRUTH 30/30, G-INT 0 su 60 valori, G-MD5, G-A5ID, G-REV (sotto-agente con codice proprio: 64 quantità, differenza massima 3,6e-15, `grev_C2.csv`).
+
+| regola o attesa | valore | esito |
+|---|---|---|
+| 1, pezzo: D(Ymix) − D(Ynuc) | +0,827 (−0,163; 1,817) | non entra: colpo |
+| 2, A1: D(Ynuc) | 0,824, se 0,401; D + 2 se = 1,625 | incerta (invariata) |
+| 3, uscita di G1: estremo inferiore di D(Ynuc) | 0,155 | non scatta |
+| 4, A5 (Ynuc, da C1) | −0,600 ± 0,066; con Ymix −0,605 ± 0,069, con Ycp −0,803 ± 0,068 | non regge |
+| 5, A2 (Ynuc) | 2 voci oltre 0,806 | non regge |
+| 7, Ycp − Ymix | −1,109 (−2,851; 0,632) | non scatta: nessuna decisione per Luca |
+| CP-GAM: D(Gm) − D(Ymix) | −1,122 (−2,357; 0,112) | fallita |
+| P1: D(Ymix) circa 0,38 | 1,650 (0,684; 3,106); Gm 0,528; Ycp 0,541 | registro |
+| P2: M-5 di Ymix sotto Ynuc | 10 aree su 10; stroma 0,754, tumore 0,520 | confermata |
+| P3: M-3 stroma di Ymix sopra 0,52 | 0,573 | confermata |
+| P4: D(Gm) − D(Ynuc) contiene 0 | −0,296 (−0,633; 0,041) | confermata |
+| P5: M-4 tumore di Ymix sopra Ynuc | 0,612 contro 0,734, sotto in 5 aree su 5 | smentita |
+| P6: CP-GAM passa | vedi sopra | smentita |
+
+Perché la previsione ha sbagliato: M-4 (quota di singoletti di RCTD) era tenuta al valore di Ynuc perché non prevedibile senza RCTD, ed è la voce che ha deciso. Con Ymix i singoletti scendono in 10 aree su 10 (stroma 0,610, tumore 0,612; vero 0,775 e 0,812) e i doppietti certi salgono in 10 su 10: una cellula fatta come miscela di profili di tipi è un doppietto per il modello di RCTD. Con i profili veri (Ycp) i singoletti salgono sopra il vero (stroma 0,901); con Gm salgono verso il vero (tumore 0,763). M-5 e M-3 sono usciti come previsti.
+
+Anomalia spiegata: nella catena i nuclei allargati dei bracci nuovi differiscono da quelli di Ynuc in 600-800 quadratini per area (circa lo 0,6 %), perché bin2cell 0.3.5 decide i quadratini equidistanti fra due nuclei con la vicinanza nella PCA dell'espressione (`expand_labels`). La diagnostica, che riusava i nuclei allargati di Ynuc, era approssimata per quei quadratini; M-2 cambia di 0,03 UMI su 361, M-3 prevista 0,571 e osservata 0,573.

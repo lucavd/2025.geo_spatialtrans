@@ -1,0 +1,305 @@
+{
+ "T5": 0.9999999999999999,
+ "S5c": 0.39499999999999935,
+ "A5": -0.605000000000001,
+ "T5_se": 0.06043894798237686,
+ "S5c_se": 0.045766879985988065,
+ "A5_se": 0.06875757268767543,
+ "arm": "Ymix",
+ "esito": "non regge",
+ "methods": [
+  "E-naive",
+  "E-area",
+  "E-gene",
+  "E-cluster",
+  "b2c"
+ ],
+ "gain_arm": {
+  "E-naive": 0.6521756693379774,
+  "E-area": 0.6994102447201481,
+  "E-gene": 0.6535272234045223,
+  "E-cluster": 0.6748157961924237,
+  "b2c": 0.6056328767576356
+ },
+ "gain_X1": {
+  "E-naive": 0.18703936426901788,
+  "E-area": 0.20528511606500222,
+  "E-gene": 0.1901087048124453,
+  "E-cluster": 0.20767547863004993,
+  "b2c": 0.19905351060285445
+ },
+ "gain_Ynuc_C1": {
+  "E-naive": 0.6649508907476245,
+  "E-area": 0.7122605287095978,
+  "E-gene": 0.667269682908356,
+  "E-cluster": 0.6885267219605924,
+  "b2c": 0.6165738731995125
+ },
+ "tau_full_arm_X1": 0.39999999999999997,
+ "G_A5ID_maxdiff": 0.0,
+ "G_A5ID_pass": true,
+ "G_TRUTH_pass": true,
+ "g_enact_units": [
+  {
+   "expected": {
+    "E-naive": 60932.0,
+    "E-cluster": 71709.0,
+    "E-area": 70165.10425396093,
+    "E-gene": 64815.0
+   },
+   "got": {
+    "E-naive": 60932.0,
+    "E-area": 70165.10425396093,
+    "E-gene": 64815.0,
+    "E-cluster": 71709.0
+   },
+   "rel": {
+    "E-naive": 0.0,
+    "E-area": 0.0,
+    "E-gene": 0.0,
+    "E-cluster": 0.0
+   },
+   "cluster_excess": 0.0,
+   "cluster_excess_max": 0.0,
+   "n_bins_cell_without_own": 0,
+   "ok": true,
+   "n_shared_bins": 12363,
+   "n_inter_bins": 81766
+  },
+  {
+   "expected": {
+    "E-naive": 67501.0,
+    "E-cluster": 80033.0,
+    "E-area": 78279.86349709128,
+    "E-gene": 72187.0
+   },
+   "got": {
+    "E-naive": 67501.0,
+    "E-area": 78279.86349709128,
+    "E-gene": 72187.0,
+    "E-cluster": 80039.83333333336
+   },
+   "rel": {
+    "E-naive": 0.0,
+    "E-area": 0.0,
+    "E-gene": 0.0,
+    "E-cluster": 8.538144682015652e-05
+   },
+   "cluster_excess": 6.8333333333575865,
+   "cluster_excess_max": 6.833333333333334,
+   "n_bins_cell_without_own": 15,
+   "ok": true,
+   "n_shared_bins": 12582,
+   "n_inter_bins": 80453
+  },
+  {
+   "expected": {
+    "E-naive": 74247.0,
+    "E-cluster": 87952.0,
+    "E-area": 85946.72279497073,
+    "E-gene": 79058.0
+   },
+   "got": {
+    "E-naive": 74247.0,
+    "E-area": 85946.72279497067,
+    "E-gene": 79058.0,
+    "E-cluster": 87952.0
+   },
+   "rel": {
+    "E-naive": 0.0,
+    "E-area": 6.772528261760959e-16,
+    "E-gene": 0.0,
+    "E-cluster": 0.0
+   },
+   "cluster_excess": 0.0,
+   "cluster_excess_max": 0.0,
+   "n_bins_cell_without_own": 0,
+   "ok": true,
+   "n_shared_bins": 12838,
+   "n_inter_bins": 81402
+  },
+  {
+   "expected": {
+    "E-naive": 61343.0,
+    "E-cluster": 72793.0,
+    "E-area": 71081.69692844595,
+    "E-gene": 65055.0
+   },
+   "got": {
+    "E-naive": 61343.0,
+    "E-area": 71081.69692844593,
+    "E-gene": 65055.0,
+    "E-cluster": 72800.16666666667
+   },
+   "rel": {
+    "E-naive": 0.0,
+    "E-area": 2.0472098806272828e-16,
+    "E-gene": 0.0,
+    "E-cluster": 9.845269004810238e-05
+   },
+   "cluster_excess": 7.166666666671517,
+   "cluster_excess_max": 7.166666666666667,
+   "n_bins_cell_without_own": 12,
+   "ok": true,
+   "n_shared_bins": 13042,
+   "n_inter_bins": 81605
+  },
+  {
+   "expected": {
+    "E-naive": 77946.0,
+    "E-cluster": 92005.0,
+    "E-area": 89949.13392297637,
+    "E-gene": 84157.0
+   },
+   "got": {
+    "E-naive": 77946.0,
+    "E-area": 89949.13392297635,
+    "E-gene": 84157.0,
+    "E-cluster": 92005.0
+   },
+   "rel": {
+    "E-naive": 0.0,
+    "E-area": 1.617793812314823e-16,
+    "E-gene": 0.0,
+    "E-cluster": 0.0
+   },
+   "cluster_excess": 0.0,
+   "cluster_excess_max": 0.0,
+   "n_bins_cell_without_own": 0,
+   "ok": true,
+   "n_shared_bins": 12533,
+   "n_inter_bins": 81190
+  },
+  {
+   "expected": {
+    "E-naive": 54147.0,
+    "E-cluster": 64506.0,
+    "E-area": 62881.20705456713,
+    "E-gene": 56433.0
+   },
+   "got": {
+    "E-naive": 54147.0,
+    "E-area": 62881.20705456711,
+    "E-gene": 56433.0,
+    "E-cluster": 64511.50000000003
+   },
+   "rel": {
+    "E-naive": 0.0,
+    "E-area": 3.471287188175071e-16,
+    "E-gene": 0.0,
+    "E-cluster": 8.526338635210839e-05
+   },
+   "cluster_excess": 5.500000000029104,
+   "cluster_excess_max": 5.500000000000001,
+   "n_bins_cell_without_own": 13,
+   "ok": true,
+   "n_shared_bins": 11972,
+   "n_inter_bins": 74464
+  },
+  {
+   "expected": {
+    "E-naive": 50559.0,
+    "E-cluster": 60803.0,
+    "E-area": 59301.928609043374,
+    "E-gene": 51934.0
+   },
+   "got": {
+    "E-naive": 50559.0,
+    "E-area": 59301.92860904339,
+    "E-gene": 51934.0,
+    "E-cluster": 60827.0
+   },
+   "rel": {
+    "E-naive": 0.0,
+    "E-area": 2.4538687981469337e-16,
+    "E-gene": 0.0,
+    "E-cluster": 0.00039471736591944475
+   },
+   "cluster_excess": 24.0,
+   "cluster_excess_max": 24.0,
+   "n_bins_cell_without_own": 55,
+   "ok": true,
+   "n_shared_bins": 14058,
+   "n_inter_bins": 83610
+  },
+  {
+   "expected": {
+    "E-naive": 57865.0,
+    "E-cluster": 69253.0,
+    "E-area": 67593.46388561274,
+    "E-gene": 60471.0
+   },
+   "got": {
+    "E-naive": 57865.0,
+    "E-area": 67593.46388561271,
+    "E-gene": 60471.0,
+    "E-cluster": 69262.00000000001
+   },
+   "rel": {
+    "E-naive": 0.0,
+    "E-area": 4.3057166749118843e-16,
+    "E-gene": 0.0,
+    "E-cluster": 0.00012995826895606763
+   },
+   "cluster_excess": 9.000000000014552,
+   "cluster_excess_max": 8.999999999999998,
+   "n_bins_cell_without_own": 26,
+   "ok": true,
+   "n_shared_bins": 14158,
+   "n_inter_bins": 83998
+  },
+  {
+   "expected": {
+    "E-naive": 49926.0,
+    "E-cluster": 60090.0,
+    "E-area": 58598.013147495425,
+    "E-gene": 51226.0
+   },
+   "got": {
+    "E-naive": 49926.0,
+    "E-area": 58598.013147495425,
+    "E-gene": 51226.0,
+    "E-cluster": 60090.0
+   },
+   "rel": {
+    "E-naive": 0.0,
+    "E-area": 0.0,
+    "E-gene": 0.0,
+    "E-cluster": 0.0
+   },
+   "cluster_excess": 0.0,
+   "cluster_excess_max": 0.0,
+   "n_bins_cell_without_own": 0,
+   "ok": true,
+   "n_shared_bins": 13777,
+   "n_inter_bins": 82378
+  },
+  {
+   "expected": {
+    "E-naive": 52841.0,
+    "E-cluster": 63459.0,
+    "E-area": 61799.25446366005,
+    "E-gene": 54401.0
+   },
+   "got": {
+    "E-naive": 52841.0,
+    "E-area": 61799.254463660014,
+    "E-gene": 54401.0,
+    "E-cluster": 63463.66666666668
+   },
+   "rel": {
+    "E-naive": 0.0,
+    "E-area": 5.886768115027928e-16,
+    "E-gene": 0.0,
+    "E-cluster": 7.353829506734732e-05
+   },
+   "cluster_excess": 4.666666666678793,
+   "cluster_excess_max": 4.666666666666667,
+   "n_bins_cell_without_own": 15,
+   "ok": true,
+   "n_shared_bins": 13978,
+   "n_inter_bins": 84786
+  }
+ ],
+ "n_units": 10
+}

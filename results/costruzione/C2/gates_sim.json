@@ -1,0 +1,12 @@
+{
+ "G-ONE": true,
+ "G-ID": true,
+ "G-TRUTH": true,
+ "n": {
+  "Y0": 10,
+  "Ymix": 10,
+  "Ycp": 10,
+  "Gm": 10
+ },
+ "fallback_total": 0
+}
