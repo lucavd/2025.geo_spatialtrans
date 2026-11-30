@@ -1,0 +1,442 @@
+{
+ "task": "grev C5 p2: A4 on Ysub, chains U and C",
+ "quantities": {
+  "U.f": {
+   "recomputed": 1.5837842021560746,
+   "reported": 1.5837842021560746,
+   "abs_dev": 0.0,
+   "check": "exact"
+  },
+  "U.V_M4_mean.tumour": {
+   "recomputed": 0.8508198770982542,
+   "reported": 0.8508198770982542,
+   "abs_dev": 0.0,
+   "check": "exact"
+  },
+  "U.V_M4_mean.stroma": {
+   "recomputed": 0.762397647100532,
+   "reported": 0.7623976471005319,
+   "abs_dev": 1.1102230246251565e-16,
+   "check": "exact"
+  },
+  "U.tumour+stroma.D.T": {
+   "recomputed": 0.3280253886473163,
+   "reported": 0.3280253886473163,
+   "abs_dev": 0.0,
+   "check": "exact"
+  },
+  "U.tumour+stroma.D.B": {
+   "recomputed": 4.436229882753571,
+   "reported": 4.436229882753571,
+   "abs_dev": 0.0,
+   "check": "exact"
+  },
+  "U.tumour+stroma.D.P": {
+   "recomputed": 4.200261297231074,
+   "reported": 4.200261297231074,
+   "abs_dev": 0.0,
+   "check": "exact"
+  },
+  "U.tumour+stroma.D.B0": {
+   "recomputed": 4.3380112825965,
+   "reported": 4.3380112825965,
+   "abs_dev": 0.0,
+   "check": "exact"
+  },
+  "U.tumour+stroma.D.B1": {
+   "recomputed": 4.534287115236399,
+   "reported": 4.534287115236399,
+   "abs_dev": 0.0,
+   "check": "exact"
+  },
+  "U.tumour+stroma.D.Ysub": {
+   "recomputed": -0.5545176703142424,
+   "reported": -0.5545176703142424,
+   "abs_dev": 0.0,
+   "check": "exact"
+  },
+  "U.tumour+stroma.Ysub.e": {
+   "recomputed": -1.8825430589615588,
+   "reported": -1.8825430589615588,
+   "abs_dev": 0.0,
+   "check": "exact"
+  },
+  "U.tumour+stroma.Ysub.D": {
+   "recomputed": -0.5545176703142424,
+   "reported": -0.5545176703142424,
+   "abs_dev": 0.0,
+   "check": "exact"
+  },
+  "U.tumour+stroma.e(B)": {
+   "recomputed": 3.1082044941062543,
+   "reported": 3.1082044941062543,
+   "abs_dev": 0.0,
+   "check": "exact"
+  },
+  "U.tumour+stroma.Ysub.soglia": {
+   "recomputed": 1.3280253886473163,
+   "reported": 1.3280253886473163,
+   "abs_dev": 0.0,
+   "check": "exact"
+  },
+  "C.f": {
+   "recomputed": 1.5837842021560746,
+   "reported": 1.5837842021560746,
+   "abs_dev": 0.0,
+   "check": "exact"
+  },
+  "C.V_M4_mean.tumour": {
+   "recomputed": 0.9698386130842618,
+   "reported": 0.9698386130842618,
+   "abs_dev": 0.0,
+   "check": "exact"
+  },
+  "C.V_M4_mean.stroma": {
+   "recomputed": 0.9722447614719917,
+   "reported": 0.9722447614719917,
+   "abs_dev": 0.0,
+   "check": "exact"
+  },
+  "C.tumour+stroma.D.T": {
+   "recomputed": 0.1861168929566648,
+   "reported": 0.1861168929566648,
+   "abs_dev": 0.0,
+   "check": "exact"
+  },
+  "C.tumour+stroma.D.B": {
+   "recomputed": 2.2934218022767,
+   "reported": 2.2934218022767,
+   "abs_dev": 0.0,
+   "check": "exact"
+  },
+  "C.tumour+stroma.D.P": {
+   "recomputed": 4.295567279842789,
+   "reported": 4.295567279842789,
+   "abs_dev": 0.0,
+   "check": "exact"
+  },
+  "C.tumour+stroma.D.B0": {
+   "recomputed": 2.160825231168514,
+   "reported": 2.160825231168514,
+   "abs_dev": 0.0,
+   "check": "exact"
+  },
+  "C.tumour+stroma.D.B1": {
+   "recomputed": 2.42387173213445,
+   "reported": 2.42387173213445,
+   "abs_dev": 0.0,
+   "check": "exact"
+  },
+  "C.tumour+stroma.D.Ysub": {
+   "recomputed": -0.4774558437273592,
+   "reported": -0.4774558437273592,
+   "abs_dev": 0.0,
+   "check": "exact"
+  },
+  "C.tumour+stroma.Ysub.e": {
+   "recomputed": -1.663572736684024,
+   "reported": -1.663572736684024,
+   "abs_dev": 0.0,
+   "check": "exact"
+  },
+  "C.tumour+stroma.Ysub.D": {
+   "recomputed": -0.4774558437273592,
+   "reported": -0.4774558437273592,
+   "abs_dev": 0.0,
+   "check": "exact"
+  },
+  "C.tumour+stroma.e(B)": {
+   "recomputed": 1.1073049093200353,
+   "reported": 1.1073049093200353,
+   "abs_dev": 0.0,
+   "check": "exact"
+  },
+  "C.tumour+stroma.Ysub.soglia": {
+   "recomputed": 1.1861168929566648,
+   "reported": 1.1861168929566648,
+   "abs_dev": 0.0,
+   "check": "exact"
+  },
+  "U.tumour+stroma.D_se.T": {
+   "recomputed": 0.2953095154484085,
+   "reported": 0.2953095154484085,
+   "abs_dev": 0.0,
+   "check": "exact_inferred_order",
+   "rel_dev": 0.0
+  },
+  "U.tumour+stroma.D_se.B": {
+   "recomputed": 0.16654241291649044,
+   "reported": 0.16654241291649047,
+   "abs_dev": 2.7755575615628914e-17,
+   "check": "exact_inferred_order",
+   "rel_dev": 1.6665770075966428e-16
+  },
+  "U.tumour+stroma.D_se.P": {
+   "recomputed": 0.9892776525789045,
+   "reported": 0.9892776525789048,
+   "abs_dev": 2.220446049250313e-16,
+   "check": "exact_inferred_order",
+   "rel_dev": 2.2445124919803143e-16
+  },
+  "U.tumour+stroma.D_se.B0": {
+   "recomputed": 0.17405503000997294,
+   "reported": 0.17405503000997286,
+   "abs_dev": 8.326672684688674e-17,
+   "check": "exact_inferred_order",
+   "rel_dev": 4.783931084445867e-16
+  },
+  "U.tumour+stroma.D_se.B1": {
+   "recomputed": 0.1699412548402136,
+   "reported": 0.1699412548402136,
+   "abs_dev": 0.0,
+   "check": "exact_inferred_order",
+   "rel_dev": 0.0
+  },
+  "U.tumour+stroma.D_se.Ysub": {
+   "recomputed": 0.8613911954683607,
+   "reported": 0.8613911954683607,
+   "abs_dev": 0.0,
+   "check": "exact_inferred_order",
+   "rel_dev": 0.0
+  },
+  "U.tumour+stroma.Ysub.e_se": {
+   "recomputed": 0.8879005229788792,
+   "reported": 0.8879005229788792,
+   "abs_dev": 0.0,
+   "check": "exact_inferred_order",
+   "rel_dev": 0.0
+  },
+  "U.tumour+stroma.e_se(B)": {
+   "recomputed": 0.39616073553855946,
+   "reported": 0.39616073553855946,
+   "abs_dev": 0.0,
+   "check": "exact_inferred_order",
+   "rel_dev": 0.0
+  },
+  "U.tumour+stroma.Ysub.esito": {
+   "recomputed": "regge",
+   "reported": "regge",
+   "abs_dev": 0.0,
+   "check": "exact"
+  },
+  "C.tumour+stroma.D_se.T": {
+   "recomputed": 0.38420111342090696,
+   "reported": 0.38420111342090696,
+   "abs_dev": 0.0,
+   "check": "exact_inferred_order",
+   "rel_dev": 0.0
+  },
+  "C.tumour+stroma.D_se.B": {
+   "recomputed": 0.23896017855632926,
+   "reported": 0.23896017855632926,
+   "abs_dev": 0.0,
+   "check": "exact_inferred_order",
+   "rel_dev": 0.0
+  },
+  "C.tumour+stroma.D_se.P": {
+   "recomputed": 0.49609091480262363,
+   "reported": 0.49609091480262363,
+   "abs_dev": 0.0,
+   "check": "exact_inferred_order",
+   "rel_dev": 0.0
+  },
+  "C.tumour+stroma.D_se.B0": {
+   "recomputed": 0.31251667155854024,
+   "reported": 0.31251667155854024,
+   "abs_dev": 0.0,
+   "check": "exact_inferred_order",
+   "rel_dev": 0.0
+  },
+  "C.tumour+stroma.D_se.B1": {
+   "recomputed": 0.18278545144163158,
+   "reported": 0.1827854514416316,
+   "abs_dev": 2.7755575615628914e-17,
+   "check": "exact_inferred_order",
+   "rel_dev": 1.518478379801033e-16
+  },
+  "C.tumour+stroma.D_se.Ysub": {
+   "recomputed": 1.016522713185544,
+   "reported": 1.016522713185544,
+   "abs_dev": 0.0,
+   "check": "exact_inferred_order",
+   "rel_dev": 0.0
+  },
+  "C.tumour+stroma.Ysub.e_se": {
+   "recomputed": 1.0602486200730266,
+   "reported": 1.0602486200730263,
+   "abs_dev": 2.220446049250313e-16,
+   "check": "exact_inferred_order",
+   "rel_dev": 2.0942692187586873e-16
+  },
+  "C.tumour+stroma.e_se(B)": {
+   "recomputed": 0.4852230520373363,
+   "reported": 0.48522305203733634,
+   "abs_dev": 5.551115123125783e-17,
+   "check": "exact_inferred_order",
+   "rel_dev": 1.1440336768457245e-16
+  },
+  "C.tumour+stroma.Ysub.esito": {
+   "recomputed": "incerta",
+   "reported": "incerta",
+   "abs_dev": 0.0,
+   "check": "exact"
+  },
+  "misura.A4.valore": {
+   "recomputed": -1.8825430589615588,
+   "reported": -1.8825430589615588,
+   "abs_dev": 0.0,
+   "check": "exact"
+  },
+  "misura.A4.se": {
+   "recomputed": 0.8879005229788792,
+   "reported": 0.8879005229788792,
+   "abs_dev": 0.0,
+   "check": "exact_inferred_order"
+  },
+  "misura.A4.catena_C.valore": {
+   "recomputed": -1.663572736684024,
+   "reported": -1.663572736684024,
+   "abs_dev": 0.0,
+   "check": "exact"
+  },
+  "misura.A4.catena_C.se": {
+   "recomputed": 1.0602486200730266,
+   "reported": 1.0602486200730263,
+   "abs_dev": 2.220446049250313e-16,
+   "check": "exact_inferred_order"
+  },
+  "misura.A4.catena_C.esito": {
+   "recomputed": "incerta",
+   "reported": "incerta",
+   "abs_dev": 0.0,
+   "check": "exact"
+  },
+  "misura.A4.simulatore": {
+   "recomputed": "Ysub",
+   "reported": "Ysub",
+   "abs_dev": 0.0,
+   "check": "exact"
+  }
+ },
+ "n_quantities": 50,
+ "n_exact": 50,
+ "max_dev_exact": 2.220446049250313e-16,
+ "n_approximate": 0,
+ "max_rel_dev_approximate": null,
+ "max_dev": 2.220446049250313e-16,
+ "pass": true,
+ "se_check": "exact, with bootstrap draw order inferred (not stated in docs): rng=default_rng(20261123); idx_tumour=rng.integers(0,5,(2000,5)); idx_stroma=rng.integers(0,5,(2000,5))",
+ "diag": {
+  "f_scipy_z": 1.5837842021560746,
+  "f_literal_1.96": 1.5837550997496992,
+  "rel_diff_f": 1.8375572321760458e-05,
+  "U": {
+   "V_M4_mean": {
+    "tumour": 0.8508198770982542,
+    "stroma": 0.762397647100532
+   },
+   "M4_dropped": {
+    "tumour": false,
+    "stroma": false
+   },
+   "n_cells": 12,
+   "alt_D_sum_of_q_Ysub": -3.6898781602888175,
+   "alt_D_sum_of_q_T": 1.291207867166675
+  },
+  "C": {
+   "V_M4_mean": {
+    "tumour": 0.9698386130842618,
+    "stroma": 0.9722447614719917
+   },
+   "M4_dropped": {
+    "tumour": false,
+    "stroma": false
+   },
+   "n_cells": 12,
+   "alt_D_sum_of_q_Ysub": -2.735568992512854,
+   "alt_D_sum_of_q_T": 0.4156739741261115
+  },
+  "se_orders": {
+   "A_perrep_tum_then_str_integers": {
+    "U": {
+     "maxabs": 0.01710673656209105,
+     "maxrel": 0.017292148991232388
+    },
+    "C": {
+     "maxabs": 0.008495883146694638,
+     "maxrel": 0.020968195475546018
+    }
+   },
+   "B_perrep_str_then_tum_integers": {
+    "U": {
+     "maxabs": 0.02775479211054399,
+     "maxrel": 0.03192135218594082
+    },
+    "C": {
+     "maxabs": 0.017374405364549705,
+     "maxrel": 0.04522216297045288
+    }
+   },
+   "C_block_tum_then_str": {
+    "U": {
+     "maxabs": 2.220446049250313e-16,
+     "maxrel": 4.783931084445867e-16
+    },
+    "C": {
+     "maxabs": 2.220446049250313e-16,
+     "maxrel": 2.0942692187586873e-16
+    }
+   },
+   "D_block_str_then_tum": {
+    "U": {
+     "maxabs": 0.016929236876217724,
+     "maxrel": 0.017216397099244073
+    },
+    "C": {
+     "maxabs": 0.020512894786763658,
+     "maxrel": 0.04086170191939603
+    }
+   },
+   "E_perrep_choice_tum_then_str": {
+    "U": {
+     "maxabs": 0.01710673656209105,
+     "maxrel": 0.017292148991232388
+    },
+    "C": {
+     "maxabs": 0.008495883146694638,
+     "maxrel": 0.020968195475546018
+    }
+   },
+   "F_block_NBx2x5": {
+    "U": {
+     "maxabs": 0.01710673656209105,
+     "maxrel": 0.017292148991232388
+    },
+    "C": {
+     "maxabs": 0.008495883146694638,
+     "maxrel": 0.020968195475546018
+    }
+   },
+   "G_legacy_RandomState_perrep": {
+    "U": {
+     "maxabs": 0.012887441017281454,
+     "maxrel": 0.030421181110725767
+    },
+    "C": {
+     "maxabs": 0.023916784068953145,
+     "maxrel": 0.059989584599042134
+    }
+   }
+  },
+  "se_order_used": "C_block_tum_then_str",
+  "se_exact_reproduced": true,
+  "U_Ysub_esito_margins": {
+   "e+2se": -0.10674201300380037,
+   "e-2se": -3.6583441049193173
+  },
+  "C_Ysub_esito_margins": {
+   "e+2se": 0.45692450346202906,
+   "e-2se": -3.784069976830077
+  }
+ }
+}

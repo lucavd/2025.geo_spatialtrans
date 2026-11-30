@@ -1,0 +1,12 @@
+{
+ "rows": [
+  10,
+  10
+ ],
+ "same_columns": true,
+ "equal_wo_rctd_sec": true,
+ "M_maxabsdiff": 0.0,
+ "U_rows": 10,
+ "C_rows": 10,
+ "pass": true
+}

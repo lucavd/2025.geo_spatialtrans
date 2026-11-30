@@ -1,0 +1,103 @@
+{
+ "rule": "docs/costruzione/REGOLA_C5.md",
+ "root": "/mnt/micron/geo_spatialtrans/C5_full",
+ "units": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "G-FULL": {
+  "F1": true,
+  "F2_units": true,
+  "F2_table": true,
+  "F2_D_A2": true,
+  "F3": true,
+  "F4_units": true,
+  "F4_U_tetto_pavimento": true,
+  "F4_C_tetto_pavimento": true,
+  "G-MD5": true
+ },
+ "G-FULL_pass": true,
+ "steps": {
+  "f1": {
+   "params_arrays_equal": "10/10",
+   "params_md5_npz_equal": "10/10",
+   "params_json_equal": "10/10",
+   "runs_md5_all_equal": "10/10",
+   "runs_cell_truth_arrays_equal": "10/10",
+   "pass_params": true,
+   "pass_runs_md5": true,
+   "failing": [],
+   "pass": true
+  },
+  "f2u": {
+   "n": 10,
+   "n_ok": 10,
+   "pass": true,
+   "failing": []
+  },
+  "f3u": {
+   "n": 10,
+   "n_ok_scores_equal_part1": 10,
+   "n_ok_enact_equal_C3": 10,
+   "pass": true,
+   "pass_with_C3_enact": true,
+   "failing": []
+  },
+  "f4u": {
+   "n": 10,
+   "n_b2c_identical": 10,
+   "n_C_present": 10,
+   "celltypist_rerun_identical": true,
+   "pass": true,
+   "failing": []
+  },
+  "table": {
+   "same_columns": true,
+   "equal_wo_rctd_sec": true,
+   "M_maxabsdiff": 0.0,
+   "U_rows": 10,
+   "C_rows": 10,
+   "pass": true
+  }
+ },
+ "D_gates": {
+  "F2_D": {
+   "D_json_maxdiff": 0.0,
+   "D_json_other": [],
+   "per_measure_maxdiff": 0.0,
+   "per_measure_text_equal": true,
+   "A2_voices_maxdiff": 0.0,
+   "A2_voices_text_equal": true,
+   "simulator_C3": "Ysub",
+   "simulator_now": "Ysub",
+   "G-INT_pass": true,
+   "pass": true
+  },
+  "F4_U": {
+   "maxdiff_all_S9_fields": 0.0,
+   "other": [],
+   "tetto_diff": 0.0,
+   "pavimento_diff": 0.0,
+   "e_B_diff": 0.0,
+   "e_se_B_diff": 0.0,
+   "pass": true
+  },
+  "F4_C": {
+   "maxdiff_all_S9_fields": 0.0,
+   "other": [],
+   "tetto_diff": 0.0,
+   "pavimento_diff": 0.0,
+   "e_B_diff": 0.0,
+   "e_se_B_diff": 0.0,
+   "pass": true
+  }
+ }
+}

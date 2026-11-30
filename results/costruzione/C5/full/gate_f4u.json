@@ -1,0 +1,134 @@
+{
+ "n": 10,
+ "n_b2c_identical": 10,
+ "n_C_present": 10,
+ "celltypist_rerun_identical": true,
+ "pass": true,
+ "failing": [],
+ "units": [
+  {
+   "unit": "H2_tumour_1",
+   "md5eq_exp_labels_expanded.npy": true,
+   "md5eq_blocks.csv": true,
+   "md5eq_blocks_counts.mtx": true,
+   "b2c_json_refindep_eq": true,
+   "cells_label_refindep_eq": true,
+   "b2c_identical": true,
+   "U_measures_present": true,
+   "C_row_present_no_nan": true
+  },
+  {
+   "unit": "H2_tumour_2",
+   "md5eq_exp_labels_expanded.npy": true,
+   "md5eq_blocks.csv": true,
+   "md5eq_blocks_counts.mtx": true,
+   "b2c_json_refindep_eq": true,
+   "cells_label_refindep_eq": true,
+   "b2c_identical": true,
+   "U_measures_present": true,
+   "C_row_present_no_nan": true
+  },
+  {
+   "unit": "H2_tumour_3",
+   "md5eq_exp_labels_expanded.npy": true,
+   "md5eq_blocks.csv": true,
+   "md5eq_blocks_counts.mtx": true,
+   "b2c_json_refindep_eq": true,
+   "cells_label_refindep_eq": true,
+   "b2c_identical": true,
+   "U_measures_present": true,
+   "C_row_present_no_nan": true
+  },
+  {
+   "unit": "H2_tumour_4",
+   "md5eq_exp_labels_expanded.npy": true,
+   "md5eq_blocks.csv": true,
+   "md5eq_blocks_counts.mtx": true,
+   "b2c_json_refindep_eq": true,
+   "cells_label_refindep_eq": true,
+   "b2c_identical": true,
+   "U_measures_present": true,
+   "C_row_present_no_nan": true
+  },
+  {
+   "unit": "H2_tumour_5",
+   "md5eq_exp_labels_expanded.npy": true,
+   "md5eq_blocks.csv": true,
+   "md5eq_blocks_counts.mtx": true,
+   "b2c_json_refindep_eq": true,
+   "cells_label_refindep_eq": true,
+   "b2c_identical": true,
+   "U_measures_present": true,
+   "C_row_present_no_nan": true
+  },
+  {
+   "unit": "H2_stroma_1",
+   "md5eq_exp_labels_expanded.npy": true,
+   "md5eq_blocks.csv": true,
+   "md5eq_blocks_counts.mtx": true,
+   "b2c_json_refindep_eq": true,
+   "cells_label_refindep_eq": true,
+   "b2c_identical": true,
+   "U_measures_present": true,
+   "C_row_present_no_nan": true
+  },
+  {
+   "unit": "H2_stroma_2",
+   "md5eq_exp_labels_expanded.npy": true,
+   "md5eq_blocks.csv": true,
+   "md5eq_blocks_counts.mtx": true,
+   "b2c_json_refindep_eq": true,
+   "cells_label_refindep_eq": true,
+   "b2c_identical": true,
+   "U_measures_present": true,
+   "C_row_present_no_nan": true
+  },
+  {
+   "unit": "H2_stroma_3",
+   "md5eq_exp_labels_expanded.npy": true,
+   "md5eq_blocks.csv": true,
+   "md5eq_blocks_counts.mtx": true,
+   "b2c_json_refindep_eq": true,
+   "cells_label_refindep_eq": true,
+   "b2c_identical": true,
+   "U_measures_present": true,
+   "C_row_present_no_nan": true
+  },
+  {
+   "unit": "H2_stroma_4",
+   "md5eq_exp_labels_expanded.npy": true,
+   "md5eq_blocks.csv": true,
+   "md5eq_blocks_counts.mtx": true,
+   "b2c_json_refindep_eq": true,
+   "cells_label_refindep_eq": true,
+   "b2c_identical": true,
+   "U_measures_present": true,
+   "C_row_present_no_nan": true
+  },
+  {
+   "unit": "H2_stroma_5",
+   "md5eq_exp_labels_expanded.npy": true,
+   "md5eq_blocks.csv": true,
+   "md5eq_blocks_counts.mtx": true,
+   "b2c_json_refindep_eq": true,
+   "cells_label_refindep_eq": true,
+   "b2c_identical": true,
+   "U_measures_present": true,
+   "C_row_present_no_nan": true
+  }
+ ],
+ "celltypist_rerun": {
+  "unit": "V/H2_tumour_1",
+  "json_maxdiff_wo_time": 0.0,
+  "json_other": [],
+  "cells_parquet_equal": true,
+  "cells_parquet_md5": true,
+  "cells_prob_equal": true,
+  "cells_prob_md5": true,
+  "blocks_parquet_equal": true,
+  "blocks_parquet_md5": true,
+  "blocks_prob_equal": true,
+  "blocks_prob_md5": true,
+  "identical": true
+ }
+}

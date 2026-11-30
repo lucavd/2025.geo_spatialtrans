@@ -1,0 +1,185 @@
+{
+ "params_arrays_equal": "10/10",
+ "params_md5_npz_equal": "10/10",
+ "params_json_equal": "10/10",
+ "runs_md5_all_equal": "10/10",
+ "runs_cell_truth_arrays_equal": "10/10",
+ "pass_params": true,
+ "pass_runs_md5": true,
+ "failing": [],
+ "params": [
+  {
+   "i": 0,
+   "arrays_equal": true,
+   "md5_npz": true,
+   "json_equal": true,
+   "md5_json": true
+  },
+  {
+   "i": 1,
+   "arrays_equal": true,
+   "md5_npz": true,
+   "json_equal": true,
+   "md5_json": true
+  },
+  {
+   "i": 2,
+   "arrays_equal": true,
+   "md5_npz": true,
+   "json_equal": true,
+   "md5_json": true
+  },
+  {
+   "i": 3,
+   "arrays_equal": true,
+   "md5_npz": true,
+   "json_equal": true,
+   "md5_json": true
+  },
+  {
+   "i": 4,
+   "arrays_equal": true,
+   "md5_npz": true,
+   "json_equal": true,
+   "md5_json": true
+  },
+  {
+   "i": 5,
+   "arrays_equal": true,
+   "md5_npz": true,
+   "json_equal": true,
+   "md5_json": true
+  },
+  {
+   "i": 6,
+   "arrays_equal": true,
+   "md5_npz": true,
+   "json_equal": true,
+   "md5_json": true
+  },
+  {
+   "i": 7,
+   "arrays_equal": true,
+   "md5_npz": true,
+   "json_equal": true,
+   "md5_json": true
+  },
+  {
+   "i": 8,
+   "arrays_equal": true,
+   "md5_npz": true,
+   "json_equal": true,
+   "md5_json": true
+  },
+  {
+   "i": 9,
+   "arrays_equal": true,
+   "md5_npz": true,
+   "json_equal": true,
+   "md5_json": true
+  }
+ ],
+ "runs": [
+  {
+   "unit": "H2_tumour_1_k0",
+   "md5_X.parquet": true,
+   "md5_bins.parquet": true,
+   "md5_cells.parquet": true,
+   "md5_territory.npy": true,
+   "md5_cell_truth.npz": true,
+   "arrays_cell_truth.npz": true,
+   "md5_all": true
+  },
+  {
+   "unit": "H2_tumour_2_k0",
+   "md5_X.parquet": true,
+   "md5_bins.parquet": true,
+   "md5_cells.parquet": true,
+   "md5_territory.npy": true,
+   "md5_cell_truth.npz": true,
+   "arrays_cell_truth.npz": true,
+   "md5_all": true
+  },
+  {
+   "unit": "H2_tumour_3_k0",
+   "md5_X.parquet": true,
+   "md5_bins.parquet": true,
+   "md5_cells.parquet": true,
+   "md5_territory.npy": true,
+   "md5_cell_truth.npz": true,
+   "arrays_cell_truth.npz": true,
+   "md5_all": true
+  },
+  {
+   "unit": "H2_tumour_4_k0",
+   "md5_X.parquet": true,
+   "md5_bins.parquet": true,
+   "md5_cells.parquet": true,
+   "md5_territory.npy": true,
+   "md5_cell_truth.npz": true,
+   "arrays_cell_truth.npz": true,
+   "md5_all": true
+  },
+  {
+   "unit": "H2_tumour_5_k0",
+   "md5_X.parquet": true,
+   "md5_bins.parquet": true,
+   "md5_cells.parquet": true,
+   "md5_territory.npy": true,
+   "md5_cell_truth.npz": true,
+   "arrays_cell_truth.npz": true,
+   "md5_all": true
+  },
+  {
+   "unit": "H2_stroma_1_k0",
+   "md5_X.parquet": true,
+   "md5_bins.parquet": true,
+   "md5_cells.parquet": true,
+   "md5_territory.npy": true,
+   "md5_cell_truth.npz": true,
+   "arrays_cell_truth.npz": true,
+   "md5_all": true
+  },
+  {
+   "unit": "H2_stroma_2_k0",
+   "md5_X.parquet": true,
+   "md5_bins.parquet": true,
+   "md5_cells.parquet": true,
+   "md5_territory.npy": true,
+   "md5_cell_truth.npz": true,
+   "arrays_cell_truth.npz": true,
+   "md5_all": true
+  },
+  {
+   "unit": "H2_stroma_3_k0",
+   "md5_X.parquet": true,
+   "md5_bins.parquet": true,
+   "md5_cells.parquet": true,
+   "md5_territory.npy": true,
+   "md5_cell_truth.npz": true,
+   "arrays_cell_truth.npz": true,
+   "md5_all": true
+  },
+  {
+   "unit": "H2_stroma_4_k0",
+   "md5_X.parquet": true,
+   "md5_bins.parquet": true,
+   "md5_cells.parquet": true,
+   "md5_territory.npy": true,
+   "md5_cell_truth.npz": true,
+   "arrays_cell_truth.npz": true,
+   "md5_all": true
+  },
+  {
+   "unit": "H2_stroma_5_k0",
+   "md5_X.parquet": true,
+   "md5_bins.parquet": true,
+   "md5_cells.parquet": true,
+   "md5_territory.npy": true,
+   "md5_cell_truth.npz": true,
+   "arrays_cell_truth.npz": true,
+   "md5_all": true
+  }
+ ],
+ "pass": true
+}
