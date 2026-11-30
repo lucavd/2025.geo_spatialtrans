@@ -57,11 +57,11 @@ A5 (dopo C4): la classifica del simulato segue la quota degli UMI propri raccolt
 
 # Prossima mossa
 
-Decisione di Luca su A5 (verità simulata indipendente: prova di 1 sessione, oltre il budget, oppure limite dichiarato). Poi costruzione 5: `check full` (rifà C3 e A4), poi conferma.
+Costruzione 5, l'ultima (Luca, 2026-11-30, in chat: «ok ma fai in modo che sia l'ultima anche se devi prolungarla. Non sprechiamo altre sessioni»): budget invariato a 5. Una sessione lunga con due parti: (1) A5 con verità simulata indipendente dai conteggi assegnati (profilo atteso della cellula o estrazione indipendente), regola scritta prima, lato X1 invariato, cambio del metro dichiarato; (2) `check full` (rifà C3 e A4) sul simulatore che ne esce. Poi conferma.
 
 # Aperti
 
-- `results/F3.2/sheets/` non tracciato: lasciato com'è (fa scattare l'avviso «lavoro non committato» di `apri`).
+- `results/F3.2/sheets/` non tracciato: lasciato com'è (avviso di `apri`).
 - `tools/okf.py check` rosso da SC1.
 - REGOLA_S3c: 1,96 contro z = 1,959964 in f; nessun esito cambia.
 - `C2_D.py`, `C3_D.py`, `C4_D.py`: D_se con F, differenze con f (uguali col metodo ii).
