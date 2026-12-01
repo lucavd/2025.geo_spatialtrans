@@ -1,0 +1,5 @@
+relax_level,side,cov,n_candidates,max_disjoint_greedy,max_disjoint_greedy_yx,n_H1_GO,n_H1_GC,n_X1_holdout,n_X1_cov,n_all_ok,max_disjoint_all_ok,max_disjoint_all_ok_yx,X1_holdout_share
+0,1000.0,0.9,634,11,11,634,634,634,631,631,11,11,1.0
+1,1000.0,0.8,695,12,12,695,693,695,641,641,11,11,1.0
+2,750.0,0.9,776,14,14,776,776,776,768,768,14,14,1.0
+3,750.0,0.8,831,14,14,831,828,831,778,778,14,14,1.0
