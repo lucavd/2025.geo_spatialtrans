@@ -164,18 +164,46 @@ def voci_oggi(c):
     return {k: float(v) for k, v in (m.get("voci") or {}).items() if num(v) is not None}
 
 
+def esito_valore(v, e, n, s):
+    if (v - s * 2 * e - n) * s >= 0:
+        return "regge"
+    if (v + s * 2 * e - n) * s < 0:
+        return "non regge"
+    return "incerta"
+
+
+def valori_anche(c, aff):
+    """Valori che devono reggere insieme a quello principale dell'affermazione (chiave 'anche' del contratto, per esempio
+    ['catena_C'] per A4, REGOLA_S9): {nome: (valore, se) o None se manca}, letti da affermazioni.<id>.<nome> del file della misura."""
+    nomi = aff.get("anche") or []
+    if not nomi:
+        return {}
+    fm = c.get("file_misura", "results/misura.json"); m = {}
+    if os.path.exists(fm):
+        with open(fm, encoding="utf-8") as f:
+            m = (json.load(f).get("affermazioni") or {}).get(aff["id"]) or {}
+    out = {}
+    for k in nomi:
+        v = m.get(k) if isinstance(m.get(k), dict) else None
+        out[k] = (float(v["valore"]), float(v.get("se") or 0.0)) if v and num(v.get("valore")) is not None else None
+    return out
+
+
 def stato(c, aff, oggi):
+    """Stato dell'affermazione; con 'anche' e' il peggiore fra il valore principale e i valori elencati (un valore mancante: incerta)."""
     n, s = serve(c, aff)
     if aff["id"] not in oggi:
         return "non misurata"
     if n is None:
         return "senza numero"
     v, e = oggi[aff["id"]]
-    if (v - s * 2 * e - n) * s >= 0:
-        return "regge"
-    if (v + s * 2 * e - n) * s < 0:
-        return "non regge"
-    return "incerta"
+    esiti = [esito_valore(v, e, n, s)]
+    for k, ve in valori_anche(c, aff).items():
+        esiti.append("incerta" if ve is None else esito_valore(ve[0], ve[1], n, s))
+    for w in ("non regge", "incerta"):
+        if w in esiti:
+            return w
+    return "regge"
 
 
 def quadro(c):
@@ -188,6 +216,10 @@ def quadro(c):
         val = "-" if aff["id"] not in oggi else f"{oggi[aff['id']][0]:g} +/- {oggi[aff['id']][1]:g}"
         req = "?" if n is None else f"{'>=' if s > 0 else '<='} {n:g}"
         out.append(f"  {aff['id']}{'*' if aff['id'] == p else ' '} {st:<12} oggi {val:<16} serve {req:<8} {aff.get('figura', '-'):<7} {aff.get('testo', '')}")
+        for k, ve in valori_anche(c, aff).items():
+            vv = "-" if ve is None else f"{ve[0]:g} +/- {ve[1]:g}"
+            ek = "mancante" if ve is None or n is None else esito_valore(ve[0], ve[1], n, s)
+            out.append(f"      anche {k}: {ek} ({vv})")
     if not affermazioni(c):
         out.append("  (nessuna affermazione nel contratto)")
     else:

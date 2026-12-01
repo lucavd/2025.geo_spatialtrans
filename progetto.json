@@ -25,7 +25,10 @@
       "figura": "Fig. 4",
       "serve": 0,
       "verso": "basso",
-      "consenso": "Luca 2026-11-27, in chat: «Tutte e due le catene»"
+      "consenso": "Luca 2026-11-27, in chat: «Tutte e due le catene»",
+      "anche": [
+        "catena_C"
+      ]
     },
     {
       "id": "A5",
