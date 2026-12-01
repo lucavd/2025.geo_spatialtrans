@@ -3,11 +3,11 @@ type: State
 title: "Stato di geo_spatialtrans"
 description: "Memoria fra le sessioni: fase, dati, numeri, bilancio dell'errore, minacce, strade fallite, prossima mossa."
 status: draft
-generated: { by: geo-agent/progetto-master, at: 2026-11-30T15:20:00+01:00 }
+generated: { by: geo-agent/progetto-master, at: 2026-12-01T15:00:00+01:00 }
 ---
 # Fase
 
-Conferma, 0 di 2. Costruzione chiusa 5 di 5 (C1 avanza, C2 colpo, C3 avanza, C4 colpo, C5 avanza). G2 2026-12-01, Luca «va bene procediamo» (`docs/costruzione/G2.md`): conferma con Ysub e metro C5 congelati, nessuna proroga per A5, esito A′ nel contratto. Il simulatore non si tocca più.
+Conferma, 1 di 2. CF1 (2026-12-01): strumento corretto su A4, pre-registrazione `docs/conferma/REGOLA_CF.md` committata (dfc5fee; ok di Luca atteso sulla riga «A con limiti»), fattibilità geometrica senza espressione. Costruzione chiusa 5 di 5 (C1 avanza, C2 colpo, C3 avanza, C4 colpo, C5 avanza). G2 2026-12-01, Luca «va bene procediamo» (`docs/costruzione/G2.md`): conferma con Ysub e metro C5 congelati, nessuna proroga per A5, esito A′ nel contratto. Il simulatore non si tocca più.
 
 # Dati (polmone 10x, CG000709, 1 blocco FFPE, 1 donatore)
 
@@ -24,7 +24,7 @@ Tipi dall'area successiva di H2, UMI addensati intorno ai nuclei (C1), sottotipi
 
 - A1 D 0,200 (−0,777; 1,103), se 0,470: regge.
 - A2 2, se 2,32: incerta.
-- A4 (C5, prima misura sul simulatore): catena U e −1,883 ± 0,888 regge; catena C e −1,664 ± 1,060 incerta. Per S9 A4 regge solo se reggono tutte e due: non ancora. Lo strumento mostra «regge» perché legge solo e_U.
+- A4 (C5, prima misura sul simulatore): catena U e −1,883 ± 0,888 regge; catena C e −1,664 ± 1,060 incerta. Per S9 A4 regge solo se reggono tutte e due: lo strumento ora lo calcola (chiave `anche` in `progetto.json`, test `tools/test_progetto_anche.py` 6/6) e mostra «incerta».
 - A5 (C5, Te) −0,400 ± 0,066: non regge. Con Tr era −0,600.
 
 # Check
@@ -56,11 +56,13 @@ A5 (dopo C5): delle 3 coppie discordi ne restano 2, tutte e due su b2c (b2c sott
 
 # Prossima mossa
 
-Conferma 1 (nuova chat): correggere `tools/progetto.py` su A4 (regge solo se U e C reggono); congelare catena (Ysub, metro S3c per A1, C5 Te per A5, catene U e C per A4); una pre-registrazione con esiti A, A′, B, C; corsa sulla metà tenuta da parte di H2 e X1 (X2: verificare se usabile, non registrabile in sonda). Stima: circa 1 h a 20 processi, come il check full.
+Conferma 2 (nuova chat), dopo l'ok di Luca su REGOLA_CF: driver `tools/conferma/CF_run.sh` (percorsi fissi → variabili d'ambiente con predefinito di oggi; G-FROZEN su `H2_tumour_1`); aree V′ (750 µm, candidati prefiltrati per omologia, riserva (c)), T′, X1′; corsa unica (stima 2-3 h a 20 processi, da misurare); G-REV; pagina G3. Rischio: se driver, corsa e G3 non stanno in una sessione, proroga di 1.
 
 # Aperti
 
 - `results/F3.2/sheets/` non tracciato: lasciato com'è.
+- Messaggio del commit dfc5fee: «A1» sta per A′ (apice perso in ASCII); la regola dice A′.
+- `tools/conferma/CF_geom_*.py`: esplorativi, fuori dalla catena.
 - `tools/okf.py check` rosso da SC1.
 - REGOLA_S3c: 1,96 contro z = 1,959964 in f; ordine delle estrazioni bootstrap non scritto (G-REV C5). Nessun esito cambia.
 - `C2_D.py`, `C3_D.py`, `C4_D.py`: D_se con F, differenze con f (uguali col metodo ii).
