@@ -1,0 +1,115 @@
+{
+ "rule": "docs/conferma/REGOLA_CF.md",
+ "affermazioni": {
+  "A1": "regge",
+  "A2": "incerta",
+  "A4": "non misurabile",
+  "A5": "non regge"
+ },
+ "esito_articolo": "A'",
+ "uscita_C": false,
+ "nota_floor_ceiling": null,
+ "numeri": {
+  "pavimento": 2.4427362099326766,
+  "tetto": 0.7598409343067768,
+  "soglia": 1.759840934306777,
+  "A1": {
+   "valore": 0.3709941503058814,
+   "se": 0.4781762413943927,
+   "ci_ii": [
+    -0.4260812232844586,
+    1.4335294913970285
+   ],
+   "soglia": 1.759840934306777,
+   "esito": "regge",
+   "esito_strumento": "regge",
+   "differenza_strumento": false
+  },
+  "A2": {
+   "A2": 0,
+   "A2_se": 1.5003197353882303,
+   "T_max": 1.943110789203419,
+   "esito": "incerta"
+  },
+  "A4": {
+   "U": {
+    "e": -1.3905350466913473,
+    "e_se": 0.44836346289854867,
+    "esito": "regge",
+    "CP_chain_pass": true,
+    "tetto": 0.8594221244311314,
+    "pavimento": 3.024144461559185
+   },
+   "C": {
+    "e": -1.9968715749429309,
+    "e_se": 0.6964808329958506,
+    "esito": "non misurabile",
+    "CP_chain_pass": false,
+    "tetto": 0.5478355737021695,
+    "pavimento": 1.3501045131246607
+   }
+  },
+  "A5": {
+   "valore": -0.39999999999999925,
+   "se": 0.052412508387957406,
+   "esito": "non regge",
+   "verita": "Te",
+   "simulatore": "Ysub"
+  },
+  "A5_sens": {
+   "Tx": {
+    "A5": -0.39999999999999925,
+    "se": 0.053797835491325836,
+    "esito": "non regge"
+   },
+   "Ti": {
+    "A5": -0.40099999999999925,
+    "se": 0.0614811350332959,
+    "esito": "non regge"
+   }
+  },
+  "T5_X1": {
+   "T5": 0.9999999999999999,
+   "T5_se": 0.03494167225863806,
+   "lo": 0.9301166554827238,
+   "hi": 1.069883344517276,
+   "nota": "scelta 7: la regola di S8 \u00abnon misurabile\u00bb non si applica; solo sensibilita'"
+  },
+  "sens_h_dev": {
+   "h": "/home/user/2025.geo_spatialtrans/results/sonda/S3b/h.csv",
+   "soglia_dev": 1.336,
+   "D_Ysub": 1.118262099653887,
+   "ci_ii": [
+    -0.02216985801324589,
+    2.4657181671745914
+   ],
+   "esito": "incerta"
+  },
+  "sens_delta_0.5": {
+   "soglia": 1.259840934306777,
+   "esito": "incerta"
+  }
+ },
+ "cancelli": {
+  "G-FROZEN": true,
+  "G-HALF": true,
+  "G-AREAS": true,
+  "G-XR": true,
+  "G-MD5": true,
+  "G-REV": null
+ },
+ "controprove": {
+  "C-4": true,
+  "C-4 (S3c_D)": true,
+  "CP-2": true,
+  "CP-shuf": false,
+  "G-ORACLE": true,
+  "CP-BANALE (A5 regge anche per B')": false,
+  "CP-chain U": true,
+  "CP-chain C": false,
+  "S3c_D gates_pass": true
+ },
+ "cancelli_non_passati": [
+  "G-REV"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "pass": true,
+ "part1_git_diff_empty": true,
+ "part1_paths": [
+  "tools/sonda",
+  "tools/F3.1_b2c.py",
+  "tools/F3.1_rctd.R",
+  "tools/F3_3_common.py",
+  "tools/riesame_D.py",
+  "tools/S2_5_common.py"
+ ],
+ "part2_dev": "/mnt/micron/geo_spatialtrans/CF_frozen_dev/results/G-FROZEN.json",
+ "part2_pass": true,
+ "part2_n": 105,
+ "part2_n_ok": 105
+}

@@ -1,0 +1,23 @@
+{
+ "G-AREAS": {
+  "n_V": 10,
+  "disjoint": true,
+  "side_750": true,
+  "V_x0_min": 3500.0,
+  "T_frac_min": 0.9879561966426393,
+  "T_cov_min": 0.9711407876867361,
+  "T_n_below_0_9": 0,
+  "X1_x0_min": 3448.0,
+  "X1_limit": 3350.0,
+  "X1_tissue_in_X_min": 0.9532593933906746,
+  "reserve": false,
+  "relax_level": 2,
+  "pass": true,
+  "nota": "G-XR di S5 (correzione locale) si giudica dopo CF_export.py x1 reg"
+ },
+ "CP-2": {
+  "spearman": 0.9878787878787878,
+  "sign_agree": 10,
+  "pass": true
+ }
+}

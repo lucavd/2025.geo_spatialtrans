@@ -1,0 +1,41 @@
+{
+ "m": {
+  "H1": 2604.0,
+  "H2": 3372.0,
+  "X1": 3300.0
+ },
+ "levels": [
+  {
+   "relax_level": 2,
+   "n_candidates": 776,
+   "n_crit_b": 776,
+   "chosen": 10,
+   "read": {
+    "n_bins_read": 194713,
+    "n_ranges": 104518,
+    "x_min_read_um": 3500.0,
+    "x_max_read_um": 5644.0,
+    "m_um": 3372.0,
+    "genes_E": [
+     "EPCAM",
+     "KRT8",
+     "KRT19",
+     "KRT7",
+     "CDH1"
+    ],
+    "genes_S": [
+     "COL1A1",
+     "COL1A2",
+     "COL3A1",
+     "DCN",
+     "LUM",
+     "COL6A3"
+    ],
+    "missing_E": [
+     "KRT18"
+    ],
+    "missing_S": []
+   }
+  }
+ ]
+}

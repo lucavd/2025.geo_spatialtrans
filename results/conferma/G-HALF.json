@@ -1,0 +1,1143 @@
+{
+ "mode": "hold",
+ "m_H2": 3372.0,
+ "m_X1": 3300.0,
+ "n_files": 141,
+ "n_bad": 0,
+ "x_min_H2": 3500.0,
+ "x_min_X1": 3351.0,
+ "n_rows_lists": 120,
+ "n_rows_outside_root": 0,
+ "n_bad_labels": 0,
+ "pass": true,
+ "files": [
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/U/runs/B/H2_stroma_1_k0",
+   "x_min_um": 4501.0,
+   "x_max_um": 5249.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/U/runs/B/H2_stroma_1_k1",
+   "x_min_um": 4501.0,
+   "x_max_um": 5249.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/U/runs/B/H2_stroma_2_k0",
+   "x_min_um": 4501.0,
+   "x_max_um": 5249.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/U/runs/B/H2_stroma_2_k1",
+   "x_min_um": 4501.0,
+   "x_max_um": 5249.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/U/runs/B/H2_stroma_3_k0",
+   "x_min_um": 3501.0,
+   "x_max_um": 4249.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/U/runs/B/H2_stroma_3_k1",
+   "x_min_um": 3501.0,
+   "x_max_um": 4249.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/U/runs/B/H2_stroma_4_k0",
+   "x_min_um": 3501.0,
+   "x_max_um": 4249.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/U/runs/B/H2_stroma_4_k1",
+   "x_min_um": 3501.0,
+   "x_max_um": 4249.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/U/runs/B/H2_stroma_5_k0",
+   "x_min_um": 3701.0,
+   "x_max_um": 4449.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/U/runs/B/H2_stroma_5_k1",
+   "x_min_um": 3701.0,
+   "x_max_um": 4449.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/U/runs/B/H2_tumour_1_k0",
+   "x_min_um": 4401.0,
+   "x_max_um": 5149.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/U/runs/B/H2_tumour_1_k1",
+   "x_min_um": 4401.0,
+   "x_max_um": 5149.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/U/runs/B/H2_tumour_2_k0",
+   "x_min_um": 3501.0,
+   "x_max_um": 4249.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/U/runs/B/H2_tumour_2_k1",
+   "x_min_um": 3501.0,
+   "x_max_um": 4249.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/U/runs/B/H2_tumour_3_k0",
+   "x_min_um": 3601.0,
+   "x_max_um": 4349.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/U/runs/B/H2_tumour_3_k1",
+   "x_min_um": 3601.0,
+   "x_max_um": 4349.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/U/runs/B/H2_tumour_4_k0",
+   "x_min_um": 4301.0,
+   "x_max_um": 5049.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/U/runs/B/H2_tumour_4_k1",
+   "x_min_um": 4301.0,
+   "x_max_um": 5049.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/U/runs/B/H2_tumour_5_k0",
+   "x_min_um": 3701.0,
+   "x_max_um": 4449.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/U/runs/B/H2_tumour_5_k1",
+   "x_min_um": 3701.0,
+   "x_max_um": 4449.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/U/runs/P/H2_stroma_1",
+   "x_min_um": 4501.0,
+   "x_max_um": 5249.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/U/runs/P/H2_stroma_2",
+   "x_min_um": 4501.0,
+   "x_max_um": 5249.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/U/runs/P/H2_stroma_3",
+   "x_min_um": 3501.0,
+   "x_max_um": 4249.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/U/runs/P/H2_stroma_4",
+   "x_min_um": 3501.0,
+   "x_max_um": 4249.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/U/runs/P/H2_stroma_5",
+   "x_min_um": 3701.0,
+   "x_max_um": 4449.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/U/runs/P/H2_tumour_1",
+   "x_min_um": 4401.0,
+   "x_max_um": 5149.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/U/runs/P/H2_tumour_2",
+   "x_min_um": 3501.0,
+   "x_max_um": 4249.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/U/runs/P/H2_tumour_3",
+   "x_min_um": 3601.0,
+   "x_max_um": 4349.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/U/runs/P/H2_tumour_4",
+   "x_min_um": 4301.0,
+   "x_max_um": 5049.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/U/runs/P/H2_tumour_5",
+   "x_min_um": 3701.0,
+   "x_max_um": 4449.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/U/runs/V/H2_stroma_1",
+   "x_min_um": 4501.0,
+   "x_max_um": 5249.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/U/runs/V/H2_stroma_2",
+   "x_min_um": 4501.0,
+   "x_max_um": 5249.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/U/runs/V/H2_stroma_3",
+   "x_min_um": 3501.0,
+   "x_max_um": 4249.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/U/runs/V/H2_stroma_4",
+   "x_min_um": 3501.0,
+   "x_max_um": 4249.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/U/runs/V/H2_stroma_5",
+   "x_min_um": 3701.0,
+   "x_max_um": 4449.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/U/runs/V/H2_tumour_1",
+   "x_min_um": 4401.0,
+   "x_max_um": 5149.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/U/runs/V/H2_tumour_2",
+   "x_min_um": 3501.0,
+   "x_max_um": 4249.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/U/runs/V/H2_tumour_3",
+   "x_min_um": 3601.0,
+   "x_max_um": 4349.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/U/runs/V/H2_tumour_4",
+   "x_min_um": 4301.0,
+   "x_max_um": 5049.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/U/runs/V/H2_tumour_5",
+   "x_min_um": 3701.0,
+   "x_max_um": 4449.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/U/runs/Ysub/H2_stroma_1_k0",
+   "x_min_um": 4501.0,
+   "x_max_um": 5249.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/U/runs/Ysub/H2_stroma_2_k0",
+   "x_min_um": 4501.0,
+   "x_max_um": 5249.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/U/runs/Ysub/H2_stroma_3_k0",
+   "x_min_um": 3501.0,
+   "x_max_um": 4249.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/U/runs/Ysub/H2_stroma_4_k0",
+   "x_min_um": 3501.0,
+   "x_max_um": 4249.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/U/runs/Ysub/H2_stroma_5_k0",
+   "x_min_um": 3701.0,
+   "x_max_um": 4449.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/U/runs/Ysub/H2_tumour_1_k0",
+   "x_min_um": 4401.0,
+   "x_max_um": 5149.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/U/runs/Ysub/H2_tumour_2_k0",
+   "x_min_um": 3501.0,
+   "x_max_um": 4249.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/U/runs/Ysub/H2_tumour_3_k0",
+   "x_min_um": 3601.0,
+   "x_max_um": 4349.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/U/runs/Ysub/H2_tumour_4_k0",
+   "x_min_um": 4301.0,
+   "x_max_um": 5049.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/U/runs/Ysub/H2_tumour_5_k0",
+   "x_min_um": 3701.0,
+   "x_max_um": 4449.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/runs/B/H2_stroma_1_k0",
+   "x_min_um": 4501.0,
+   "x_max_um": 5249.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/runs/B/H2_stroma_1_k1",
+   "x_min_um": 4501.0,
+   "x_max_um": 5249.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/runs/B/H2_stroma_2_k0",
+   "x_min_um": 4501.0,
+   "x_max_um": 5249.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/runs/B/H2_stroma_2_k1",
+   "x_min_um": 4501.0,
+   "x_max_um": 5249.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/runs/B/H2_stroma_3_k0",
+   "x_min_um": 3501.0,
+   "x_max_um": 4249.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/runs/B/H2_stroma_3_k1",
+   "x_min_um": 3501.0,
+   "x_max_um": 4249.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/runs/B/H2_stroma_4_k0",
+   "x_min_um": 3501.0,
+   "x_max_um": 4249.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/runs/B/H2_stroma_4_k1",
+   "x_min_um": 3501.0,
+   "x_max_um": 4249.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/runs/B/H2_stroma_5_k0",
+   "x_min_um": 3701.0,
+   "x_max_um": 4449.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/runs/B/H2_stroma_5_k1",
+   "x_min_um": 3701.0,
+   "x_max_um": 4449.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/runs/B/H2_tumour_1_k0",
+   "x_min_um": 4401.0,
+   "x_max_um": 5149.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/runs/B/H2_tumour_1_k1",
+   "x_min_um": 4401.0,
+   "x_max_um": 5149.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/runs/B/H2_tumour_2_k0",
+   "x_min_um": 3501.0,
+   "x_max_um": 4249.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/runs/B/H2_tumour_2_k1",
+   "x_min_um": 3501.0,
+   "x_max_um": 4249.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/runs/B/H2_tumour_3_k0",
+   "x_min_um": 3601.0,
+   "x_max_um": 4349.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/runs/B/H2_tumour_3_k1",
+   "x_min_um": 3601.0,
+   "x_max_um": 4349.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/runs/B/H2_tumour_4_k0",
+   "x_min_um": 4301.0,
+   "x_max_um": 5049.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/runs/B/H2_tumour_4_k1",
+   "x_min_um": 4301.0,
+   "x_max_um": 5049.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/runs/B/H2_tumour_5_k0",
+   "x_min_um": 3701.0,
+   "x_max_um": 4449.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/runs/B/H2_tumour_5_k1",
+   "x_min_um": 3701.0,
+   "x_max_um": 4449.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/runs/P/H2_stroma_1",
+   "x_min_um": 4501.0,
+   "x_max_um": 5249.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/runs/P/H2_stroma_2",
+   "x_min_um": 4501.0,
+   "x_max_um": 5249.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/runs/P/H2_stroma_3",
+   "x_min_um": 3501.0,
+   "x_max_um": 4249.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/runs/P/H2_stroma_4",
+   "x_min_um": 3501.0,
+   "x_max_um": 4249.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/runs/P/H2_stroma_5",
+   "x_min_um": 3701.0,
+   "x_max_um": 4449.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/runs/P/H2_tumour_1",
+   "x_min_um": 4401.0,
+   "x_max_um": 5149.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/runs/P/H2_tumour_2",
+   "x_min_um": 3501.0,
+   "x_max_um": 4249.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/runs/P/H2_tumour_3",
+   "x_min_um": 3601.0,
+   "x_max_um": 4349.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/runs/P/H2_tumour_4",
+   "x_min_um": 4301.0,
+   "x_max_um": 5049.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/runs/P/H2_tumour_5",
+   "x_min_um": 3701.0,
+   "x_max_um": 4449.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/runs/V/H2_stroma_1",
+   "x_min_um": 4501.0,
+   "x_max_um": 5249.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/runs/V/H2_stroma_2",
+   "x_min_um": 4501.0,
+   "x_max_um": 5249.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/runs/V/H2_stroma_3",
+   "x_min_um": 3501.0,
+   "x_max_um": 4249.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/runs/V/H2_stroma_4",
+   "x_min_um": 3501.0,
+   "x_max_um": 4249.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/runs/V/H2_stroma_5",
+   "x_min_um": 3701.0,
+   "x_max_um": 4449.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/runs/V/H2_tumour_1",
+   "x_min_um": 4401.0,
+   "x_max_um": 5149.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/runs/V/H2_tumour_2",
+   "x_min_um": 3501.0,
+   "x_max_um": 4249.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/runs/V/H2_tumour_3",
+   "x_min_um": 3601.0,
+   "x_max_um": 4349.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/runs/V/H2_tumour_4",
+   "x_min_um": 4301.0,
+   "x_max_um": 5049.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/runs/V/H2_tumour_5",
+   "x_min_um": 3701.0,
+   "x_max_um": 4449.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/runs/Ysub/H2_stroma_1_k0",
+   "x_min_um": 4501.0,
+   "x_max_um": 5249.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/runs/Ysub/H2_stroma_2_k0",
+   "x_min_um": 4501.0,
+   "x_max_um": 5249.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/runs/Ysub/H2_stroma_3_k0",
+   "x_min_um": 3501.0,
+   "x_max_um": 4249.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/runs/Ysub/H2_stroma_4_k0",
+   "x_min_um": 3501.0,
+   "x_max_um": 4249.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/runs/Ysub/H2_stroma_5_k0",
+   "x_min_um": 3701.0,
+   "x_max_um": 4449.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/runs/Ysub/H2_tumour_1_k0",
+   "x_min_um": 4401.0,
+   "x_max_um": 5149.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/runs/Ysub/H2_tumour_2_k0",
+   "x_min_um": 3501.0,
+   "x_max_um": 4249.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/runs/Ysub/H2_tumour_3_k0",
+   "x_min_um": 3601.0,
+   "x_max_um": 4349.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/runs/Ysub/H2_tumour_4_k0",
+   "x_min_um": 4301.0,
+   "x_max_um": 5049.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/runs/Ysub/H2_tumour_5_k0",
+   "x_min_um": 3701.0,
+   "x_max_um": 4449.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "H2 areas expression",
+   "path": "level 2",
+   "x_min_um": 3500.0,
+   "x_max_um": 5644.0,
+   "m_um": 3372.0,
+   "ok": true
+  },
+  {
+   "kind": "X1 vis (correzione)",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/S5/xen/X1_stroma_1",
+   "x_min_um": 4213.0,
+   "x_max_um": 5355.0,
+   "m_um": 3300.0,
+   "ok": true
+  },
+  {
+   "kind": "X1 transcripts",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/S5/xen/X1_stroma_1",
+   "x_min_um": 4147.0,
+   "x_max_um": 5501.0,
+   "m_um": 3300.0,
+   "ok": true
+  },
+  {
+   "kind": "X1 XB bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/S5/xen/X1_stroma_1",
+   "x_min_um": 4453.0,
+   "x_max_um": 5201.0,
+   "m_um": 3300.0,
+   "ok": true
+  },
+  {
+   "kind": "X1 vis (correzione)",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/S5/xen/X1_stroma_2",
+   "x_min_um": 4213.0,
+   "x_max_um": 5439.0,
+   "m_um": 3300.0,
+   "ok": true
+  },
+  {
+   "kind": "X1 transcripts",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/S5/xen/X1_stroma_2",
+   "x_min_um": 4147.0,
+   "x_max_um": 5507.0,
+   "m_um": 3300.0,
+   "ok": true
+  },
+  {
+   "kind": "X1 XB bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/S5/xen/X1_stroma_2",
+   "x_min_um": 4453.0,
+   "x_max_um": 5201.0,
+   "m_um": 3300.0,
+   "ok": true
+  },
+  {
+   "kind": "X1 vis (correzione)",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/S5/xen/X1_stroma_3",
+   "x_min_um": 3351.0,
+   "x_max_um": 4437.0,
+   "m_um": 3300.0,
+   "ok": true
+  },
+  {
+   "kind": "X1 transcripts",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/S5/xen/X1_stroma_3",
+   "x_min_um": 3351.0,
+   "x_max_um": 4505.0,
+   "m_um": 3300.0,
+   "ok": true
+  },
+  {
+   "kind": "X1 XB bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/S5/xen/X1_stroma_3",
+   "x_min_um": 3449.0,
+   "x_max_um": 4197.0,
+   "m_um": 3300.0,
+   "ok": true
+  },
+  {
+   "kind": "X1 vis (correzione)",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/S5/xen/X1_stroma_4",
+   "x_min_um": 3351.0,
+   "x_max_um": 4437.0,
+   "m_um": 3300.0,
+   "ok": true
+  },
+  {
+   "kind": "X1 transcripts",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/S5/xen/X1_stroma_4",
+   "x_min_um": 3351.0,
+   "x_max_um": 4505.0,
+   "m_um": 3300.0,
+   "ok": true
+  },
+  {
+   "kind": "X1 XB bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/S5/xen/X1_stroma_4",
+   "x_min_um": 3449.0,
+   "x_max_um": 4197.0,
+   "m_um": 3300.0,
+   "ok": true
+  },
+  {
+   "kind": "X1 vis (correzione)",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/S5/xen/X1_stroma_5",
+   "x_min_um": 3411.0,
+   "x_max_um": 4639.0,
+   "m_um": 3300.0,
+   "ok": true
+  },
+  {
+   "kind": "X1 transcripts",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/S5/xen/X1_stroma_5",
+   "x_min_um": 3351.0,
+   "x_max_um": 4695.0,
+   "m_um": 3300.0,
+   "ok": true
+  },
+  {
+   "kind": "X1 XB bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/S5/xen/X1_stroma_5",
+   "x_min_um": 3651.0,
+   "x_max_um": 4399.0,
+   "m_um": 3300.0,
+   "ok": true
+  },
+  {
+   "kind": "X1 vis (correzione)",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/S5/xen/X1_tumour_1",
+   "x_min_um": 4111.0,
+   "x_max_um": 5339.0,
+   "m_um": 3300.0,
+   "ok": true
+  },
+  {
+   "kind": "X1 transcripts",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/S5/xen/X1_tumour_1",
+   "x_min_um": 4047.0,
+   "x_max_um": 5407.0,
+   "m_um": 3300.0,
+   "ok": true
+  },
+  {
+   "kind": "X1 XB bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/S5/xen/X1_tumour_1",
+   "x_min_um": 4351.0,
+   "x_max_um": 5099.0,
+   "m_um": 3300.0,
+   "ok": true
+  },
+  {
+   "kind": "X1 vis (correzione)",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/S5/xen/X1_tumour_2",
+   "x_min_um": 3351.0,
+   "x_max_um": 4437.0,
+   "m_um": 3300.0,
+   "ok": true
+  },
+  {
+   "kind": "X1 transcripts",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/S5/xen/X1_tumour_2",
+   "x_min_um": 3351.0,
+   "x_max_um": 4505.0,
+   "m_um": 3300.0,
+   "ok": true
+  },
+  {
+   "kind": "X1 XB bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/S5/xen/X1_tumour_2",
+   "x_min_um": 3449.0,
+   "x_max_um": 4197.0,
+   "m_um": 3300.0,
+   "ok": true
+  },
+  {
+   "kind": "X1 vis (correzione)",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/S5/xen/X1_tumour_3",
+   "x_min_um": 3351.0,
+   "x_max_um": 4537.0,
+   "m_um": 3300.0,
+   "ok": true
+  },
+  {
+   "kind": "X1 transcripts",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/S5/xen/X1_tumour_3",
+   "x_min_um": 3351.0,
+   "x_max_um": 4605.0,
+   "m_um": 3300.0,
+   "ok": true
+  },
+  {
+   "kind": "X1 XB bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/S5/xen/X1_tumour_3",
+   "x_min_um": 3549.0,
+   "x_max_um": 4297.0,
+   "m_um": 3300.0,
+   "ok": true
+  },
+  {
+   "kind": "X1 vis (correzione)",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/S5/xen/X1_tumour_4",
+   "x_min_um": 4011.0,
+   "x_max_um": 5239.0,
+   "m_um": 3300.0,
+   "ok": true
+  },
+  {
+   "kind": "X1 transcripts",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/S5/xen/X1_tumour_4",
+   "x_min_um": 3945.0,
+   "x_max_um": 5307.0,
+   "m_um": 3300.0,
+   "ok": true
+  },
+  {
+   "kind": "X1 XB bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/S5/xen/X1_tumour_4",
+   "x_min_um": 4251.0,
+   "x_max_um": 4999.0,
+   "m_um": 3300.0,
+   "ok": true
+  },
+  {
+   "kind": "X1 vis (correzione)",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/S5/xen/X1_tumour_5",
+   "x_min_um": 3411.0,
+   "x_max_um": 4639.0,
+   "m_um": 3300.0,
+   "ok": true
+  },
+  {
+   "kind": "X1 transcripts",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/S5/xen/X1_tumour_5",
+   "x_min_um": 3351.0,
+   "x_max_um": 4707.0,
+   "m_um": 3300.0,
+   "ok": true
+  },
+  {
+   "kind": "X1 XB bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/S5/xen/X1_tumour_5",
+   "x_min_um": 3651.0,
+   "x_max_um": 4399.0,
+   "m_um": 3300.0,
+   "ok": true
+  },
+  {
+   "kind": "X1 XVfull bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/S5/runs/XVfull/X1_stroma_1",
+   "x_min_um": 4453.0,
+   "x_max_um": 5201.0,
+   "m_um": 3300.0,
+   "ok": true
+  },
+  {
+   "kind": "X1 XVfull bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/S5/runs/XVfull/X1_stroma_2",
+   "x_min_um": 4453.0,
+   "x_max_um": 5201.0,
+   "m_um": 3300.0,
+   "ok": true
+  },
+  {
+   "kind": "X1 XVfull bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/S5/runs/XVfull/X1_stroma_3",
+   "x_min_um": 3449.0,
+   "x_max_um": 4197.0,
+   "m_um": 3300.0,
+   "ok": true
+  },
+  {
+   "kind": "X1 XVfull bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/S5/runs/XVfull/X1_stroma_4",
+   "x_min_um": 3449.0,
+   "x_max_um": 4197.0,
+   "m_um": 3300.0,
+   "ok": true
+  },
+  {
+   "kind": "X1 XVfull bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/S5/runs/XVfull/X1_stroma_5",
+   "x_min_um": 3651.0,
+   "x_max_um": 4399.0,
+   "m_um": 3300.0,
+   "ok": true
+  },
+  {
+   "kind": "X1 XVfull bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/S5/runs/XVfull/X1_tumour_1",
+   "x_min_um": 4351.0,
+   "x_max_um": 5099.0,
+   "m_um": 3300.0,
+   "ok": true
+  },
+  {
+   "kind": "X1 XVfull bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/S5/runs/XVfull/X1_tumour_2",
+   "x_min_um": 3449.0,
+   "x_max_um": 4197.0,
+   "m_um": 3300.0,
+   "ok": true
+  },
+  {
+   "kind": "X1 XVfull bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/S5/runs/XVfull/X1_tumour_3",
+   "x_min_um": 3549.0,
+   "x_max_um": 4297.0,
+   "m_um": 3300.0,
+   "ok": true
+  },
+  {
+   "kind": "X1 XVfull bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/S5/runs/XVfull/X1_tumour_4",
+   "x_min_um": 4251.0,
+   "x_max_um": 4999.0,
+   "m_um": 3300.0,
+   "ok": true
+  },
+  {
+   "kind": "X1 XVfull bins",
+   "path": "/mnt/micron/geo_spatialtrans/CF_run/S5/runs/XVfull/X1_tumour_5",
+   "x_min_um": 3651.0,
+   "x_max_um": 4399.0,
+   "m_um": 3300.0,
+   "ok": true
+  }
+ ]
+}
