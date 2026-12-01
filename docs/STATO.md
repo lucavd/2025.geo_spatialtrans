@@ -3,11 +3,11 @@ type: State
 title: "Stato di geo_spatialtrans"
 description: "Memoria fra le sessioni: fase, dati, numeri, bilancio dell'errore, minacce, strade fallite, prossima mossa."
 status: draft
-generated: { by: geo-agent/progetto-master, at: 2026-12-01T15:00:00+01:00 }
+generated: { by: geo-agent/progetto-master, at: 2026-12-01T18:00:00+01:00 }
 ---
 # Fase
 
-Conferma, 1 di 2. CF1: strumento corretto su A4; `docs/conferma/REGOLA_CF.md` committata (ok di Luca atteso sulla riga «A con limiti»). Costruzione chiusa 5 di 5 (C1 avanza, C2 colpo, C3 avanza, C4 colpo, C5 avanza). G2 2026-12-01, Luca «va bene procediamo» (`docs/costruzione/G2.md`): conferma con Ysub e metro C5 congelati, nessuna proroga per A5, esito A′ nel contratto. Il simulatore non si tocca più.
+Conferma, 2 di 3 (proroga di 1, Luca 2026-12-01: «Proroga di 1»; corsa oltre 4 h: «Sì, 20 processi»). CF2: ok di Luca sulla riga «A con limiti» (`REGOLA_CF.md`, adeb83a); `docs/conferma/CHIARIMENTI_CF.md` (14 scelte tecniche prima della corsa); driver `tools/conferma/CF_run.sh` con wrapper `CF_*.py`, nessun file congelato toccato (diff tools/sonda contro dfc5fee vuoto); `CF_test.py` 31/31 (7 mutanti); G-FROZEN dev su `H2_tumour_1`: 105/105 identici, md5 346 file identici (`/mnt/micron/geo_spatialtrans/CF_frozen_dev`). Commit fa5d994. Corsa unica avviata 2026-12-01 16:36 (tmux `cfrun`, CF_MODE=hold, CF_W=20), radice `/mnt/micron/geo_spatialtrans/CF_run`, log `CF_run_driver.out` (riga EXIT= alla fine). Già stampati dal driver: G-AREAS True, CP-2 True; export 1805 s. Nessun risultato letto. Il simulatore non si tocca più.
 
 # Dati (polmone 10x, CG000709, 1 blocco FFPE, 1 donatore)
 
@@ -29,13 +29,13 @@ Tipi dall'area successiva di H2, UMI addensati intorno ai nuclei (C1), sottotipi
 
 # Check
 
-`check smoke` = `S3c_smoke.sh` + `S8_to_misura.py` … `C5_to_misura.py` (copiano). `check full` = `bash tools/sonda/C5_full.sh` (C3 rifatta, catene HLCA, LuCA, CellTypist, A5 con le quattro verità, md5, misura): 61 min con 20 processi, verde il 2026-11-30, radice `/mnt/micron/geo_spatialtrans/C5_full` (per rifarlo, radice nuova).
+`check smoke` = `S3c_smoke.sh` + `S8_to_misura.py` … `C5_to_misura.py` (copiano). `check full` = `bash tools/sonda/C5_full.sh`: 61 min con 20 processi, verde il 2026-11-30 (per rifarlo, radice nuova).
 
 # Bilancio dell'errore
 
 A1: stroma M-5 70 %, stroma M-4 19 %, tumore M-1 8 %. Al tetto: altro lavoro non si distingue.
 
-A5 (dopo C5): delle 3 coppie discordi ne restano 2, tutte e due su b2c (b2c sotto E-naive ed E-gene; X1 9/10, simulato 0/10). A parità di rapporto dei conteggi b2c / E-naive il simulato si comporta come X1; cambia il rapporto (mediana X1 0,98 e 1,13, Ysub 0,81 e 0,80). Causa probabile, non provata: selezione delle cellule abbinate in X1 (rapporto 1,08 e 0,97 sulle tenute contro 0,93 e 0,88 su tutte); con i nuclei veri (C4) il simulato riproduce il rapporto su tutte le cellule. Prova più economica: tenere nel simulato le cellule con un criterio analogo all'abbinamento di X1, oppure misurare X1 su tutte le cellule con una verità Xenium per territorio. Decide Luca (metro).
+A5 (dopo C5): delle 3 coppie discordi ne restano 2, tutte su b2c (X1 9/10, simulato 0/10). Cambia il rapporto dei conteggi b2c / E-naive (mediana X1 0,98 e 1,13, Ysub 0,81 e 0,80). Causa probabile, non provata: selezione delle cellule abbinate in X1. Prove possibili scritte in G2; decide Luca.
 
 # Minacce alla validità
 
@@ -56,15 +56,16 @@ A5 (dopo C5): delle 3 coppie discordi ne restano 2, tutte e due su b2c (b2c sott
 
 # Prossima mossa
 
-Conferma 2 (nuova chat), dopo l'ok di Luca su REGOLA_CF: driver `tools/conferma/CF_run.sh` (percorsi fissi → variabili d'ambiente con predefinito di oggi; G-FROZEN su `H2_tumour_1`); aree V′ (750 µm, candidati prefiltrati per omologia, riserva (c)), T′, X1′; corsa unica (stima 2-3 h a 20 processi, da misurare); G-REV; pagina G3. Rischio: se driver, corsa e G3 non stanno in una sessione, proroga di 1.
+Conferma 3 (nuova chat): verificare fine della corsa (`EXIT=0`, `logs/driver.log`), G-MD5, G-HALF, G-XR; se un passo è fallito per un difetto del driver, correggere solo il driver, dichiararlo, rilanciare (salta ciò che esiste) prima di aprire i riepiloghi. Poi leggere `CF_summary`, G-REV con un sotto-agente senza storia (D di tutti i bracci, A2, e_U, e_C, A5 ≤ 1e-9), pagina G3 con «In breve» ed esito dell'articolo secondo REGOLA_CF. Nessuna sessione oltre la terza.
 
 # Aperti
 
-- `results/F3.2/sheets/` non tracciato: lasciato com'è.
+- `results/F3.2/sheets/` non tracciato (PNG del 18-19 novembre): lasciato com'è.
+- Prova del driver mai eseguita in hold prima della corsa: `CF_areas select`, `CF_export x1/xv`, `CF_ct` su bracci diversi da Ysub, `CF_a5 s8/te B`, `CF_summary`.
+- Stima della corsa 4,1-5,4 h (mappa del sotto-agente, tempi RCTD di S3, S9, C5); REGOLA_CF diceva 2-3 h.
 - `tools/conferma/CF_geom_*.py`: esplorativi, fuori dalla catena.
 - `tools/okf.py check` rosso da SC1.
 - REGOLA_S3c: 1,96 contro z = 1,959964 in f; ordine delle estrazioni bootstrap non scritto (G-REV C5). Nessun esito cambia.
-- `C2_D.py`, `C3_D.py`, `C4_D.py`: D_se con F, differenze con f (uguali col metodo ii).
 - `.venv-enact` non ricostruibile da script; modelli CellTypist in `~/.celltypist`.
 - `results/misure.tsv`: la riga S9 registra solo A4.
-- Cartelle di prova non usate per numeri: `C4_costr_dev`, `C5_costr_dev`, `C5_full_dev` in `/mnt/micron/geo_spatialtrans/`.
+- Cartelle di prova non usate per numeri: `C4_costr_dev`, `C5_costr_dev`, `C5_full_dev`, `CF_frozen_dev` (prova G-FROZEN).
