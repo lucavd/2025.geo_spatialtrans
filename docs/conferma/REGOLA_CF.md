@@ -4,7 +4,7 @@ title: "Conferma: una sola corsa del simulatore congelato sui dati tenuti da par
 description: "Regola scritta e committata prima di leggere l'espressione della metà tenuta da parte di H2 e di X1: catena congelata, aree, bracci, metro, esiti per affermazione e per l'articolo, cancelli, controprove, attese."
 status: draft
 generated: { by: geo-agent/progetto-master, at: 2026-12-01T14:30:00+01:00 }
-pi_approval: pending
+pi_approval: { by: human:luca-vedovelli, at: 2026-12-01T17:00:00+01:00, evidence: "conferma 2: ok di Luca sulla riga A con limiti" }
 sources:
   - { id: paper, path: docs/PAPER.md }
   - { id: g2, path: docs/costruzione/G2.md }
@@ -103,9 +103,9 @@ Se pavimento′ − tetto′ ≤ 1 h, la conferma non distingue il simulatore da
 
 Driver `tools/conferma/CF_run.sh` (rilanciabile, un file per unità), al più 20 processi a un thread con la guardia termica di C5 (Tctl > 90 °C: −4 processi). Stima dell'agente, da misurare: 2-3 h (il check completo di C5, 61 min con 20 processi, rifaceva solo i bracci simulati; qui si aggiungono V′, T′, P′, B′ e la preparazione di X1′). Una sola corsa. Un errore di software trovato durante la corsa si corregge solo se è un difetto del driver (non del codice congelato), si dichiara, e si riesegue la sola parte colpita prima di aprire le tabelle di riepilogo.
 
-# Da approvare (Luca)
+# Approvato (Luca)
 
-1. La riga «A con limiti» della tabella degli esiti, che il contratto non prevede.
+1. La riga «A con limiti» della tabella degli esiti, che il contratto non prevede: approvata il 2026-12-01 in conferma 2, prima di leggere l'espressione della metà tenuta da parte, scelta «A con limiti (Recommended)» fra tre opzioni (le altre: A con limiti solo per A2; sempre A′). Il resto della regola è invariato dal commit dfc5fee.
 
 [^paper]: docs/PAPER.md
 [^g2]: docs/costruzione/G2.md
