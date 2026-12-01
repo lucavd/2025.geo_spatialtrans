@@ -44,7 +44,7 @@
     "scommessa": 2,
     "sonda": 9,
     "costruzione": 5,
-    "conferma": 2,
+    "conferma": 3,
     "scrittura": null
   },
   "budget_proposto": {
@@ -109,6 +109,18 @@
       "altrimenti": "G1 con i numeri disponibili: con D(Yalt) 1,735 il contratto indica riposizionare sull'esito B; nessuna terza proroga",
       "consenso": "Luca 2026-11-25, in chat, sul punto «Concedere 2 sessioni in più prima di decidere? Consiglio di sì.»: «ok»",
       "righe": 10
+    },
+    {
+      "data": "2026-12-01",
+      "fase": "conferma",
+      "da": 2,
+      "a": 3,
+      "misura_oggi": 0.20022639442760648,
+      "motivo": "conferma 2: il driver della corsa unica richiede wrapper nuovi in tools/conferma (nessun file congelato toccato), selezione delle aree V' riscritta e prova di identita' su H2_tumour_1 (circa 50 min di RCTD); la corsa stimata 4,1-5,4 h con 20 processi (tempi misurati di S3, S9, C5_full) non sta con lettura, G-REV e G3 nella stessa sessione; atteso = centro dell'attesa scritta in REGOLA_CF per D(Ysub') (0,2-1,3 h)",
+      "atteso": 0.75,
+      "altrimenti": "esito della regola CF: B se A1 non regge (si dichiara lo scarto da pavimento' e tetto'), C se l'estremo inferiore di D(Ysub') > pavimento' - 1 h; nessuna sessione in piu'",
+      "consenso": "Luca 2026-12-01, in chat, conferma 2, alla domanda «Prorogo la conferma di una sessione (da 2 a 3)?»: «Proroga di 1 (Recommended)»; calcolo oltre 4 h: «Sì, 20 processi (Recommended)»",
+      "righe": 20
     }
   ],
   "check": {
