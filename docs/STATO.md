@@ -7,7 +7,7 @@ generated: { by: geo-agent/progetto-master, at: 2026-11-30T15:20:00+01:00 }
 ---
 # Fase
 
-Costruzione finita: 5 di 5 (C1 avanza, C2 colpo, C3 avanza, C4 colpo, C5 avanza). Allarmi BUDGET e TETTO: serve il cancello G2 di Luca. Nessuna sessione di costruzione in più senza proroga firmata.
+Conferma, 0 di 2. Costruzione chiusa 5 di 5 (C1 avanza, C2 colpo, C3 avanza, C4 colpo, C5 avanza). G2 2026-12-01, Luca «va bene procediamo» (`docs/costruzione/G2.md`): conferma con Ysub e metro C5 congelati, nessuna proroga per A5, esito A′ nel contratto. Il simulatore non si tocca più.
 
 # Dati (polmone 10x, CG000709, 1 blocco FFPE, 1 donatore)
 
@@ -56,7 +56,7 @@ A5 (dopo C5): delle 3 coppie discordi ne restano 2, tutte e due su b2c (b2c sott
 
 # Prossima mossa
 
-Cancello G2 (Luca): conferma, proroga per A5 (selezione delle cellule di X1) o chiusura. Poi la conferma: catena congelata (Ysub, metro C5), una pre-registrazione, corsa sulla metà tenuta da parte di H2, X1 e X2.
+Conferma 1 (nuova chat): correggere `tools/progetto.py` su A4 (regge solo se U e C reggono); congelare catena (Ysub, metro S3c per A1, C5 Te per A5, catene U e C per A4); una pre-registrazione con esiti A, A′, B, C; corsa sulla metà tenuta da parte di H2 e X1 (X2: verificare se usabile, non registrabile in sonda). Stima: circa 1 h a 20 processi, come il check full.
 
 # Aperti
 

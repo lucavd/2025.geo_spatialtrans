@@ -36,7 +36,7 @@
       "consenso": "Luca 2026-11-25, in chat: metodi «Regole di ENACT più bin2cell»; margine «Uno scambio di coppia: 0,2»; punteggio = guadagno, Luca 2026-11-26 in chat: «ok»"
     }
   ],
-  "fase": "costruzione",
+  "fase": "conferma",
   "budget": {
     "scommessa": 2,
     "sonda": 9,
@@ -72,6 +72,14 @@
       "budget": 5,
       "consenso": "G2, Luca 2026-11-29: 'ok' (decide la differenza appaiata) e 'ok' (2 sessioni di costruzione rimaste: classifica dei metodi e controllo completo, poi conferma)",
       "righe": 16
+    },
+    {
+      "data": "2026-12-01",
+      "da": "costruzione",
+      "a": "conferma",
+      "budget": 2,
+      "consenso": "G2, Luca 2026-12-01, in chat sul riassunto In breve di docs/costruzione/G2.md: «va bene procediamo» (prova finale con il simulatore di oggi; messaggio ristretto se la distanza regge e la classifica no)",
+      "righe": 19
     }
   ],
   "proroghe": [

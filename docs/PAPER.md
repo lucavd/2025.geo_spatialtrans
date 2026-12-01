@@ -28,13 +28,12 @@ D (h), meglio verso il basso; metro di `docs/riesame/FATTI_B.md`: 12 voci, tumor
 
 # Cancelli scritti ora
 
-Registrazione di X1: passata in S1 (`docs/sonda/REGOLA_S1.md`), confermata dal grezzo a G1.
-
-G1: regola e lettura (Yalt, YH1: caso 4) in `docs/sonda/G1.md`.
+Pagine dei cancelli: `docs/sonda/G1.md`, `docs/costruzione/G2.md`.
 
 # Esiti
 
 - A: A1, A2, A4, A5 reggono.
+- A′: A1 regge, A5 no: messaggio ristretto (G2).
 - B: A1 non regge, D ≤ pavimento − δ; si dichiara lo scarto.
 - C: G1 dice chiudere, oppure a costruzione finita D > pavimento − δ.
 
@@ -63,3 +62,4 @@ Scommessa 2; sonda 5; costruzione 5 (G1); conferma 2; scrittura firmata a G3.
 - 2026-11-28 (G1): «va bene»: costruzione 5, esito B, tipi da un'altra area, nessun generatore della disposizione; uscita: D, estremo inferiore > 2,151.
 - 2026-11-29 (C3, G2): «ok»: decide la differenza appaiata; poi A5, check completo, conferma.
 - 2026-11-30 (C4): A5 con verità indipendente, «sia l'ultima»: C5 = A5 + check completo.
+- 2026-12-01 (G2): «va bene procediamo»: conferma 2, catena congelata, A′.
