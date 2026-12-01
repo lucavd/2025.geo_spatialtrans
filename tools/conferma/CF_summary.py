@@ -9,6 +9,20 @@ CF.check_layout(); R = CF.RES
 def J(n):
     p = f"{R}/{n}"; return json.load(open(p)) if os.path.exists(p) else None
 D, A5, S3C, GA, GH, GM, GX, GF = (J(n) for n in ("D_conferma.json", "A5/A5.json", "S3c_D.json", "gates_areas.json", "G-HALF.json", "G-MD5.json", "gate_xr.json", "G-FROZEN.json"))
+# conferma 3 (revisione del driver, punto 1): in hold G-FROZEN.json non sta in CF_RES. Parte 2 = prova in dev (CF_frozen_dev, conferma 2);
+# parte 1 = git diff vuoto dei file congelati fra il commit della regola (dfc5fee) e l'albero di lavoro, registrata qui.
+FROZEN_PATHS = ["tools/sonda", "tools/F3.1_b2c.py", "tools/F3.1_rctd.R", "tools/F3_3_common.py", "tools/riesame_D.py", "tools/S2_5_common.py"]
+if GF is None and CF.MODE == "hold":
+    import subprocess
+    pdev = f"{CF.M}/CF_frozen_dev/results/G-FROZEN.json"
+    g2 = json.load(open(pdev)) if os.path.exists(pdev) else None
+    d1 = subprocess.run(["git", "-C", CF.REPO, "diff", "--quiet", "dfc5fee", "--"] + FROZEN_PATHS).returncode
+    st = subprocess.run(["git", "-C", CF.REPO, "status", "--porcelain", "--"] + FROZEN_PATHS, capture_output=True, text=True).stdout.strip()
+    p1 = (d1 == 0 and st == "")
+    GF = {"pass": bool(p1 and g2 is not None and g2.get("pass") is True), "part1_git_diff_empty": p1, "part1_paths": FROZEN_PATHS,
+          "part2_dev": pdev, "part2_pass": None if g2 is None else g2.get("pass"), "part2_n": None if g2 is None else g2.get("n"),
+          "part2_n_ok": None if g2 is None else g2.get("n_ok")}
+    CF.dump(GF, f"{R}/G-FROZEN.json")
 L = D["L"]; A4 = D["A4"]
 cl = {"A1": L["A1"]["esito"], "A2": L["A2"]["esito"], "A4": A4["esito"], "A5": A5["A5"]["esito"]}
 uscita_C = L["uscita_C"]
