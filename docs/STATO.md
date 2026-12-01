@@ -7,7 +7,7 @@ generated: { by: geo-agent/progetto-master, at: 2026-12-01T15:00:00+01:00 }
 ---
 # Fase
 
-Conferma, 1 di 2. CF1 (2026-12-01): strumento corretto su A4, pre-registrazione `docs/conferma/REGOLA_CF.md` committata (dfc5fee; ok di Luca atteso sulla riga «A con limiti»), fattibilità geometrica senza espressione. Costruzione chiusa 5 di 5 (C1 avanza, C2 colpo, C3 avanza, C4 colpo, C5 avanza). G2 2026-12-01, Luca «va bene procediamo» (`docs/costruzione/G2.md`): conferma con Ysub e metro C5 congelati, nessuna proroga per A5, esito A′ nel contratto. Il simulatore non si tocca più.
+Conferma, 1 di 2. CF1: strumento corretto su A4; `docs/conferma/REGOLA_CF.md` committata (ok di Luca atteso sulla riga «A con limiti»). Costruzione chiusa 5 di 5 (C1 avanza, C2 colpo, C3 avanza, C4 colpo, C5 avanza). G2 2026-12-01, Luca «va bene procediamo» (`docs/costruzione/G2.md`): conferma con Ysub e metro C5 congelati, nessuna proroga per A5, esito A′ nel contratto. Il simulatore non si tocca più.
 
 # Dati (polmone 10x, CG000709, 1 blocco FFPE, 1 donatore)
 
@@ -24,7 +24,7 @@ Tipi dall'area successiva di H2, UMI addensati intorno ai nuclei (C1), sottotipi
 
 - A1 D 0,200 (−0,777; 1,103), se 0,470: regge.
 - A2 2, se 2,32: incerta.
-- A4 (C5, prima misura sul simulatore): catena U e −1,883 ± 0,888 regge; catena C e −1,664 ± 1,060 incerta. Per S9 A4 regge solo se reggono tutte e due: lo strumento ora lo calcola (chiave `anche` in `progetto.json`, test `tools/test_progetto_anche.py` 6/6) e mostra «incerta».
+- A4 (C5, prima misura sul simulatore): catena U e −1,883 ± 0,888 regge; catena C e −1,664 ± 1,060 incerta. Per S9 A4 regge solo se reggono tutte e due: lo strumento ora lo calcola (chiave `anche`, test 6/6): «incerta».
 - A5 (C5, Te) −0,400 ± 0,066: non regge. Con Tr era −0,600.
 
 # Check
@@ -61,7 +61,6 @@ Conferma 2 (nuova chat), dopo l'ok di Luca su REGOLA_CF: driver `tools/conferma/
 # Aperti
 
 - `results/F3.2/sheets/` non tracciato: lasciato com'è.
-- Messaggio del commit dfc5fee: «A1» sta per A′ (apice perso in ASCII); la regola dice A′.
 - `tools/conferma/CF_geom_*.py`: esplorativi, fuori dalla catena.
 - `tools/okf.py check` rosso da SC1.
 - REGOLA_S3c: 1,96 contro z = 1,959964 in f; ordine delle estrazioni bootstrap non scritto (G-REV C5). Nessun esito cambia.
