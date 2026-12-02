@@ -3,11 +3,11 @@ type: State
 title: "Stato di geo_spatialtrans"
 description: "Memoria fra le sessioni: fase, dati, numeri, bilancio dell'errore, minacce, strade fallite, prossima mossa."
 status: draft
-generated: { by: geo-agent/progetto-master, at: 2026-12-02T12:10:00+01:00 }
+generated: { by: geo-agent/progetto-master, at: 2026-12-02T11:45:00+01:00 }
 ---
 # Fase
 
-Conferma, 4 di 6 (prova di generalità sul colon, G3). Conferma 1-3 sul polmone finite: esito A′, corsa unica CF_run EXIT=0, cancelli passati, pagina `docs/conferma/G3.md`. Conferma 4: `docs/generalita/REGOLA_CG.md` committata prima di ogni calcolo (8f0a709; ok di Luca sul riferimento b1f5cd0; correzione dichiarata da2d3b6); `INVENTARIO_CG.md`; costruttore `tools/generalita/CG_reference.py`, cancello G-REF 9/9 (`results/generalita/G-REF.tsv`). Nessuna espressione delle sezioni del colon letta.
+Conferma, 5 di 6 (prova di generalità sul colon, G3). Conferma 1-3 sul polmone finite: esito A′, pagina `docs/conferma/G3.md`. Conferma 4: `docs/generalita/REGOLA_CG.md` (8f0a709), riferimento Flex, G-REF 9/9. Conferma 5: driver `tools/generalita/CG_*` (7a53648), CG_test 38/38, registri P1 e P5 (3 su 3) prima della lettura; preparazione di G-FROZEN 32/32 (le 9 righe della catena arrivano dalla corsa); corsa unica `CG_run.sh run` in tmux `cgrun` dalle 11:26 del 2026-12-02, 20 processi; G-AREAS 30/30 (750 µm, 0,9).
 
 # Dati (polmone 10x, CG000709, 1 blocco FFPE, 1 donatore)
 
@@ -51,10 +51,12 @@ Chiuso con la conferma: nessun lavoro sul simulatore. Voci di A1 in sviluppo: st
 
 # Prossima mossa
 
-Conferma 5 (nuova chat, «conferma 5»): leggere REGOLA_CG e INVENTARIO_CG (sezioni 4-6 del rapporto sul codice). Scrivere il driver `tools/generalita/CG_*` nello stile di `tools/conferma/CF_common.py` (override in memoria, nessun file congelato toccato): sezioni colon (`binned_outputs_x/binned_outputs`; P2 = `data_bridge/CRC_P2_SR300` con il btf di `data_real`), `S3_areas` su sezione intera senza guardia e con radice propria, P1 e P5 con radici separate (nomi delle unità), braccio Ylung con `CF_run/C1/params/nuc_profile_<t>.json`, riferimento `CG_run/ref`. Test, G-FROZEN, poi righe in `data/holdout/HOLDOUT_LOG.tsv` (P1, P5: contatore 3/3) e `ALLOWED_READERS.tsv` prima della lettura; corsa unica in tmux (80 unità, stima 2-5 h, 20 processi). Conferma 6: G-REV, pagina del cancello, chiusura. Poi decisioni 1 e 2 di G3 (messaggio, budget di scrittura) e rivista.
+Conferma 6 (nuova chat, «conferma 6»): `tmux ls`, `tail CG_run/logs/driver.log` e `cgrun.out` (EXIT=0; se si è fermata, rilanciare `bash tools/generalita/CG_run.sh run`, salta ciò che esiste). Leggere in quest'ordine i cancelli: G-FROZEN 41/41 (`results/generalita/G-FROZEN.json`), G-MD5, G-AREAS, cancelli di `S3c_D.json`; poi G-REV (sotto-agente senza storia: D di tutti i bracci e le due differenze appaiate dalla tabella per unità, ≤ 1e-9); poi `D_generalita.json` (esito con REGOLA_CG, C-4, CP-PAT, CP-REF, sensibilità). Completare la colonna «esito» della riga di conferma 5 in `HOLDOUT_LOG.tsv`. Pagina del cancello, chiusura della conferma. Poi decisioni 1 e 2 di G3 (messaggio, budget di scrittura) e rivista.
 
 # Aperti
 
+- Scelte tecniche del driver CG (docstring di `CG_common.py`, `CG_D.py`): cartelle V, P, B con nome P2_ e alias `runs/V/H2_*` per i lettori congelati; Ysub e Ylung con il nome fisso H2_*_k0, Ylung in `CG_run/Ylung` con i sottotipi di Ysub; CP-REF sulle cellule misurate tipizzate; regola 2 con d + w < 0 stretto.
+- Corsa CG: 20 processi più 3 processi R di un altro utente (pierang*), Tctl ~78 °C all'avvio.
 - `results/F3.2/sheets/` non tracciato (PNG del 18-19 novembre): lasciato com'è.
 - Numeri del colon d'archivio (7,77; 2,23; 3,23) da una catena più vecchia: non confrontabili, si rimisurano (REGOLA_CG).
 - DEC-093 R-8 scrive 18 107 geni comuni 3.0.0/4.0.1, dai file 18 024: fonte non trovata (INVENTARIO_CG).
