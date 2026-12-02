@@ -1,0 +1,7 @@
+1ae27cd908d8c46134d35276f197f34e  /mnt/micron/geo_spatialtrans/S2.2/atlas/crc/crc_count_filtered_feature_bc_matrix.h5
+12b2c0e74a771422cf6b265201f5554a  /mnt/micron/geo_spatialtrans/S2.2/atlas/crc/SingleCell_MetaData.csv.gz
+bce8f7e7e78dd089edb5ad445f2a5a79  /mnt/micron/geo_spatialtrans/S3_sonda/ref/markers_L.csv
+e6109a9ece59c27dbe36e69fa7daa201  /mnt/micron/geo_spatialtrans/S3_sonda/ref/ref_L_cells.csv
+d0d5454bda49da61e73366061714f91f  /mnt/micron/geo_spatialtrans/S3_sonda/ref/ref_L_counts.mtx
+36868df065e396a221ecab5f33d11ef1  /mnt/micron/geo_spatialtrans/S3_sonda/ref/ref_L_genes.tsv
+b713efc96db76ecaac18414c82082170  /mnt/micron/geo_spatialtrans/S3_sonda/ref/ref_L.json

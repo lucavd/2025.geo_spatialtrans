@@ -1,0 +1,54 @@
+{
+ "source": "/mnt/micron/geo_spatialtrans/S2.2/atlas/crc/crc_count_filtered_feature_bc_matrix.h5",
+ "md5": "1ae27cd908d8c46134d35276f197f34e",
+ "md5_meta": "12b2c0e74a771422cf6b265201f5554a",
+ "label": "Level1",
+ "patients": [
+  "P3CRC",
+  "P3NAT",
+  "P4CRC"
+ ],
+ "features": "/mnt/micron/geo_spatialtrans/data_bridge/CRC_P2_SR300/binned_outputs_x/binned_outputs/square_002um/filtered_feature_bc_matrix.h5",
+ "n_cells_total": 279609,
+ "n_excluded": 165254,
+ "n_pool": 114355,
+ "types_pool": {
+  "Tumor": 33554,
+  "Smooth Muscle": 17068,
+  "B cells": 13638,
+  "T cells": 13559,
+  "Fibroblast": 11329,
+  "Myeloid": 10925,
+  "Intestinal Epithelial": 9707,
+  "Endothelial": 3129,
+  "Neuronal": 1446
+ },
+ "types_ref": [
+  "B cells",
+  "Endothelial",
+  "Fibroblast",
+  "Intestinal Epithelial",
+  "Myeloid",
+  "Neuronal",
+  "Smooth Muscle",
+  "T cells",
+  "Tumor"
+ ],
+ "n_ref": 25446,
+ "n_ref_by_type": {
+  "T cells": 3000,
+  "Intestinal Epithelial": 3000,
+  "Endothelial": 3000,
+  "Myeloid": 3000,
+  "Fibroblast": 3000,
+  "Tumor": 3000,
+  "Smooth Muscle": 3000,
+  "B cells": 3000,
+  "Neuronal": 1446
+ },
+ "n_genes_common": 18082,
+ "n_genes_visium": 18085,
+ "n_genes_flex": 18082,
+ "seed": 20261123,
+ "sec": 139.0
+}

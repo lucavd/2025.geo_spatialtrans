@@ -40,13 +40,17 @@ G3 (2026-12-02, Luca: «ok alla prova»)[^g3]: prova di generalità sul tumore d
 
 # Riferimento della catena (sostituzione dichiarata)
 
-Costruttore nuovo `tools/generalita/CG_reference.py`: legge l'atlante Chromium Flex del colon (Oliveira et al. 2025, stesso studio 10x, `S2.2/atlas/crc/`), tiene le cellule con QCFilter = Keep, usa le etichette Level1 (9 tipi: Tumor, Intestinal Epithelial, Fibroblast, Smooth Muscle, Endothelial, Myeloid, T cells, B cells, Neuronal) e per il resto chiama le funzioni di `S3_reference.py` invariate (al più 3000 cellule per tipo, tipi con almeno 25 cellule, cellule con almeno 20 UMI, marcatori = primi 50 per lfc con media ≥ 1 CP10k, seme di `S3_reference.py`). File con i nomi attesi dalla catena (`ref_L_*`, `markers_L.csv`) in una radice propria.
+Costruttore nuovo `tools/generalita/CG_reference.py`: legge l'atlante Chromium Flex del colon (Oliveira et al. 2025, stesso studio 10x, `S2.2/atlas/crc/`), tiene le cellule con QCFilter = Keep, usa le etichette Level1 (9 tipi: Tumor, Intestinal Epithelial, Fibroblast, Smooth Muscle, Endothelial, Myeloid, T cells, B cells, Neuronal) e per il resto ripete i passi e le costanti di `S3_reference.py` (al più 3000 cellule per tipo, tipi con almeno 25 cellule, cellule con almeno 20 UMI, marcatori = primi 50 per lfc con media ≥ 1 CP10k, seme di `S3_reference.py`). Il costruttore ha due lettori, l'atlante del polmone e il Flex, e un solo corpo comune. File con i nomi attesi dalla catena (`ref_L_*`, `markers_L.csv`) in una radice propria.
 
 ## Approvato (Luca, 2026-12-02, prima di ogni lettura)
 
 Scelta: «Solo i pazienti senza Visium HD (Recommended)». Testo della domanda com'era:
 
 Quali pazienti del Flex entrano nel riferimento. Raccomandazione: solo i pazienti senza Visium HD (P3 tumore, P3 sano, P4 tumore; da 1 446 a 33 554 cellule per tipo). È l'analogo dell'atlante del polmone, che non contiene il donatore delle sezioni. Alternativa: tutti i pazienti (più cellule, ma il riferimento contiene le cellule degli stessi tumori che si confrontano).
+
+## Correzione prima di ogni calcolo (2026-12-02)
+
+Il testo committato in 8f0a709 diceva che il costruttore «chiama le funzioni di `S3_reference.py`». È sbagliato: `S3_reference.py` è uno script senza funzioni. Corretto come sopra, con un controllo positivo in più nel cancello G-REF. Nessuna espressione del colon era stata letta.
 
 # Aree
 
@@ -90,7 +94,7 @@ Se pavimento_c − tetto_c ≤ 1 h, la prova non distingue il simulatore dal ban
 | id | controllo | esito richiesto |
 |---|---|---|
 | G-FROZEN | `git diff` dei file congelati fra il commit di questa regola e quello della corsa vuoto; il driver nuovo con le radici e il riferimento del polmone rigenera un'unità della conferma (`H2c_tumour_1`: file di Ysub e misure) | vuoto; md5 identici, ≤ 1e-12 |
-| G-REF | il riferimento ha 9 tipi, al più 3000 cellule per tipo e i filtri di `S3_reference.py`, al più 50 marcatori per tipo; nessuna cellula dei pazienti esclusi | tutte |
+| G-REF | con il lettore dell'atlante del polmone il costruttore rifà `S3_sonda/ref` (md5 identici dei conteggi, delle cellule, dei geni e dei marcatori); il riferimento del colon ha 9 tipi, al più 3000 cellule per tipo e i filtri di `S3_reference.py`, al più 50 marcatori per tipo; nessuna cellula dei pazienti esclusi | tutte |
 | G-AREAS | 10 aree disgiunte di 750 µm per sezione, 5 di tumore e 5 di stroma, con la copertura in_tissue del rilassamento usato (0,9 o 0,8) | 30/30 |
 | G-MD5 | md5 dei dati reali, del Flex e dei risultati della conferma letti, prima e dopo | identici |
 | G-REV | un sotto-agente senza storia ricalcola dalle tabelle per unità D di tutti i bracci e le due differenze appaiate con codice proprio | ≤ 1e-9 |

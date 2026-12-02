@@ -1,0 +1,10 @@
+check	value	expected	passed
+positive_control_hlca_md5_ref_L_counts.mtx	d0d5454bda49da61e73366061714f91f	d0d5454bda49da61e73366061714f91f	True
+positive_control_hlca_md5_ref_L_cells.csv	e6109a9ece59c27dbe36e69fa7daa201	e6109a9ece59c27dbe36e69fa7daa201	True
+positive_control_hlca_md5_ref_L_genes.tsv	36868df065e396a221ecab5f33d11ef1	36868df065e396a221ecab5f33d11ef1	True
+positive_control_hlca_md5_markers_L.csv	bce8f7e7e78dd089edb5ad445f2a5a79	bce8f7e7e78dd089edb5ad445f2a5a79	True
+positive_control_hlca_json_except_sec	True	True	True
+colon_n_types	9	9	True
+colon_cells_per_type_eq_min3000_pool	"{""T cells"": 3000, ""Intestinal Epithelial"": 3000, ""Endothelial"": 3000, ""Myeloid"": 3000, ""Fibroblast"": 3000, ""Tumor"": 3000, ""Smooth Muscle"": 3000, ""B cells"": 3000, ""Neuronal"": 1446}"	min(3000,pool)	True
+colon_markers_per_type_max	50	<=50	True
+colon_patients_in_ref	P3CRC,P3NAT,P4CRC	P3CRC,P3NAT,P4CRC	True
