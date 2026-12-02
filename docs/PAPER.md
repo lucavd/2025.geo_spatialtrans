@@ -13,7 +13,7 @@ Lettore: chi sviluppa o confronta metodi Visium HD. Rivista: Genome Biology (A),
 
 # Dati
 
-Polmone 10x (CG000709), un blocco FFPE, sezioni seriali: H1, H2 solo Visium HD; X1 (Xenium v1, 289 geni), X2 (Xenium 5K) con Visium HD sulla stessa sezione. Riserva: colon, `docs/archivio/PAPER_colon_SC1.md`.
+Polmone 10x (CG000709), un blocco FFPE, sezioni seriali: H1, H2 solo Visium HD; X1 (Xenium v1, 289 geni), X2 (Xenium 5K) con Visium HD sulla stessa sezione. Colon: `docs/generalita/REGOLA_CG.md`.
 
 # Misura principale
 
@@ -59,8 +59,9 @@ Scommessa 2; sonda 5; costruzione 5 (G1); conferma 2; scrittura firmata a G3.
 - 2026-11-23 (S3-S3c): h senza κ, aree omologhe H1-H2, metà nascosta solo in H2; sonda a 7.
 - 2026-11-25 (S6): δ = 1 h (RIESAME_C §1.4); sonda a 9.
 - 2026-11-25/27 (S8, S9): A3 tolta; A5 con ENACT e bin2cell, margine 0,2, guadagno; A4 con LuCA e CellTypist.
-- 2026-11-28 (G1): «va bene»: costruzione 5, tipi da un'altra area; uscita: estremo inferiore di D > 2,151.
+- 2026-11-28 (G1): costruzione 5, tipi da un'altra area; uscita: estremo inferiore di D > 2,151.
 - 2026-11-29 (C3): «ok»: decide la differenza appaiata.
 - 2026-11-30 (C4): A5 con verità indipendente, «sia l'ultima».
-- 2026-12-01 (G2): «va bene procediamo»: conferma 2, catena congelata, A′.
-- 2026-12-02 (G3): «ok alla prova»: conferma A′; generalità sul colon prima di scrivere (conferma a 6); messaggio, scrittura, rivista dopo.
+- 2026-12-01 (G2): conferma 2, catena congelata, A′.
+- 2026-12-02 (G3): «ok alla prova»: conferma A′; colon prima di scrivere (conferma a 6).
+- 2026-12-02 (CF4): riferimento colon senza pazienti Visium HD.

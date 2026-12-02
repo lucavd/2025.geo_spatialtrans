@@ -3,11 +3,11 @@ type: State
 title: "Stato di geo_spatialtrans"
 description: "Memoria fra le sessioni: fase, dati, numeri, bilancio dell'errore, minacce, strade fallite, prossima mossa."
 status: draft
-generated: { by: geo-agent/progetto-master, at: 2026-12-02T01:15:00+01:00 }
+generated: { by: geo-agent/progetto-master, at: 2026-12-02T12:10:00+01:00 }
 ---
 # Fase
 
-Conferma, 3 di 3, finita. Corsa unica CF_run 2026-12-01 16:36 → 2026-12-02 00:04:58, EXIT=0, 26 885 s (7,5 h; catene 11 166 + 13 208 s), 20 processi, Tctl max 82,9 °C. Cancelli: G-FROZEN, G-HALF, G-AREAS, G-XR, G-MD5, G-REV tutti passati (G-REV 1335/1335, max 1,14e-13). Esito REGOLA_CF: A′. Pagina `docs/conferma/G3.md`: Luca 2026-12-02 «ok alla prova» (generalità sul colon prima di scrivere; firma, budget di scrittura e rivista dopo la prova). Driver: correzione `CF_summary.py` (147953b, G-FROZEN in hold), dichiarata.
+Conferma, 4 di 6 (prova di generalità sul colon, G3). Conferma 1-3 sul polmone finite: esito A′, corsa unica CF_run EXIT=0, cancelli passati, pagina `docs/conferma/G3.md`. Conferma 4: `docs/generalita/REGOLA_CG.md` committata prima di ogni calcolo (8f0a709; ok di Luca sul riferimento b1f5cd0; correzione dichiarata da2d3b6); `INVENTARIO_CG.md`; costruttore `tools/generalita/CG_reference.py`, cancello G-REF 9/9 (`results/generalita/G-REF.tsv`). Nessuna espressione delle sezioni del colon letta.
 
 # Dati (polmone 10x, CG000709, 1 blocco FFPE, 1 donatore)
 
@@ -51,13 +51,15 @@ Chiuso con la conferma: nessun lavoro sul simulatore. Voci di A1 in sviluppo: st
 
 # Prossima mossa
 
-G3 deciso da Luca (2026-12-02, «ok alla prova»): prova di generalità sul tumore del colon prima della scrittura, come `docs/generalita/PROPOSTA_generalita.md`, registrata come proroga della conferma da 3 a 6. Prossima sessione (nuova chat, «conferma 4»): leggere PROPOSTA_generalita, `docs/archivio/PAPER_colon_SC1.md` (metro, pavimento 7,77, tetto 2,23 fra pazienti, soglia 3,23), DEC-093 (P1 e P5 già letti); scrivere e committare REGOLA_CG prima di ogni calcolo (ricetta congelata ristimata con gli stessi script, bracci banale, ricetta, parametri del polmone tali e quali; esiti A, B, C della proposta; regola 3: batte il banale con differenza appaiata); verificare riferimento a cellula singola e formato dei dati del colon; poi corsa (stima 4-6 h, 20 processi: 68 min per corsa RCTD in CF_run). Dopo la prova: decisioni 1 e 2 di G3 (messaggio, budget di scrittura) e rivista.
+Conferma 5 (nuova chat, «conferma 5»): leggere REGOLA_CG e INVENTARIO_CG (sezioni 4-6 del rapporto sul codice). Scrivere il driver `tools/generalita/CG_*` nello stile di `tools/conferma/CF_common.py` (override in memoria, nessun file congelato toccato): sezioni colon (`binned_outputs_x/binned_outputs`; P2 = `data_bridge/CRC_P2_SR300` con il btf di `data_real`), `S3_areas` su sezione intera senza guardia e con radice propria, P1 e P5 con radici separate (nomi delle unità), braccio Ylung con `CF_run/C1/params/nuc_profile_<t>.json`, riferimento `CG_run/ref`. Test, G-FROZEN, poi righe in `data/holdout/HOLDOUT_LOG.tsv` (P1, P5: contatore 3/3) e `ALLOWED_READERS.tsv` prima della lettura; corsa unica in tmux (80 unità, stima 2-5 h, 20 processi). Conferma 6: G-REV, pagina del cancello, chiusura. Poi decisioni 1 e 2 di G3 (messaggio, budget di scrittura) e rivista.
 
 # Aperti
 
 - `results/F3.2/sheets/` non tracciato (PNG del 18-19 novembre): lasciato com'è.
+- Numeri del colon d'archivio (7,77; 2,23; 3,23) da una catena più vecchia: non confrontabili, si rimisurano (REGOLA_CG).
+- DEC-093 R-8 scrive 18 107 geni comuni 3.0.0/4.0.1, dai file 18 024: fonte non trovata (INVENTARIO_CG).
 - `tools/progetto.py` legge solo `results/misura.json` (sviluppo): non registra i numeri della conferma. CF3 chiusa come sessione di infrastruttura con la nota; i numeri stanno in `results/conferma/esiti.json` e G3.
 - Revisione statica del driver (artifact CF_hold_review.md): rischi 2-10 senza conseguenze in questa corsa.
 - `tools/okf.py check` rosso da SC1.
 - `.venv-enact` non ricostruibile da script; modelli CellTypist in `~/.celltypist`.
-- Cartelle di prova non usate per numeri: `C4_costr_dev`, `C5_costr_dev`, `C5_full_dev`, `CF_frozen_dev`.
+- Cartelle di prova non usate per numeri: `C4_costr_dev`, `C5_costr_dev`, `C5_full_dev`, `CF_frozen_dev`, `CG_run/ref_hlca_check` (controllo positivo).
