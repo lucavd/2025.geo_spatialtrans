@@ -44,7 +44,7 @@
     "scommessa": 2,
     "sonda": 9,
     "costruzione": 5,
-    "conferma": 3,
+    "conferma": 6,
     "scrittura": null
   },
   "budget_proposto": {
@@ -121,6 +121,18 @@
       "altrimenti": "esito della regola CF: B se A1 non regge (si dichiara lo scarto da pavimento' e tetto'), C se l'estremo inferiore di D(Ysub') > pavimento' - 1 h; nessuna sessione in piu'",
       "consenso": "Luca 2026-12-01, in chat, conferma 2, alla domanda «Prorogo la conferma di una sessione (da 2 a 3)?»: «Proroga di 1 (Recommended)»; calcolo oltre 4 h: «Sì, 20 processi (Recommended)»",
       "righe": 20
+    },
+    {
+      "data": "2026-12-02",
+      "fase": "conferma",
+      "da": 3,
+      "a": 6,
+      "misura_oggi": 0.20022639442760648,
+      "motivo": "generalita': corsa unica della ricetta congelata sul tumore del colon (PROPOSTA_generalita), regola scritta prima; 2 sessioni piu' 1 se il formato dei dati lo richiede",
+      "atteso": 3.23,
+      "altrimenti": "esito B o C della proposta: il limite un solo blocco resta nell'articolo, messaggio sul polmone (A')",
+      "consenso": "Luca 2026-12-02, in chat dopo G3 e la lettura della collezione dei dataset: «ok alla prova» (prova di generalita' sul tumore del colon prima della scrittura, 2-3 sessioni, 4-6 h di calcolo)",
+      "righe": 23
     }
   ],
   "check": {

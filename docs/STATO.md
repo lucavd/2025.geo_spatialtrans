@@ -7,7 +7,7 @@ generated: { by: geo-agent/progetto-master, at: 2026-12-02T01:15:00+01:00 }
 ---
 # Fase
 
-Conferma, 3 di 3, finita. Corsa unica CF_run 2026-12-01 16:36 → 2026-12-02 00:04:58, EXIT=0, 26 885 s (7,5 h; catene 11 166 + 13 208 s), 20 processi, Tctl max 82,9 °C. Cancelli: G-FROZEN, G-HALF, G-AREAS, G-XR, G-MD5, G-REV tutti passati (G-REV 1335/1335, max 1,14e-13). Esito REGOLA_CF: A′. Pagina `docs/conferma/G3.md`, `pi_approval: pending`: 3 decisioni per Luca (firma A′ e scrittura, budget scrittura 6, rivista Bioinformatics). Driver: correzione `CF_summary.py` (147953b, G-FROZEN in hold), dichiarata.
+Conferma, 3 di 3, finita. Corsa unica CF_run 2026-12-01 16:36 → 2026-12-02 00:04:58, EXIT=0, 26 885 s (7,5 h; catene 11 166 + 13 208 s), 20 processi, Tctl max 82,9 °C. Cancelli: G-FROZEN, G-HALF, G-AREAS, G-XR, G-MD5, G-REV tutti passati (G-REV 1335/1335, max 1,14e-13). Esito REGOLA_CF: A′. Pagina `docs/conferma/G3.md`: Luca 2026-12-02 «ok alla prova» (generalità sul colon prima di scrivere; firma, budget di scrittura e rivista dopo la prova). Driver: correzione `CF_summary.py` (147953b, G-FROZEN in hold), dichiarata.
 
 # Dati (polmone 10x, CG000709, 1 blocco FFPE, 1 donatore)
 
@@ -51,7 +51,7 @@ Chiuso con la conferma: nessun lavoro sul simulatore. Voci di A1 in sviluppo: st
 
 # Prossima mossa
 
-Luca risponde sulle 3 decisioni di G3. Poi, nella stessa chat: trascrivere la risposta in G3.md (`pi_approval`), `progetto.py cancello --fase scrittura --budget N --consenso "<parole di Luca>"`, PAPER.md (decisioni del PI, rivista, messaggio ristretto), commit delle tabelle di `results/conferma/`. Prima sessione di scrittura (nuova chat): figure e tabelle dai soli file della conferma.
+G3 deciso da Luca (2026-12-02, «ok alla prova»): prova di generalità sul tumore del colon prima della scrittura, come `docs/generalita/PROPOSTA_generalita.md`, registrata come proroga della conferma da 3 a 6. Prossima sessione (nuova chat, «conferma 4»): leggere PROPOSTA_generalita, `docs/archivio/PAPER_colon_SC1.md` (metro, pavimento 7,77, tetto 2,23 fra pazienti, soglia 3,23), DEC-093 (P1 e P5 già letti); scrivere e committare REGOLA_CG prima di ogni calcolo (ricetta congelata ristimata con gli stessi script, bracci banale, ricetta, parametri del polmone tali e quali; esiti A, B, C della proposta; regola 3: batte il banale con differenza appaiata); verificare riferimento a cellula singola e formato dei dati del colon; poi corsa (stima 4-6 h, 20 processi: 68 min per corsa RCTD in CF_run). Dopo la prova: decisioni 1 e 2 di G3 (messaggio, budget di scrittura) e rivista.
 
 # Aperti
 

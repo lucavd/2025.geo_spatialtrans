@@ -56,10 +56,11 @@ Scommessa 2; sonda 5; costruzione 5 (G1); conferma 2; scrittura firmata a G3.
 
 - 2026-11-20 (SC2): polmone 10x dopo Xenium, cancello sulla registrazione, riserva il colon; G0: sonda 5.
 - 2026-11-21 (S1): X2, metro più preciso.
-- 2026-11-23 (S3, S3b, S3c): h senza κ del colon, aree omologhe H1-H2; metà nascosta solo in H2; sonda a 7.
+- 2026-11-23 (S3-S3c): h senza κ, aree omologhe H1-H2, metà nascosta solo in H2; sonda a 7.
 - 2026-11-25 (S6): δ = 1 h (RIESAME_C §1.4); sonda a 9.
 - 2026-11-25/27 (S8, S9): A3 tolta; A5 con ENACT e bin2cell, margine 0,2, guadagno; A4 con LuCA e CellTypist.
-- 2026-11-28 (G1): «va bene»: costruzione 5, esito B, tipi da un'altra area, nessun generatore della disposizione; uscita: D, estremo inferiore > 2,151.
-- 2026-11-29 (C3, G2): «ok»: decide la differenza appaiata; poi A5, check completo, conferma.
-- 2026-11-30 (C4): A5 con verità indipendente, «sia l'ultima»: C5 = A5 + check completo.
+- 2026-11-28 (G1): «va bene»: costruzione 5, tipi da un'altra area; uscita: estremo inferiore di D > 2,151.
+- 2026-11-29 (C3): «ok»: decide la differenza appaiata.
+- 2026-11-30 (C4): A5 con verità indipendente, «sia l'ultima».
 - 2026-12-01 (G2): «va bene procediamo»: conferma 2, catena congelata, A′.
+- 2026-12-02 (G3): «ok alla prova»: conferma A′; generalità sul colon prima di scrivere (conferma a 6); messaggio, scrittura, rivista dopo.
