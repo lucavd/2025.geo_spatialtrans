@@ -40,7 +40,7 @@ Pagine dei cancelli: `docs/sonda/G1.md`, `docs/costruzione/G2.md`.
 # Limiti accettati
 
 - Un solo donatore: tetto fra sezioni seriali.
-- Visium HD dopo Xenium meno sensibile (UMI per bin da 8 µm: 129 e 70 contro 212 e 275).
+- Visium HD dopo Xenium meno sensibile (FATTI_B).
 - La classifica dei metodi è misurata su un solo blocco.
 - Nessuno Xenium in quadratini (S5).
 
@@ -65,3 +65,4 @@ Scommessa 2; sonda 5; costruzione 5 (G1); conferma 2; scrittura firmata a G3.
 - 2026-12-01 (G2): conferma 2, catena congelata, A′.
 - 2026-12-02 (G3): «ok alla prova»: conferma A′; colon prima di scrivere (conferma a 6).
 - 2026-12-02 (CF4): riferimento colon senza pazienti Visium HD.
+- 2026-12-02 (CF6): numeri firmati; prima prova su spostamento e fondo (2 sessioni, G-GEN).

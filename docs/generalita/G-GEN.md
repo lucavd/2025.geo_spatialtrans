@@ -4,7 +4,7 @@ title: "Prova di generalità sul tumore del colon: esito e decisioni rimaste del
 description: "Pagina di chiusura della conferma: corsa unica della ricetta congelata sul colon, cancelli, esiti con REGOLA_CG, ricalcolo indipendente, dichiarazioni, tre decisioni per Luca."
 status: draft
 generated: { by: geo-agent/progetto-master, at: 2026-12-02T15:30:00+01:00 }
-pi_approval: pending
+pi_approval: { by: human:luca-vedovelli, at: 2026-12-02T18:00:00+01:00, evidence: "in chat, dopo la pagina: scelta «Una prova pre-registrata, poi scrittura (Recommended)» fra tre opzioni (le altre: scrivere ora e migliorare in un secondo lavoro; costruzione libera prima di scrivere)" }
 sources:
   - { id: cg, path: docs/generalita/REGOLA_CG.md }
   - { id: g3, path: docs/conferma/G3.md }
@@ -16,6 +16,8 @@ sources:
   - { id: cpref, path: results/generalita/CP-REF.csv }
   - { id: log, path: /mnt/micron/geo_spatialtrans/CG_run/logs/driver.log }
 ---
+Decisione di Luca (2026-12-02, in chat, dopo la pagina e una domanda sul punto debole dello stroma): «Una prova pre-registrata, poi scrittura (Recommended)». Conseguenze: i numeri della conferma sono firmati (polmone A′, colon B) e non cambiano; prima della scrittura una prova di al più 2 sessioni aggiunge al simulatore lo spostamento dei trascritti verso le cellule vicine e un fondo diffuso, con parametri misurati dal bordo del tessuto e dai quadratini fuori tessuto (non dalla misura), giudicata una volta su polmone e colon con il metro congelato e dichiarata nell'articolo come prova successiva alla conferma. Le decisioni 1 (messaggio), 2 (sessioni di scrittura) e 3 (rivista) di questa pagina si prendono dopo la prova. Scelta tecnica dell'agente: la prova si registra come fase di costruzione di 2 sessioni (cancello da conferma), non come terza proroga della conferma.
+
 Corsa unica sul colon: `bash tools/generalita/CG_run.sh run`, tmux `cgrun`, commit 7a53648, avviata il 2026-12-02 alle 11:26:55, finita alle 15:05:38 con EXIT=0 (al più 20 processi, 80 unità della catena, 0 FAIL)[^log]. Tutti i cancelli di REGOLA_CG passano. Esito secondo la regola: B, uno dei due attesi.
 
 # In breve

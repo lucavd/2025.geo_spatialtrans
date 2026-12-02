@@ -39,11 +39,11 @@
       "consenso": "Luca 2026-11-25, in chat: metodi «Regole di ENACT più bin2cell»; margine «Uno scambio di coppia: 0,2»; punteggio = guadagno, Luca 2026-11-26 in chat: «ok»"
     }
   ],
-  "fase": "conferma",
+  "fase": "costruzione",
   "budget": {
     "scommessa": 2,
     "sonda": 9,
-    "costruzione": 5,
+    "costruzione": 7,
     "conferma": 6,
     "scrittura": null
   },
@@ -83,6 +83,22 @@
       "budget": 2,
       "consenso": "G2, Luca 2026-12-01, in chat sul riassunto In breve di docs/costruzione/G2.md: «va bene procediamo» (prova finale con il simulatore di oggi; messaggio ristretto se la distanza regge e la classifica no)",
       "righe": 19
+    },
+    {
+      "data": "2026-12-02",
+      "da": "conferma",
+      "a": "costruzione",
+      "budget": 2,
+      "consenso": "G-GEN, Luca 2026-12-02, in chat dopo la pagina: scelta «Una prova pre-registrata, poi scrittura (Recommended)» (numeri della conferma firmati; prima di scrivere una prova su spostamento dei trascritti e fondo, parametri dal bordo e dal fuori tessuto, al piu' 2 sessioni)",
+      "righe": 26
+    },
+    {
+      "data": "2026-12-02",
+      "da": "costruzione",
+      "a": "costruzione",
+      "budget": 7,
+      "consenso": "correzione di conteggio della riga precedente (agente, 2026-12-02): le 2 sessioni firmate da Luca in G-GEN si sommano alle 5 sessioni di costruzione di novembre (C1-C5), che lo strumento conta nella stessa fase; budget nuovo effettivo = 2 (C6, C7)",
+      "righe": 26
     }
   ],
   "proroghe": [

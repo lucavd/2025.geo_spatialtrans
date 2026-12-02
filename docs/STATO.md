@@ -7,7 +7,7 @@ generated: { by: geo-agent/progetto-master, at: 2026-12-02T15:40:00+01:00 }
 ---
 # Fase
 
-Conferma, 6 di 6: finita. Polmone (conferma 1-3): esito A′, `docs/conferma/G3.md`. Colon (conferma 4-6, `docs/generalita/REGOLA_CG.md`): corsa unica `CG_run.sh run` 2026-12-02 11:26:55-15:05:38, EXIT=0, 80/80 unità; esito B; pagina `docs/generalita/G-GEN.md` (pi_approval pending). In attesa delle 3 decisioni di Luca (firma e messaggio, sessioni di scrittura, rivista), poi `cancello --fase scrittura`.
+Conferma, 6 di 6: finita. Polmone (conferma 1-3): esito A′, `docs/conferma/G3.md`. Colon (conferma 4-6, `docs/generalita/REGOLA_CG.md`): corsa unica `CG_run.sh run` 2026-12-02 11:26:55-15:05:38, EXIT=0, 80/80 unità; esito B; pagina `docs/generalita/G-GEN.md` (pi_approval pending). Luca (CF6): numeri firmati, prima una prova su spostamento e fondo (costruzione, 2 sessioni); messaggio, scrittura e rivista dopo.
 
 # Dati
 
@@ -47,9 +47,11 @@ Chiuso: nessun lavoro sul simulatore. Voce più grande in entrambi i tessuti: st
 
 # Prossima mossa
 
-Se Luca firma: registrare le 3 decisioni in `docs/PAPER.md` (Decisioni del PI, messaggio, limiti: colon esito B), `pi_approval` in G3.md e G-GEN.md, `python3 tools/progetto.py cancello --fase scrittura --budget N --consenso «...»`. Prima sessione di scrittura (nuova chat): figure e tabelle solo dai file di `results/conferma/` e `results/generalita/`.
+Luca 2026-12-02 (CF6): numeri firmati; prima di scrivere una prova pre-registrata (fase costruzione, budget 2). Sessione C6 (nuova chat): cercare l'esistente (spostamento laterale e fondo in Visium HD: articoli, bin2cell, SpotClean, Oliveira 2025); rileggere perché il riesame Parte B chiuse la taratura dello spostamento (`docs/riesame/CHIUSURA_GENERATORE.md`); diagnostica sul vero: disaccordo di M-5 nei nuclei linfoidi contro UMI del nucleo e vicini; stimare nucleo di spostamento e fondo dal bordo e dal fuori tessuto di H2 e P2 (mai da M-5); scrivere REGOLA_C6 (braccio Ysub+sf, esiti su A1 polmone e colon, voci M-3, M-4, M-5, controprove) e farla approvare. C7: corsa unica, giudizio, poi le decisioni 1-3 di G-GEN e `cancello --fase scrittura`.
 
 # Aperti
+
+- Fase costruzione rientrata dopo la conferma: lo strumento conta anche C1-C5, quindi budget registrato 7 = 5 + 2 firmate (C6, C7). Allarme BUDGET atteso solo dopo C7.
 
 - `tools/progetto.py` legge solo `results/misura.json` (sviluppo): CF3-CF6 chiuse come infrastruttura; i numeri della conferma stanno in `results/conferma/esiti.json`, `results/generalita/D_generalita.json` e nelle pagine G3, G-GEN.
 - `results/F3.2/sheets/` non tracciato (PNG del 18-19 novembre): lasciato com'è.
