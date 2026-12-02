@@ -47,6 +47,8 @@ Chiuso: nessun lavoro sul simulatore. Voce più grande in entrambi i tessuti: st
 
 # Prossima mossa
 
+Vincolo di Luca (2026-12-02, chat CF6): «voglio un simulatore generale (specifico del tessuto forse come abbiamo fatto) ma deve essere abbastanza generalizzabile. Senza overfittare». In REGOLA_C6: (1) un meccanismo con la stessa forma per tutti i tessuti, solo i valori per sezione; (2) 2-3 parametri da una ricetta automatica sul bordo e sul fuori tessuto, mai da M-5 o D; (3) braccio di trasferimento: parametri del polmone sul colon; (4) plausibilità: stessa ricetta su sezioni fuori pannello (cervello di topo, rene, fegato di ratto), solo parametri, nessuna misura; spostamento molto diverso fra tessuti = segnale di sovradattamento, la prova si ferma; (5) entra solo se non peggiora oltre il margine polmone, colon, M-3, M-4.
+
 Luca 2026-12-02 (CF6): numeri firmati; prima di scrivere una prova pre-registrata (fase costruzione, budget 2). Sessione C6 (nuova chat): cercare l'esistente (spostamento laterale e fondo in Visium HD: articoli, bin2cell, SpotClean, Oliveira 2025); rileggere perché il riesame Parte B chiuse la taratura dello spostamento (`docs/riesame/CHIUSURA_GENERATORE.md`); diagnostica sul vero: disaccordo di M-5 nei nuclei linfoidi contro UMI del nucleo e vicini; stimare nucleo di spostamento e fondo dal bordo e dal fuori tessuto di H2 e P2 (mai da M-5); scrivere REGOLA_C6 (braccio Ysub+sf, esiti su A1 polmone e colon, voci M-3, M-4, M-5, controprove) e farla approvare. C7: corsa unica, giudizio, poi le decisioni 1-3 di G-GEN e `cancello --fase scrittura`.
 
 # Aperti

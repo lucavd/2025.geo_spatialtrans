@@ -65,4 +65,4 @@ Scommessa 2; sonda 5; costruzione 5 (G1); conferma 2; scrittura firmata a G3.
 - 2026-12-01 (G2): conferma 2, catena congelata, A′.
 - 2026-12-02 (G3): «ok alla prova»: conferma A′; colon prima di scrivere (conferma a 6).
 - 2026-12-02 (CF4): riferimento colon senza pazienti Visium HD.
-- 2026-12-02 (CF6): numeri firmati; prima prova su spostamento e fondo (2 sessioni, G-GEN).
+- 2026-12-02 (CF6): numeri firmati; prova su spostamento e fondo, generale, senza sovradattamento (2 sessioni).
