@@ -1,0 +1,22 @@
+{
+ "/mnt/micron/geo_spatialtrans/data_lung/H2/visium/binned/binned_outputs/square_002um/raw_feature_bc_matrix.h5": "97df95c62a1796af80210b852ad592a7",
+ "/mnt/micron/geo_spatialtrans/data_lung/H2/visium/binned/binned_outputs/square_002um/filtered_feature_bc_matrix.h5": "9138beb9902e2a558793429fb28d1464",
+ "/mnt/micron/geo_spatialtrans/data_lung/H2/visium/binned/binned_outputs/square_002um/spatial/tissue_positions.parquet": "b9b828e8d08fd6ec4e1382371f0ad443",
+ "/mnt/micron/geo_spatialtrans/data_lung/H2/visium/binned/binned_outputs/square_002um/spatial/scalefactors_json.json": "c4f88fae71e7b7a05ef6197827cd6bcd",
+ "/mnt/micron/geo_spatialtrans/data_lung/H2/visium/binned/binned_outputs/square_008um/raw_feature_bc_matrix.h5": "058afeb6f78fd96dfbd9091f99c12844",
+ "/mnt/micron/geo_spatialtrans/data_lung/H2/visium/binned/binned_outputs/square_008um/spatial/tissue_positions.parquet": "98f10dd0021160d7cbc6fc85908f4d62",
+ "/mnt/micron/geo_spatialtrans/data_lung/H2/visium/Visium_HD_Human_Lung_Cancer_HD_Only_Experiment2_tissue_image.btf": "804ae39626ce43d47b2fae773db8ffd5",
+ "/home/user/2025.geo_spatialtrans/results/conferma/areas_H2c.csv": "eee654c28d1dc13cee5dd82b9b860fdc",
+ "/mnt/micron/geo_spatialtrans/data_bridge/CRC_P2_SR300/binned_outputs_x/binned_outputs/square_002um/raw_feature_bc_matrix.h5": "55229b5f61ddcf8d2513a226df8ecc40",
+ "/mnt/micron/geo_spatialtrans/data_bridge/CRC_P2_SR300/binned_outputs_x/binned_outputs/square_002um/filtered_feature_bc_matrix.h5": "83b774828efd9d45472c11c359044668",
+ "/mnt/micron/geo_spatialtrans/data_bridge/CRC_P2_SR300/binned_outputs_x/binned_outputs/square_002um/spatial/tissue_positions.parquet": "411d0da3078210ee2b9c6920da51bc7d",
+ "/mnt/micron/geo_spatialtrans/data_bridge/CRC_P2_SR300/binned_outputs_x/binned_outputs/square_002um/spatial/scalefactors_json.json": "5b442c23327ad9edbe1e52b39c77f9ca",
+ "/mnt/micron/geo_spatialtrans/data_bridge/CRC_P2_SR300/binned_outputs_x/binned_outputs/square_008um/raw_feature_bc_matrix.h5": "c9ad7d3d63404fa1aa04ef53521f353d",
+ "/mnt/micron/geo_spatialtrans/data_bridge/CRC_P2_SR300/binned_outputs_x/binned_outputs/square_008um/spatial/tissue_positions.parquet": "4a49432f90f60924ff7559321489d672",
+ "/mnt/micron/geo_spatialtrans/data_real/Visium_HD_Human_Colon_Cancer/Visium_HD_Human_Colon_Cancer_tissue_image.btf": "83bea5bc5761ccac5e54f7dc9b36d1d2",
+ "/home/user/2025.geo_spatialtrans/results/generalita/areas/areas_P2.csv": "ecf2c91f64341ec62c75045eaf82a38f",
+ "/home/user/2025.geo_spatialtrans/results/sonda/S3/areas_H2.csv": "7ec704b79a6c077ca6ef71d4c930ecc8",
+ "/home/user/2025.geo_spatialtrans/results/S2.0/wfix/S2.0_edges_sections.csv": "a8f7364d35729aab1d2b0473bffae314",
+ "/home/user/2025.geo_spatialtrans/results/S2.0/wfix/S2.0_edges_tiles.csv": "5da796534a2ec0178b32526f58353385",
+ "/mnt/micron/geo_spatialtrans/R5/run3/tiles/A23_background.json": "b93abd115fbf2cdee6d680fc0040fc31"
+}

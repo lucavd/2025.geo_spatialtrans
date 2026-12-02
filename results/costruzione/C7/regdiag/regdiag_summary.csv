@@ -1,0 +1,12 @@
+set,key,comp,n,med_dr,med_dc,n_dr_neg,n_zero,r0,rpk
+areas_real,colon_V_P2,stroma,5,-4.0,-2.0,5,0,0.133,0.146
+areas_real,colon_V_P2,tumour,5,-6.0,-2.0,4,0,0.153,0.186
+areas_real,lung_V_H2,stroma,5,-6.0,-2.0,5,0,0.122,0.168
+areas_real,lung_V_H2,tumour,5,-6.0,-4.0,5,0,0.138,0.161
+areas_ysub,colon_Ysub,stroma,5,0.0,0.0,0,5,0.278,0.278
+areas_ysub,colon_Ysub,tumour,5,4.0,2.0,1,0,0.178,0.189
+areas_ysub,lung_Ysub,stroma,5,0.0,0.0,0,5,0.204,0.204
+areas_ysub,lung_Ysub,tumour,5,0.0,0.0,0,5,0.217,0.217
+edge_tiles,A23_R5,tile,59,0.0,0.0,11,23,0.574,0.576
+edge_tiles,H2,tile,24,-12.0,-2.0,17,1,0.497,0.513
+edge_tiles,P2_SR300,tile,18,-2.0,0.0,13,1,0.619,0.62

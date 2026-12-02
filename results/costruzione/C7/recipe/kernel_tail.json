@@ -1,0 +1,101 @@
+{
+ "what": "quota di trascritti spostati oltre 10 um implicata dai parametri della regola C2",
+ "r_um": 10.0,
+ "formulas": {
+  "tail": "w (1 + r/ell) exp(-r/ell): coda radiale Gamma(2, ell) di E(r) = exp(-r/ell)/(2 pi ell^2)",
+  "gauss": "(1 - w) exp(-r^2 / (2 sigma^2)): spostamento gaussiano 2D isotropo (Rayleigh)",
+  "total_upper": "tail + gauss(sigma_e): sorgente sul bordo (peso pi = 1)",
+  "total_lower": "tail + gauss(sigma_in = 0,7 um): sorgente profonda (pi = 0)"
+ },
+ "reference": "nota 10x CG000686: meno dell'1,5 % dei trascritti oltre 10 um",
+ "reference_value": 0.015,
+ "sections": {
+  "H2": {
+   "tail": 0.2435891418002792,
+   "gauss_sigma_e": 0.2334801653824744,
+   "gauss_sigma_in": 3.616502379559755e-45,
+   "total_upper": 0.47706930718275364,
+   "total_lower": 0.2435891418002792,
+   "plugin_params": {
+    "w": 0.25174054256305856,
+    "ell": 35.8455182131471,
+    "sigma_e": 6.552194656024201
+   },
+   "tail_per_tile_median_boot": {
+    "median": 0.24601623139688072,
+    "lo": 0.1168923108783576,
+    "hi": 0.3672439107892731,
+    "n_tiles": 24
+   },
+   "total_upper_per_tile_median_boot": {
+    "median": 0.4993139759506091,
+    "lo": 0.43619819222717204,
+    "hi": 0.6418756012855231
+   },
+   "below_reference_plugin_upper": false,
+   "below_reference_tail_ci": false
+  },
+  "P2_SR300": {
+   "tail": 0.03293696697279344,
+   "gauss_sigma_e": 0.15943821387227583,
+   "gauss_sigma_in": 4.659781196923132e-45,
+   "total_upper": 0.19237518084506927,
+   "total_lower": 0.03293696697279344,
+   "plugin_params": {
+    "w": 0.03588467965863434,
+    "ell": 21.139429465674525,
+    "sigma_e": 5.271115194171381
+   },
+   "tail_per_tile_median_boot": {
+    "median": 0.03268194338669855,
+    "lo": 0.022995401834182513,
+    "hi": 0.04751521568250764,
+    "n_tiles": 18
+   },
+   "total_upper_per_tile_median_boot": {
+    "median": 0.189034315567269,
+    "lo": 0.11269549881431962,
+    "hi": 0.30574526953293973
+   },
+   "below_reference_plugin_upper": false,
+   "below_reference_tail_ci": false
+  }
+ },
+ "context_S20": {
+  "A1": {
+   "tail": 0.08388504821541062,
+   "gauss_sigma_e": 0.2512366175898193,
+   "gauss_sigma_in": 4.411806049402528e-45,
+   "total_upper": 0.33512166580522995,
+   "total_lower": 0.08388504821541062
+  },
+  "A23": {
+   "tail": 0.03724233366977952,
+   "gauss_sigma_e": 0.10214145241939576,
+   "gauss_sigma_in": 4.6411732118019407e-45,
+   "total_upper": 0.1393837860891753,
+   "total_lower": 0.03724233366977952
+  },
+  "A4": {
+   "tail": 0.10612646676009493,
+   "gauss_sigma_e": 0.07425646554894762,
+   "gauss_sigma_in": 4.3072636117481426e-45,
+   "total_upper": 0.18038293230904257,
+   "total_lower": 0.10612646676009493
+  },
+  "A5": {
+   "tail": 0.10809349330596713,
+   "gauss_sigma_e": 0.11957814119916994,
+   "gauss_sigma_in": 4.2904432394659006e-45,
+   "total_upper": 0.22767163450513705,
+   "total_lower": 0.10809349330596713
+  },
+  "A6": {
+   "tail": 0.23323590855920687,
+   "gauss_sigma_e": 0.03455685948873522,
+   "gauss_sigma_in": 3.51174572980188e-45,
+   "total_upper": 0.2677927680479421,
+   "total_lower": 0.23323590855920687
+  }
+ }
+}

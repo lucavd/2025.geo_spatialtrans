@@ -1,0 +1,96 @@
+{
+ "section": "P2_SR300",
+ "rule": "C2 (zona di bordo, S2.0)",
+ "sigma_in_um": {
+  "value": 0.7,
+  "fixed": true
+ },
+ "bootstrap": {
+  "B": 2000,
+  "seed": 20261103,
+  "unit": "tessera di bordo (300 um)",
+  "interval": "percentili 2,5 e 97,5 della mediana"
+ },
+ "n_tiles_used": 18,
+ "n_tiles_error": 0,
+ "tiles": {
+  "key": "P2",
+  "n_candidates": 484,
+  "n_admitted_R5": 20,
+  "n_excluded_areas_region": 2,
+  "n_admitted_touching_areas_tile_only": 1,
+  "n_used": 18,
+  "n_admitted_touching_S3_dev_areas_region": null,
+  "n_npz_left": 18
+ },
+ "n_wfix_replaced": 2,
+ "n_ph5_start_missing": 0,
+ "n_D_at_upper_bound": 1,
+ "n_w_zero": 1,
+ "b_far_glass_R5": 0.32230312048611853,
+ "b_far_rule": "distance >= 300 um",
+ "params": {
+  "sigma_e": {
+   "median": 5.271115194171381,
+   "lo": 4.621903439785313,
+   "hi": 6.25893446815796,
+   "n_tiles": 18,
+   "unit": "um"
+  },
+  "D": {
+   "median": 27.487261294231246,
+   "lo": 11.77188637923869,
+   "hi": 73.56391233491232,
+   "n_tiles": 18,
+   "unit": "um"
+  },
+  "w": {
+   "median": 0.03588467965863434,
+   "lo": 0.02630103295606942,
+   "hi": 0.047806033699842786,
+   "n_tiles": 18,
+   "unit": "frazione"
+  },
+  "ell": {
+   "median": 21.139429465674525,
+   "lo": 16.64131108783835,
+   "hi": 42.486495499888306,
+   "n_tiles": 18,
+   "unit": "um"
+  },
+  "dr": {
+   "median": -1.7604239088781757,
+   "lo": -2.453547285470265,
+   "hi": -1.337474315536132,
+   "n_tiles": 18,
+   "unit": "um (scarto di registrazione, righe)"
+  },
+  "dc": {
+   "median": 0.2711146935416533,
+   "lo": -0.4014332184840524,
+   "hi": 1.1967718314009934,
+   "n_tiles": 18,
+   "unit": "um (scarto di registrazione, colonne)"
+  },
+  "a": {
+   "median": 1.1055181501004214,
+   "lo": 1.0159425067776588,
+   "hi": 1.150011527288107,
+   "n_tiles": 18,
+   "unit": "scala"
+  },
+  "b": {
+   "median": 0.35152991322880545,
+   "lo": 0.24493236262734852,
+   "hi": 0.579713180581066,
+   "n_tiles": 18,
+   "unit": "UMI per bin di 2 um"
+  }
+ },
+ "dAIC_C2_vs_K2_per_tile": {
+  "median": -155.7707050795434,
+  "lo": -480.04283351736376,
+  "hi": -46.67837160965428
+ },
+ "K2_nll_recomputed_max_absdiff": 0.010671001975424588
+}

@@ -1,0 +1,55 @@
+{
+ "offset_limit_um": [
+  -6.0,
+  6.0
+ ],
+ "sections": {
+  "H2": {
+   "n_tiles": 24,
+   "C2_dr_at_limit": 15,
+   "C2_dc_at_limit": 4,
+   "K2_dr_at_limit": 14,
+   "K2_dc_at_limit": 5,
+   "n_dAIC_C2_vs_K2_positive": 8
+  },
+  "P2_SR300": {
+   "n_tiles": 18,
+   "C2_dr_at_limit": 1,
+   "C2_dc_at_limit": 0,
+   "K2_dr_at_limit": 1,
+   "K2_dc_at_limit": 0,
+   "n_dAIC_C2_vs_K2_positive": 2
+  }
+ },
+ "S20": {
+  "A1": {
+   "n_tiles": 130,
+   "C2_dr_at_limit": 0,
+   "C2_dc_at_limit": 0
+  },
+  "A23": {
+   "n_tiles": 59,
+   "C2_dr_at_limit": 1,
+   "C2_dc_at_limit": 1
+  },
+  "A4": {
+   "n_tiles": 73,
+   "C2_dr_at_limit": 2,
+   "C2_dc_at_limit": 1
+  },
+  "A5": {
+   "n_tiles": 47,
+   "C2_dr_at_limit": 4,
+   "C2_dc_at_limit": 5
+  },
+  "A6": {
+   "n_tiles": 5,
+   "C2_dr_at_limit": 1,
+   "C2_dc_at_limit": 0
+  }
+ },
+ "poscheck_wfix_identical": {
+  "tile": "t1200_3000",
+  "identical": true
+ }
+}

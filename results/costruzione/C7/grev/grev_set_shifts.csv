@@ -1,0 +1,13 @@
+set,comp,n,shift_row_um,shift_col_um,ci,peak_row_mean,peak_col_mean,centroid_a_row_median,centroid_a_row_neg
+polmone_V,stroma,5,-8.55,-2.96,IC95 boot aree: riga [-9.15;-8.05] col [-3.77;-2.15]; aree riga -9.56..-7.73,-6.8,-2.0,-0.103,5/5
+polmone_V,tumour,5,-7.83,-5.04,IC95 boot aree: riga [-8.38;-7.47] col [-5.99;-3.77]; aree riga -8.90..-7.38,-4.4,-5.2,-0.057,5/5
+polmone_V,tutte,10,-8.19,-4.0,IC95 boot aree: riga [-8.64;-7.79] col [-4.97;-3.06]; aree riga -9.56..-7.38,-5.6,-3.6,-0.089,10/10
+colon_V,stroma,5,-1.73,0.91,IC95 boot aree: riga [-2.13;-1.33] col [0.50;1.43]; aree riga -2.51..-1.16,-4.0,-2.8,-0.078,5/5
+colon_V,tumour,5,-2.35,0.54,IC95 boot aree: riga [-2.78;-1.80] col [-0.14;1.28]; aree riga -2.93..-1.37,-3.6,-0.4,0.087,1/5
+colon_V,tutte,10,-2.04,0.72,IC95 boot aree: riga [-2.41;-1.67] col [0.29;1.17]; aree riga -2.93..-1.16,-3.8,-1.6,-0.016,6/10
+polmone_Ysub,stroma,5,0.02,-0.05,IC95 boot aree: riga [-0.04;0.07] col [-0.10;-0.00]; aree riga -0.08..0.10,0.0,0.0,0.0,2/5
+polmone_Ysub,tumour,5,-0.02,-0.02,IC95 boot aree: riga [-0.13;0.08] col [-0.07;0.04]; aree riga -0.21..0.09,0.0,0.0,-0.001,3/5
+polmone_Ysub,tutte,10,0.0,-0.03,IC95 boot aree: riga [-0.06;0.05] col [-0.07;0.01]; aree riga -0.21..0.10,0.0,0.0,-0.0,5/10
+colon_Ysub,stroma,5,-0.06,-0.02,IC95 boot aree: riga [-0.11;-0.01] col [-0.14;0.06]; aree riga -0.16..-0.00,0.0,0.0,-0.007,4/5
+colon_Ysub,tumour,5,0.02,-0.05,IC95 boot aree: riga [-0.01;0.07] col [-0.10;0.01]; aree riga -0.03..0.10,0.8,0.0,0.004,0/5
+colon_Ysub,tutte,10,-0.02,-0.03,IC95 boot aree: riga [-0.06;0.02] col [-0.10;0.02]; aree riga -0.16..0.10,0.4,0.0,0.002,4/10

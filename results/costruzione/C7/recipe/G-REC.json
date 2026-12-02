@@ -1,0 +1,152 @@
+{
+ "id": "G-REC",
+ "what": "parametri della ricetta su P2 Space Ranger 3.0.0 contro l'intervallo bootstrap di S2.0 su P2 4.0.1 (A23, regola C2)",
+ "source_ref": "results/S2.0/wfix/S2.0_edges_sections.csv (righe A23, C2); B-380 di docs/BIO_REFERENCES.md",
+ "criterion": "mediana di P2 SR 3.0.0 dentro [lo, hi] di S2.0",
+ "params": {
+  "sigma_e": {
+   "P2_SR300": {
+    "median": 5.271115194171381,
+    "lo": 4.621903439785313,
+    "hi": 6.25893446815796,
+    "n_tiles": 18,
+    "unit": "um"
+   },
+   "S20_P2_SR401": {
+    "median": 4.723658754203147,
+    "lo": 4.49311906847801,
+    "hi": 4.9641952688205295,
+    "n_tiles": 59.0
+   },
+   "inside": false,
+   "ci_inside": false,
+   "ci_overlap": true
+  },
+  "D": {
+   "P2_SR300": {
+    "median": 27.487261294231246,
+    "lo": 11.77188637923869,
+    "hi": 73.56391233491232,
+    "n_tiles": 18,
+    "unit": "um"
+   },
+   "S20_P2_SR401": {
+    "median": 8.936788049047061,
+    "lo": 6.804137660289627,
+    "hi": 12.783855404266156,
+    "n_tiles": 59.0
+   },
+   "inside": false,
+   "ci_inside": false,
+   "ci_overlap": true
+  },
+  "w": {
+   "P2_SR300": {
+    "median": 0.03588467965863434,
+    "lo": 0.02630103295606942,
+    "hi": 0.047806033699842786,
+    "n_tiles": 18,
+    "unit": "frazione"
+   },
+   "S20_P2_SR401": {
+    "median": 0.0397346980989574,
+    "lo": 0.0320882033456646,
+    "hi": 0.0425510382020111,
+    "n_tiles": 59.0
+   },
+   "inside": true,
+   "ci_inside": false,
+   "ci_overlap": true
+  },
+  "ell": {
+   "P2_SR300": {
+    "median": 21.139429465674525,
+    "lo": 16.64131108783835,
+    "hi": 42.486495499888306,
+    "n_tiles": 18,
+    "unit": "um"
+   },
+   "S20_P2_SR401": {
+    "median": 24.730357429038083,
+    "lo": 18.91264954305263,
+    "hi": 36.83436228510424,
+    "n_tiles": 59.0
+   },
+   "inside": true,
+   "ci_inside": false,
+   "ci_overlap": true
+  },
+  "b": {
+   "P2_SR300": {
+    "median": 0.35152991322880545,
+    "lo": 0.24493236262734852,
+    "hi": 0.579713180581066,
+    "n_tiles": 18,
+    "unit": "UMI per bin di 2 um"
+   },
+   "S20_P2_SR401": {
+    "median": 0.3951892904845007,
+    "lo": 0.2622718465801583,
+    "hi": 0.510746188828545,
+    "n_tiles": 59.0
+   },
+   "inside": true,
+   "ci_inside": false,
+   "ci_overlap": true
+  }
+ },
+ "descriptive_registration_offset": {
+  "dr": {
+   "P2_SR300": {
+    "median": -1.7604239088781757,
+    "lo": -2.453547285470265,
+    "hi": -1.337474315536132,
+    "n_tiles": 18,
+    "unit": "um (scarto di registrazione, righe)"
+   },
+   "S20_P2_SR401": {
+    "median": 0.0350939291812807,
+    "lo": -0.3220572294983013,
+    "hi": 0.4306879942143797,
+    "n_tiles": 59.0
+   }
+  },
+  "dc": {
+   "P2_SR300": {
+    "median": 0.2711146935416533,
+    "lo": -0.4014332184840524,
+    "hi": 1.1967718314009934,
+    "n_tiles": 18,
+    "unit": "um (scarto di registrazione, colonne)"
+   },
+   "S20_P2_SR401": {
+    "median": -0.1690388210842127,
+    "lo": -0.4938551197583261,
+    "hi": 0.3408687586379499,
+    "n_tiles": 59.0
+   }
+  },
+  "a": {
+   "P2_SR300": {
+    "median": 1.1055181501004214,
+    "lo": 1.0159425067776588,
+    "hi": 1.150011527288107,
+    "n_tiles": 18,
+    "unit": "scala"
+   },
+   "S20_P2_SR401": {
+    "median": 1.035183933996651,
+    "lo": 1.013379275382819,
+    "hi": 1.0673780611487484,
+    "n_tiles": 59.0
+   }
+  }
+ },
+ "note_b": "il valore 0,197 di REGOLA_C6 (fatti, punto 3) e la tabella dei parametri di S2.0 e' il fondo del vetro lontano di R5 (b_far, A23 run3 0.1971); la b della regola C2 di S2.0 su A23 e' 0.3952. Il cancello usa la b della C2 (stesso adattamento).",
+ "b_far_glass": {
+  "P2_SR300": 0.32230312048611853,
+  "A23_R5_run3": 0.19714853642503777
+ },
+ "n_inside": 3,
+ "pass": false
+}
