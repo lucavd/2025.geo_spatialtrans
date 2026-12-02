@@ -47,17 +47,17 @@ Chiuso: nessun lavoro sul simulatore. Voce più grande in entrambi i tessuti: st
 
 # Prossima mossa
 
-Vincolo di Luca (2026-12-02, chat CF6): «voglio un simulatore generale (specifico del tessuto forse come abbiamo fatto) ma deve essere abbastanza generalizzabile. Senza overfittare». In REGOLA_C6: (1) un meccanismo con la stessa forma per tutti i tessuti, solo i valori per sezione; (2) 2-3 parametri da una ricetta automatica sul bordo e sul fuori tessuto, mai da M-5 o D; (3) braccio di trasferimento: parametri del polmone sul colon; (4) plausibilità: stessa ricetta su sezioni fuori pannello (cervello di topo, rene, fegato di ratto), solo parametri, nessuna misura; spostamento molto diverso fra tessuti = segnale di sovradattamento, la prova si ferma; (5) entra solo se non peggiora oltre il margine polmone, colon, M-3, M-4.
+Vincolo di Luca (CF6, 2026-12-02): «voglio un simulatore generale (specifico del tessuto forse come abbiamo fatto) ma deve essere abbastanza generalizzabile. Senza overfittare». In REGOLA_C6: (1) forma del meccanismo comune; valori nel preset del tessuto scelto dall'utente; sovradattamento = valori buoni solo sulla sezione di esempio: stima su una sezione (P2, metà di sviluppo), giudizio su altre (P1, P5, metà tenuta); il braccio (3) dice se un valore è della tecnologia o del tessuto; (2) 2-3 parametri da una ricetta automatica sul bordo e sul fuori tessuto, mai da M-5 o D; (3) braccio di trasferimento: parametri del polmone sul colon; (4) plausibilità: stessa ricetta su sezioni fuori pannello (cervello di topo, rene, fegato di ratto), solo parametri: spostamento molto diverso fra tessuti = sovradattamento, stop; (5) entra solo se non peggiora oltre il margine polmone, colon, M-3, M-4.
 
-Luca 2026-12-02 (CF6): numeri firmati; prima di scrivere una prova pre-registrata (fase costruzione, budget 2). Sessione C6 (nuova chat): cercare l'esistente (spostamento laterale e fondo in Visium HD: articoli, bin2cell, SpotClean, Oliveira 2025); rileggere perché il riesame Parte B chiuse la taratura dello spostamento (`docs/riesame/CHIUSURA_GENERATORE.md`); diagnostica sul vero: disaccordo di M-5 nei nuclei linfoidi contro UMI del nucleo e vicini; stimare nucleo di spostamento e fondo dal bordo e dal fuori tessuto di H2 e P2 (mai da M-5); scrivere REGOLA_C6 (braccio Ysub+sf, esiti su A1 polmone e colon, voci M-3, M-4, M-5, controprove) e farla approvare. C7: corsa unica, giudizio, poi le decisioni 1-3 di G-GEN e `cancello --fase scrittura`.
+Luca 2026-12-02 (CF6): numeri firmati; prima di scrivere una prova pre-registrata (fase costruzione, budget 2). Sessione C6 (nuova chat): cercare l'esistente (spostamento e fondo in Visium HD); rileggere perché il riesame Parte B chiuse la taratura dello spostamento (`docs/riesame/CHIUSURA_GENERATORE.md`); diagnostica sul vero: disaccordo di M-5 nei nuclei linfoidi contro UMI del nucleo e vicini; stimare nucleo di spostamento e fondo dal bordo e dal fuori tessuto di H2 e P2 (mai da M-5); scrivere REGOLA_C6 (braccio Ysub+sf, esiti su polmone e colon, voci M-3, M-4, M-5) da approvare. C7: corsa unica, giudizio, poi le decisioni 1-3 di G-GEN e `cancello --fase scrittura`.
 
 # Aperti
 
-- Fase costruzione rientrata dopo la conferma: lo strumento conta anche C1-C5, quindi budget registrato 7 = 5 + 2 firmate (C6, C7). Allarme BUDGET atteso solo dopo C7.
+- Fase costruzione rientrata dopo la conferma: lo strumento conta anche C1-C5, quindi budget registrato 7 = 5 + 2 firmate (C6, C7).
 
-- `tools/progetto.py` legge solo `results/misura.json` (sviluppo): CF3-CF6 chiuse come infrastruttura; i numeri della conferma stanno in `results/conferma/esiti.json`, `results/generalita/D_generalita.json` e nelle pagine G3, G-GEN.
+- `tools/progetto.py` legge solo `results/misura.json` (sviluppo): CF3-CF6 chiuse come infrastruttura; numeri della conferma in `esiti.json`, `D_generalita.json`, G3, G-GEN.
 - `results/F3.2/sheets/` non tracciato (PNG del 18-19 novembre): lasciato com'è.
 - DEC-093 R-8 scrive 18 107 geni comuni 3.0.0/4.0.1, dai file 18 024: fonte non trovata (INVENTARIO_CG).
 - `tools/okf.py check` rosso da SC1.
 - `.venv-enact` non ricostruibile da script; modelli CellTypist in `~/.celltypist`.
-- Cartelle di prova non usate per numeri: `C4_costr_dev`, `C5_costr_dev`, `C5_full_dev`, `CF_frozen_dev`, `CG_frozen_check`, `CG_run/ref_hlca_check`.
+- Cartelle di prova senza numeri: `*_dev`, `CG_frozen_check`, `CG_run/ref_hlca_check`.
