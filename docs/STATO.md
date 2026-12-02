@@ -3,61 +3,54 @@ type: State
 title: "Stato di geo_spatialtrans"
 description: "Memoria fra le sessioni: fase, dati, numeri, bilancio dell'errore, minacce, strade fallite, prossima mossa."
 status: draft
-generated: { by: geo-agent/progetto-master, at: 2026-12-02T15:40:00+01:00 }
+generated: { by: geo-agent/progetto-master, at: 2026-12-02T19:45:00+01:00 }
 ---
 # Fase
 
-Conferma, 6 di 6: finita. Polmone (conferma 1-3): esito A′, `docs/conferma/G3.md`. Colon (conferma 4-6, `docs/generalita/REGOLA_CG.md`): corsa unica `CG_run.sh run` 2026-12-02 11:26:55-15:05:38, EXIT=0, 80/80 unità; esito B; pagina `docs/generalita/G-GEN.md` (pi_approval pending). Luca (CF6): numeri firmati, prima una prova su spostamento e fondo (costruzione, 2 sessioni); messaggio, scrittura e rivista dopo.
+Costruzione rientrata dopo la conferma (CF6, Luca): 2 sessioni per la prova su spostamento e fondo. C6 chiusa: diagnostica, esistente, regola `docs/costruzione/REGOLA_C6.md` (pi_approval pending). C7: corsa unica e giudizio, poi decisioni 1-3 di `docs/generalita/G-GEN.md` e `cancello --fase scrittura`. Conferma: polmone A′ (`docs/conferma/G3.md`), colon B (G-GEN).
 
 # Dati
 
-- Polmone 10x (CG000709, 1 blocco, 1 donatore): H1, H2, X1 in `/mnt/micron/geo_spatialtrans/data_lung/`; metà tenuta da parte letta (conferma). X2 mai registrata.
-- Colon 10x: P2 taratura; P1 e P5 letti in conferma 5 (contatore 3 su 3): ora dati di taratura (DEC-093 R-6). Nessun dato nascosto resta.
-- Uscite: `CF_run/`, `CG_run/` su micron; tabelle `results/conferma/`, `results/generalita/`.
+- Polmone 10x (CG000709, 1 donatore): H1, H2, X1 in `/mnt/micron/geo_spatialtrans/data_lung/`; H2 ha matrice grezza 2 µm e H&E (`H2/visium/binned`), ingresso della ricetta di C7.
+- Colon 10x: P2 taratura (`data_bridge/CRC_P2_SR300`; SR 4.0.1 in `data_real`, stesso vetrino di R5/S2.0); P1, P5 letti (DEC-093 R-6). Nessun dato nascosto resta.
+- Uscite: `CF_run/`, `CG_run/` su micron (in CG_run le aree P2 hanno anche il nome `H2_*`: export.json, section P2); tabelle `results/conferma/`, `results/generalita/`, `results/costruzione/C6/`.
 
-# Numeri dell'articolo
+# Numeri dell'articolo (firmati)
 
-Polmone (catena L, tumore + stroma): pavimento′ 2,443, tetto′ 0,760, soglia′ 1,760; A1 D(Ysub′) 0,371 (−0,426; 1,434) regge; A2 incerta; A4 U regge, C non misurabile; A5 −0,400 ± 0,052 non regge.
-
-Colon (`results/generalita/D_generalita.json`): pavimento_c 3,085 (2,749; 3,514), tetto_c 0,736 (−0,306; 1,681), soglia_c 1,736; D(Ysub) 1,286 (0,779; 2,308) incerta; Ysub − B −1,800, w 0,957: batte il banale (200/200 semi); Ylung − Ysub −0,012, w 0,133: profilo del polmone si trasferisce. Sensibilità: solo P1 regge, solo P5 non regge, δ 0,5 incerta. C-4 indeterminata (1,311, w 1,836); CP-PAT passa; CP-REF passa. G-REV 29 valori, 4,4e-16.
+Polmone: pavimento′ 2,443, tetto′ 0,760, soglia′ 1,760; A1 D(Ysub′) 0,371 (−0,426; 1,434) regge; A2 incerta; A4 U regge, C non misurabile; A5 −0,400 ± 0,052 non regge.
+Colon (`results/generalita/D_generalita.json`): pavimento_c 3,085, tetto_c 0,736, soglia_c 1,736; D(Ysub) 1,286 (0,779; 2,308) incerta; Ysub − B −1,800 batte il banale; Ylung − Ysub −0,012: profilo trasferibile.
 
 # Metro
 
-Congelato: `S3c_D.py`, B = 2000, seme 20261123, (ii), f = 1,584. Sul colon i controlli interni G-ID e CP-perm falliscono per costruzione (T con due pazienti, nessuna omologia): G-GEN «Dichiarazioni» 1, verifica in `tools/generalita/CG_post.py`. `results/misura.json` resta quello di sviluppo.
+Congelato: `S3c_D.py`, B = 2000, seme 20261123, (ii), f = 1,584. `results/misura.json` resta quello di sviluppo; `progetto.py` non vede i numeri della conferma (CF3-CF6, C6 chiuse come infrastruttura).
 
 # Bilancio dell'errore
 
-Chiuso: nessun lavoro sul simulatore. Voce più grande in entrambi i tessuti: stroma M-5 (concordanza tipo RCTD e nucleo): polmone in sviluppo 70 % di A1; colon voce di Ysub 4,15.
+Voce più grande in entrambi i tessuti: stroma M-5. Ysub contro vero (media 5 aree): polmone stroma M-5 0,840 contro 0,567, colon 0,960 contro 0,799. Diagnostica C6 (`tools/costruzione/C6_diag.py`): il disaccordo dipende dai vicini di altro tipo più sul vero che su Ysub in 3 casi su 8, in nessuno meno; non dipende dagli UMI del nucleo: lo spostamento è una spiegazione parziale.
 
 # Minacce alla validità
 
-1. Un donatore sul polmone; sul colon tetto dipendente dal paziente (T1 1,669, T5 −0,373).
+1. Un donatore sul polmone; sul colon tetto dipendente dal paziente.
 2. Scala h: con h di sviluppo A1 sul polmone è incerta (1,118).
 3. A4 solo con U: CellTypist non discrimina.
-4. A5 sul coseno grezzo dipende dal volume dei conteggi (CP-shuf); la misura è il guadagno.
-5. Pochi punti: 5 aree per tessuto; C-4 sul colon indeterminata.
+4. C7: lo spostamento abbassa M-4 (polmone già sotto il vero, 0,550 contro 0,671) e alza M-3 (colon stroma già sopra, 0,434 contro 0,395).
+5. Pochi punti: 5 aree per tessuto.
 
 # Strade fallite
 
-- Generatore dello strato cellulare (colon, vecchia catena): 7,83 contro 7,77 del banale.
-- Tetto di S3 su aree non omologhe; A3 su X1; X2 non registrabile; fase per X1.
-- A5 con il coseno grezzo (S8); LuCA come rimedio ai tipi tumorali (S9).
-- Rapporto nucleo/resto per M-1 (C1). Miscela dei profili per cellula (C2).
-- Nuclei veri della sorgente per A5 (C4). C5: la verità indipendente non toglie il legame fra conteggi e guadagno.
+- Generatore dello strato cellulare: 7,83 contro 7,77 del banale (riesame B). La taratura dello spostamento chiusa lì non fu mai provata da sola (XC, XC2 mai calcolati: XD-23).
+- Tetto di S3 su aree non omologhe; A3 su X1; X2 non registrabile.
+- A5 con il coseno grezzo (S8); LuCA per i tipi tumorali (S9); nuclei veri per A5 (C4); verità indipendente (C5).
+- Rapporto nucleo/resto per M-1 (C1). Miscela dei profili (C2: M-5 giù, M-3 sopra il vero).
 
 # Prossima mossa
 
-Vincolo di Luca (CF6, 2026-12-02): «voglio un simulatore generale (specifico del tessuto forse come abbiamo fatto) ma deve essere abbastanza generalizzabile. Senza overfittare». In REGOLA_C6: (1) forma del meccanismo comune; valori nel preset del tessuto scelto dall'utente; sovradattamento = valori buoni solo sulla sezione di esempio: stima su una sezione (P2, metà di sviluppo), giudizio su altre (P1, P5, metà tenuta); il braccio (3) dice se un valore è della tecnologia o del tessuto; (2) 2-3 parametri da una ricetta automatica sul bordo e sul fuori tessuto, mai da M-5 o D; (3) braccio di trasferimento: parametri del polmone sul colon; (4) plausibilità: stessa ricetta su sezioni fuori pannello (cervello di topo, rene, fegato di ratto), solo parametri: spostamento molto diverso fra tessuti = sovradattamento, stop; (5) entra solo se non peggiora oltre il margine polmone, colon, M-3, M-4.
-
-Luca 2026-12-02 (CF6): numeri firmati; prima di scrivere una prova pre-registrata (fase costruzione, budget 2). Sessione C6 (nuova chat): cercare l'esistente (spostamento e fondo in Visium HD); rileggere perché il riesame Parte B chiuse la taratura dello spostamento (`docs/riesame/CHIUSURA_GENERATORE.md`); diagnostica sul vero: disaccordo di M-5 nei nuclei linfoidi contro UMI del nucleo e vicini; stimare nucleo di spostamento e fondo dal bordo e dal fuori tessuto di H2 e P2 (mai da M-5); scrivere REGOLA_C6 (braccio Ysub+sf, esiti su polmone e colon, voci M-3, M-4, M-5) da approvare. C7: corsa unica, giudizio, poi le decisioni 1-3 di G-GEN e `cancello --fase scrittura`.
+C7 (nuova chat), solo dopo l'ok di Luca su REGOLA_C6 (riapertura dello spostamento, margine di G-PLAUS, costo circa 5-6 h a 20 processi). Ordine: (1) ricetta R5/S2.0 con i soli percorsi nuovi su H2 e P2 SR 3.0.0; G-REC, G-PLAUS; (2) simulatore dello spostamento su Ysub (UMI per UMI, nucleo C-2, fondo b) e G-CODE prima di ogni braccio; (3) bracci Ysf, Ysf_tr, Ysf_half, Ybg sulle 10 + 10 aree, catena e metro congelati; (4) G-MD5, G-REV, regole 1-5; (5) pagina di esito, poi decisioni di G-GEN e cancello verso la scrittura. Kernel R5: verificare nel codice se E(ℓ) è radiale e la quota oltre 10 µm (stima a mano 3-4 % sul colon, contro meno dell'1,5 % della nota 10x).
 
 # Aperti
 
-- Fase costruzione rientrata dopo la conferma: lo strumento conta anche C1-C5, quindi budget registrato 7 = 5 + 2 firmate (C6, C7).
-
-- `tools/progetto.py` legge solo `results/misura.json` (sviluppo): CF3-CF6 chiuse come infrastruttura; numeri della conferma in `esiti.json`, `D_generalita.json`, G3, G-GEN.
-- `results/F3.2/sheets/` non tracciato (PNG del 18-19 novembre): lasciato com'è.
-- DEC-093 R-8 scrive 18 107 geni comuni 3.0.0/4.0.1, dai file 18 024: fonte non trovata (INVENTARIO_CG).
+- Budget registrato 7 = 5 + 2 (C6, C7).
+- DEC-093 R-8: 18 107 geni comuni dichiarati, 18 024 dai file; fonte non trovata.
 - `tools/okf.py check` rosso da SC1.
 - `.venv-enact` non ricostruibile da script; modelli CellTypist in `~/.celltypist`.
-- Cartelle di prova senza numeri: `*_dev`, `CG_frozen_check`, `CG_run/ref_hlca_check`.
+- Non tracciati: `results/F3.2/sheets/` (PNG 18-19 novembre).
