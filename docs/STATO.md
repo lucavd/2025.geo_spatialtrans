@@ -45,7 +45,7 @@ Voce più grande in entrambi i tessuti: stroma M-5. Ysub contro vero (media 5 ar
 
 # Prossima mossa
 
-C7 (nuova chat), solo dopo l'ok di Luca su REGOLA_C6 (riapertura dello spostamento, margine di G-PLAUS, costo circa 5-6 h a 20 processi). Ordine: (1) ricetta R5/S2.0 con i soli percorsi nuovi su H2 e P2 SR 3.0.0; G-REC, G-PLAUS; (2) simulatore dello spostamento su Ysub (UMI per UMI, nucleo C-2, fondo b) e G-CODE prima di ogni braccio; (3) bracci Ysf, Ysf_tr, Ysf_half, Ybg sulle 10 + 10 aree, catena e metro congelati; (4) G-MD5, G-REV, regole 1-5; (5) pagina di esito, poi decisioni di G-GEN e cancello verso la scrittura. Kernel R5: verificare nel codice se E(ℓ) è radiale e la quota oltre 10 µm (stima a mano 3-4 % sul colon, contro meno dell'1,5 % della nota 10x).
+C7 (nuova chat): REGOLA_C6 approvata (spostamento riaperto, G-PLAUS sui 5 tessuti, rene e fegato sigillati, 5-6 h a 20 processi). Ordine: (1) ricetta R5/S2.0 con i soli percorsi nuovi su H2 e P2 SR 3.0.0; G-REC, G-PLAUS; (2) simulatore dello spostamento su Ysub (UMI per UMI, nucleo C-2, fondo b) e G-CODE prima di ogni braccio; (3) bracci Ysf, Ysf_tr, Ysf_half, Ybg sulle 10 + 10 aree, catena e metro congelati; (4) G-MD5, G-REV, regole 1-5; (5) pagina di esito, poi decisioni di G-GEN e cancello verso la scrittura. Kernel R5: verificare nel codice se E(ℓ) è radiale e la quota oltre 10 µm (stima a mano 3-4 % sul colon, contro meno dell'1,5 % della nota 10x).
 
 # Aperti
 

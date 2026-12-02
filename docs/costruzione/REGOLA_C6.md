@@ -2,9 +2,9 @@
 type: Rule
 title: "Costruzione 6-7: spostamento dei trascritti e fondo, regola scritta prima"
 description: "Prova pre-registrata chiesta da Luca a CF6: aggiungere al simulatore congelato lo spostamento dei trascritti e il fondo, con parametri dalla ricetta automatica dei bordi, giudicata una volta su polmone e colon."
-status: draft
+status: stable
 generated: { by: geo-agent/progetto-master, at: 2026-12-02T19:30:00+01:00 }
-pi_approval: pending
+pi_approval: { by: human:luca-vedovelli, at: 2026-12-02, evidence: "in chat, risposta alle due decisioni del riassunto di C6: «ok ai due punti» (1: riaprire lo spostamento con questa prova, costo circa 5-6 h a 20 processi; 2: G-PLAUS sui 5 tessuti del pannello, rene e fegato restano sigillati)" }
 sources:
   - id: ggen
     resource: "/generalita/G-GEN.md"
@@ -46,7 +46,7 @@ Catena congelata (bin2cell, RCTD con HLCA o riferimento del colon, `S3_table.py`
 |---|---|---|
 | G-CODE | batteria di test: nucleo normalizzato; con w = 0, σ → 0, b = 0 l'uscita è identica a Ysub; nuclei, tipi, territori identici a Ysub; su un bordo sintetico prodotto dal simulatore l'adattatore di R5 ritrova w entro 0,01 e ℓ, σ_e entro il 10 %; 4 mutanti (nucleo non normalizzato, coda ignorata, fondo su geni uniformi, peso di bordo invertito) rilevati | tutti PASS |
 | G-REC | la ricetta rifatta su P2 Space Ranger 3.0.0 ritrova σ_e, D, w, ℓ, b dentro l'intervallo bootstrap di S2.0 su P2 4.0.1 | dentro |
-| G-PLAUS | parametri del polmone dentro l'intervallo dei 5 tessuti del pannello allargato dai loro intervalli bootstrap (oggi w 0,040-0,112, ℓ 24,7-41,5 µm, σ_e 4,49-6,23 µm, D 6,9-24,8 µm); da approvare da Luca | dentro, altrimenti stop: la ricetta non è stabile |
+| G-PLAUS | parametri del polmone dentro l'intervallo dei 5 tessuti del pannello allargato dai loro intervalli bootstrap (oggi w 0,040-0,112, ℓ 24,7-41,5 µm, σ_e 4,49-6,23 µm, D 6,9-24,8 µm); approvato da Luca il 2026-12-02; rene e fegato non si aprono | dentro, altrimenti stop: la ricetta non è stabile |
 | G-MD5 | md5 di ogni file letto, prima e dopo | identità |
 | G-REV | un sotto-agente senza storia ricalcola dalle tabelle le differenze appaiate e le voci | entro 1e-9 |
 

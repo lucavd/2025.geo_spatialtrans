@@ -54,7 +54,7 @@ Scommessa 2; sonda 5; costruzione 5 (G1); conferma 2; scrittura firmata a G3.
 
 # Decisioni del PI
 
-- 2026-11-20 (SC2): polmone 10x dopo Xenium, cancello sulla registrazione, riserva il colon; G0: sonda 5.
+- 2026-11-20 (SC2): polmone 10x, riserva il colon; G0: sonda 5.
 - 2026-11-21 (S1): X2, metro più preciso.
 - 2026-11-23 (S3-S3c): h senza κ, aree omologhe H1-H2, metà nascosta solo in H2; sonda a 7.
 - 2026-11-25 (S6): δ = 1 h (RIESAME_C §1.4); sonda a 9.
@@ -66,3 +66,4 @@ Scommessa 2; sonda 5; costruzione 5 (G1); conferma 2; scrittura firmata a G3.
 - 2026-12-02 (G3): «ok alla prova»: conferma A′; colon prima di scrivere (conferma a 6).
 - 2026-12-02 (CF4): riferimento colon senza pazienti Visium HD.
 - 2026-12-02 (CF6): numeri firmati; prova su spostamento e fondo, generale, senza sovradattamento (2 sessioni).
+- 2026-12-02 (C6): «ok ai due punti»: REGOLA_C6, spostamento riaperto; plausibilità sui 5 tessuti, rene e fegato sigillati.
