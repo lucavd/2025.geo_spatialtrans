@@ -1,0 +1,328 @@
+{
+ "script": "tools/generalita/CG_post.py",
+ "GID_Tmean": {
+  "cells": [
+   {
+    "A": "tumour",
+    "measure": "M1",
+    "q_perm_mean": -0.8911812162111218,
+    "q_indep_Tmean": -0.8911812162111219,
+    "rel_dev": 1.2457881791374555e-16
+   },
+   {
+    "A": "tumour",
+    "measure": "M2",
+    "q_perm_mean": -0.6848639707581192,
+    "q_indep_Tmean": -0.6848639707581193,
+    "rel_dev": 1.6210854593448394e-16
+   },
+   {
+    "A": "tumour",
+    "measure": "M3",
+    "q_perm_mean": 0.8536400496530698,
+    "q_indep_Tmean": 0.8536400496530674,
+    "rel_dev": 2.8612653016549664e-15
+   },
+   {
+    "A": "tumour",
+    "measure": "M4",
+    "q_perm_mean": 0.00997777657034323,
+    "q_indep_Tmean": 0.009977776570333934,
+    "rel_dev": 9.317088874689624e-13
+   },
+   {
+    "A": "tumour",
+    "measure": "M5",
+    "q_perm_mean": -0.7679164620469996,
+    "q_indep_Tmean": -0.7679164620469988,
+    "rel_dev": 1.0120321098026483e-15
+   },
+   {
+    "A": "tumour",
+    "measure": "M6",
+    "q_perm_mean": -0.5140693891953155,
+    "q_indep_Tmean": -0.5140693891953154,
+    "rel_dev": 2.1596754211780906e-16
+   },
+   {
+    "A": "stroma",
+    "measure": "M1",
+    "q_perm_mean": 0.0014228169155866813,
+    "q_indep_Tmean": 0.0014228169155852928,
+    "rel_dev": 9.758313152425446e-13
+   },
+   {
+    "A": "stroma",
+    "measure": "M2",
+    "q_perm_mean": 10.609936101918041,
+    "q_indep_Tmean": 10.609936101918041,
+    "rel_dev": 0.0
+   },
+   {
+    "A": "stroma",
+    "measure": "M3",
+    "q_perm_mean": -0.06764485493505461,
+    "q_indep_Tmean": -0.06764485493505493,
+    "rel_dev": 4.7186015830203554e-15
+   },
+   {
+    "A": "stroma",
+    "measure": "M4",
+    "q_perm_mean": -0.8652240672495746,
+    "q_indep_Tmean": -0.8652240672495752,
+    "rel_dev": 7.698974635468001e-16
+   },
+   {
+    "A": "stroma",
+    "measure": "M5",
+    "q_perm_mean": -0.3801129875688041,
+    "q_indep_Tmean": -0.380112987568803,
+    "rel_dev": 2.774732534501965e-15
+   },
+   {
+    "A": "stroma",
+    "measure": "M6",
+    "q_perm_mean": -0.08067069949944601,
+    "q_indep_Tmean": -0.08067069949944547,
+    "rel_dev": 6.709173564417701e-15
+   }
+  ],
+  "max_rel_dev": 9.758313152425446e-13,
+  "pass": true
+ },
+ "seed_robustness": {
+  "point_D": {
+   "T": 0.7356094489074563,
+   "B": 3.085368932736992,
+   "P": 2.0463161696106162,
+   "Ysub": 1.2858613566050912,
+   "Ylung": 1.2742711268806215
+  },
+  "n_seeds": 200,
+  "B": 2000,
+  "rule2": {
+   "d": -1.7995075761319008,
+   "w_min": 0.9077135301445147,
+   "w_max": 1.0025759091085833,
+   "n_beats_trivial": 200
+  },
+  "C4": {
+   "d": 1.31070672070316,
+   "w_min": 1.7322390596202832,
+   "w_max": 1.968769252605309,
+   "outcomes": {
+    "undetermined": 200
+   }
+  }
+ },
+ "G_REV": {
+  "n_values": 29,
+  "max_abs_diff": 4.440892098500626e-16,
+  "pass": true,
+  "values": [
+   {
+    "group": "tumour+stroma",
+    "arm": "P",
+    "grev": 2.046316169610616,
+    "metro": 2.0463161696106162,
+    "absdiff": 4.440892098500626e-16
+   },
+   {
+    "group": "tumour+stroma",
+    "arm": "Ysub",
+    "grev": 1.2858613566050912,
+    "metro": 1.2858613566050912,
+    "absdiff": 0.0
+   },
+   {
+    "group": "tumour+stroma",
+    "arm": "Ylung",
+    "grev": 1.2742711268806215,
+    "metro": 1.2742711268806215,
+    "absdiff": 0.0
+   },
+   {
+    "group": "tumour+stroma",
+    "arm": "B",
+    "grev": 3.085368932736992,
+    "metro": 3.085368932736992,
+    "absdiff": 0.0
+   },
+   {
+    "group": "tumour+stroma",
+    "arm": "B0",
+    "grev": 3.0916076598136266,
+    "metro": 3.0916076598136266,
+    "absdiff": 0.0
+   },
+   {
+    "group": "tumour+stroma",
+    "arm": "B1",
+    "grev": 3.0788468503542803,
+    "metro": 3.0788468503542803,
+    "absdiff": 0.0
+   },
+   {
+    "group": "tumour+stroma",
+    "arm": "T",
+    "grev": 0.7356094489074562,
+    "metro": 0.7356094489074563,
+    "absdiff": 1.1102230246251565e-16
+   },
+   {
+    "group": "tumour+stroma",
+    "arm": "T1",
+    "grev": 1.6688732657144558,
+    "metro": 1.6688732657144558,
+    "absdiff": 0.0
+   },
+   {
+    "group": "tumour+stroma",
+    "arm": "T5",
+    "grev": -0.3727628832984316,
+    "metro": -0.37276288329843166,
+    "absdiff": 5.551115123125783e-17
+   },
+   {
+    "group": "tumour",
+    "arm": "P",
+    "grev": 2.2849598126740087,
+    "metro": 2.284959812674009,
+    "absdiff": 4.440892098500626e-16
+   },
+   {
+    "group": "tumour",
+    "arm": "Ysub",
+    "grev": 0.9553224378328709,
+    "metro": 0.9553224378328709,
+    "absdiff": 0.0
+   },
+   {
+    "group": "tumour",
+    "arm": "Ylung",
+    "grev": 0.7573071212817988,
+    "metro": 0.7573071212817989,
+    "absdiff": 1.1102230246251565e-16
+   },
+   {
+    "group": "tumour",
+    "arm": "B",
+    "grev": 3.742595062093281,
+    "metro": 3.7425950620932813,
+    "absdiff": 4.440892098500626e-16
+   },
+   {
+    "group": "tumour",
+    "arm": "B0",
+    "grev": 3.7526444802163454,
+    "metro": 3.752644480216346,
+    "absdiff": 4.440892098500626e-16
+   },
+   {
+    "group": "tumour",
+    "arm": "B1",
+    "grev": 3.732367105010552,
+    "metro": 3.7323671050105514,
+    "absdiff": 4.440892098500626e-16
+   },
+   {
+    "group": "tumour",
+    "arm": "T",
+    "grev": -0.6909585825498435,
+    "metro": -0.6909585825498437,
+    "absdiff": 1.1102230246251565e-16
+   },
+   {
+    "group": "tumour",
+    "arm": "T1",
+    "grev": 0.974973853063536,
+    "metro": 0.9749738530635359,
+    "absdiff": 1.1102230246251565e-16
+   },
+   {
+    "group": "tumour",
+    "arm": "T5",
+    "grev": -0.270060229277061,
+    "metro": -0.270060229277061,
+    "absdiff": 0.0
+   },
+   {
+    "group": "stroma",
+    "arm": "P",
+    "grev": 1.7758880557300023,
+    "metro": 1.7758880557300023,
+    "absdiff": 0.0
+   },
+   {
+    "group": "stroma",
+    "arm": "Ysub",
+    "grev": 1.5473325100293187,
+    "metro": 1.547332510029319,
+    "absdiff": 2.220446049250313e-16
+   },
+   {
+    "group": "stroma",
+    "arm": "Ylung",
+    "grev": 1.635243019755502,
+    "metro": 1.635243019755502,
+    "absdiff": 0.0
+   },
+   {
+    "group": "stroma",
+    "arm": "B",
+    "grev": 2.24320866247262,
+    "metro": 2.24320866247262,
+    "absdiff": 0.0
+   },
+   {
+    "group": "stroma",
+    "arm": "B0",
+    "grev": 2.2435987273882927,
+    "metro": 2.2435987273882927,
+    "absdiff": 0.0
+   },
+   {
+    "group": "stroma",
+    "arm": "B1",
+    "grev": 2.242327284164402,
+    "metro": 2.242327284164402,
+    "absdiff": 0.0
+   },
+   {
+    "group": "stroma",
+    "arm": "T",
+    "grev": 1.2488659997946745,
+    "metro": 1.2488659997946745,
+    "absdiff": 0.0
+   },
+   {
+    "group": "stroma",
+    "arm": "T1",
+    "grev": 2.149349189842197,
+    "metro": 2.149349189842197,
+    "absdiff": 0.0
+   },
+   {
+    "group": "stroma",
+    "arm": "T5",
+    "grev": -0.452738121757757,
+    "metro": -0.4527381217577571,
+    "absdiff": 5.551115123125783e-17
+   },
+   {
+    "group": "tumour+stroma",
+    "arm": "delta_Ysub_B",
+    "grev": -1.7995075761319008,
+    "metro": -1.7995075761319008,
+    "absdiff": 0.0
+   },
+   {
+    "group": "tumour+stroma",
+    "arm": "delta_Ylung_Ysub",
+    "grev": -0.011590229724469658,
+    "metro": -0.011590229724469658,
+    "absdiff": 0.0
+   }
+  ]
+ }
+}

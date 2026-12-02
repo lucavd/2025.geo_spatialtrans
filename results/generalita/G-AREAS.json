@@ -1,0 +1,77 @@
+{
+ "G-AREAS": {
+  "pass": true,
+  "n_sections_pass": 3,
+  "by_section": [
+   {
+    "section": "P2",
+    "n": 10,
+    "n_tumour": 5,
+    "n_stroma": 5,
+    "disjoint": true,
+    "side_750": true,
+    "coverage_ok": true,
+    "relax_levels": [
+     2
+    ],
+    "coverage_min": [
+     0.9
+    ],
+    "n_flag_wrong_side": 0,
+    "m_um": 3540.0,
+    "n_bins_read": 545913,
+    "missing_E": [
+     "KRT18"
+    ],
+    "missing_S": [],
+    "pass": true
+   },
+   {
+    "section": "P1",
+    "n": 10,
+    "n_tumour": 5,
+    "n_stroma": 5,
+    "disjoint": true,
+    "side_750": true,
+    "coverage_ok": true,
+    "relax_levels": [
+     2
+    ],
+    "coverage_min": [
+     0.9
+    ],
+    "n_flag_wrong_side": 0,
+    "m_um": 4116.0,
+    "n_bins_read": 507684,
+    "missing_E": [
+     "KRT18"
+    ],
+    "missing_S": [],
+    "pass": true
+   },
+   {
+    "section": "P5",
+    "n": 10,
+    "n_tumour": 5,
+    "n_stroma": 5,
+    "disjoint": true,
+    "side_750": true,
+    "coverage_ok": true,
+    "relax_levels": [
+     2
+    ],
+    "coverage_min": [
+     0.9
+    ],
+    "n_flag_wrong_side": 0,
+    "m_um": 2676.0,
+    "n_bins_read": 541968,
+    "missing_E": [
+     "KRT18"
+    ],
+    "missing_S": [],
+    "pass": true
+   }
+  ]
+ }
+}

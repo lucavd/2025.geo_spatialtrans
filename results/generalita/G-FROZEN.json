@@ -1,0 +1,54 @@
+{
+ "pass": true,
+ "n": 41,
+ "n_ok": 41,
+ "rule_commit": "8f0a709",
+ "failing": [],
+ "by_group": [
+  {
+   "group": "B H2_tumour_1_k0",
+   "sum": 4,
+   "count": 4
+  },
+  {
+   "group": "P H2_tumour_1",
+   "sum": 2,
+   "count": 2
+  },
+  {
+   "group": "Ysub H2_tumour_1_k0",
+   "sum": 10,
+   "count": 10
+  },
+  {
+   "group": "aree (exec)",
+   "sum": 1,
+   "count": 1
+  },
+  {
+   "group": "catena H2c_tumour_1",
+   "sum": 9,
+   "count": 9
+  },
+  {
+   "group": "esportazione V H2_tumour_1",
+   "sum": 7,
+   "count": 7
+  },
+  {
+   "group": "parametri di B",
+   "sum": 4,
+   "count": 4
+  },
+  {
+   "group": "parte 1",
+   "sum": 2,
+   "count": 2
+  },
+  {
+   "group": "profilo intorno al nucleo",
+   "sum": 2,
+   "count": 2
+  }
+ ]
+}
