@@ -4,7 +4,7 @@ title: "Prova di generalità sul tumore del colon: la ricetta congelata del polm
 description: "Regola scritta e committata prima di leggere l'espressione delle aree del colon con la catena congelata: dati, riferimento, aree, bracci, metro, esiti, cancelli, controprove, attese."
 status: draft
 generated: { by: geo-agent/progetto-master, at: 2026-12-02T11:30:00+01:00 }
-pi_approval: pending
+pi_approval: { by: human:luca-vedovelli, at: 2026-12-02T11:45:00+01:00, evidence: "conferma 4, in chat: «Solo i pazienti senza Visium HD (Recommended)» fra due opzioni (l'altra: tutti i pazienti dell'atlante)" }
 sources:
   - { id: prop, path: docs/generalita/PROPOSTA_generalita.md }
   - { id: g3, path: docs/conferma/G3.md }
@@ -17,7 +17,7 @@ sources:
 ---
 # Perché
 
-G3 (2026-12-02, Luca: «ok alla prova»)[^g3]: prova di generalità sul tumore del colon prima della scrittura, come la proposta[^prop]. Questa è l'unica pre-registrazione della prova. Dopo il commit nessuna parte cambia, salvo la riga «Da approvare» qui sotto, che Luca decide prima di ogni lettura di espressione con la catena. Un errore trovato dopo si scrive come tale e l'esito si giudica con la regola com'era.
+G3 (2026-12-02, Luca: «ok alla prova»)[^g3]: prova di generalità sul tumore del colon prima della scrittura, come la proposta[^prop]. Questa è l'unica pre-registrazione della prova. Dopo il commit nessuna parte cambia, salvo la scelta del riferimento, approvata da Luca prima di ogni lettura di espressione con la catena (sezione «Approvato»). Un errore trovato dopo si scrive come tale e l'esito si giudica con la regola com'era.
 
 # Che cosa è cambiato rispetto alla proposta (fatti, inventario del 2026-12-02)[^inv]
 
@@ -42,7 +42,9 @@ G3 (2026-12-02, Luca: «ok alla prova»)[^g3]: prova di generalità sul tumore d
 
 Costruttore nuovo `tools/generalita/CG_reference.py`: legge l'atlante Chromium Flex del colon (Oliveira et al. 2025, stesso studio 10x, `S2.2/atlas/crc/`), tiene le cellule con QCFilter = Keep, usa le etichette Level1 (9 tipi: Tumor, Intestinal Epithelial, Fibroblast, Smooth Muscle, Endothelial, Myeloid, T cells, B cells, Neuronal) e per il resto chiama le funzioni di `S3_reference.py` invariate (al più 3000 cellule per tipo, tipi con almeno 25 cellule, cellule con almeno 20 UMI, marcatori = primi 50 per lfc con media ≥ 1 CP10k, seme di `S3_reference.py`). File con i nomi attesi dalla catena (`ref_L_*`, `markers_L.csv`) in una radice propria.
 
-## Da approvare (Luca), prima di ogni lettura
+## Approvato (Luca, 2026-12-02, prima di ogni lettura)
+
+Scelta: «Solo i pazienti senza Visium HD (Recommended)». Testo della domanda com'era:
 
 Quali pazienti del Flex entrano nel riferimento. Raccomandazione: solo i pazienti senza Visium HD (P3 tumore, P3 sano, P4 tumore; da 1 446 a 33 554 cellule per tipo). È l'analogo dell'atlante del polmone, che non contiene il donatore delle sezioni. Alternativa: tutti i pazienti (più cellule, ma il riferimento contiene le cellule degli stessi tumori che si confrontano).
 
