@@ -59,3 +59,4 @@ C9 (ultima del budget): regola scritta prima per lo spostamento sopra Yreg (o Ys
 - `.venv-enact` non ricostruibile da script; modelli CellTypist in `~/.celltypist`.
 - Non tracciati: `results/F3.2/sheets/` (PNG 18-19 novembre).
 - REGOLA_C6 punto 3: b = 0,197 è il fondo del vetro lontano, non la b della C2 (0,395).
+- Allarme REGRESSIONE A4 alla chiusura di C8: falso. Valore identico a C5 (−1,8825 ± 0,888); il criterio è cambiato il 2026-12-01 (d8a2104: A4 regge solo se regge anche la catena C, incerta). C6 e C7 senza righe nel quadro.
