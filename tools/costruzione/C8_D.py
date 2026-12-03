@@ -91,7 +91,10 @@ def ident_v(t, arm, units):
             if not os.path.exists(f"{d}/{f}"): u["files"][f] = "missing"; continue
             if C7.md5(f"{s}/{f}") == C7.md5(f"{d}/{f}"): u["files"][f] = "identical"; continue
             if f.endswith(".json"):
-                dk, mx = C7._cmp_json(json.load(open(f"{s}/{f}")), json.load(open(f"{d}/{f}")), C7.TIMING); u["files"][f] = "identical_except_timing" if not dk else f"diff {dk}"
+                ja, jb = json.load(open(f"{s}/{f}")), json.load(open(f"{d}/{f}"))
+                dk, mx = C7._cmp_json(ja, jb, C7.TIMING)
+                dk = [k for k in dk if not (isinstance(ja.get(k), float) and isinstance(jb.get(k), float) and ja[k] != ja[k] and jb[k] != jb[k])]   # NaN = NaN
+                u["files"][f] = "identical_except_timing" if not dk else f"diff {dk}"
             else: u["files"][f] = "different"
         ma = json.load(open(f"{VMEAS[t]}/{C7.label(t, i)}.json")); mb = json.load(open(f"{C8.ROOT}/{t}/measures/{arm}/{C7.label(t, i)}.json")); rows = []
         for ra in ma:
