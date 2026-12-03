@@ -1,0 +1,9 @@
+{
+ "n_files": 799,
+ "n_after": 799,
+ "identical": true,
+ "diff": [],
+ "before": "/mnt/micron/geo_spatialtrans/C8_run/md5_before.txt",
+ "after": "/mnt/micron/geo_spatialtrans/C8_run/md5_after.txt",
+ "pass": true
+}
