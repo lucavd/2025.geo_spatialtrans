@@ -66,4 +66,4 @@ Scommessa 2; sonda 5; costruzione 5 (G1); conferma 2; scrittura firmata a G3.
 - 2026-12-02 (G3): conferma A′; colon prima di scrivere.
 - 2026-12-02 (CF4): riferimento colon senza pazienti Visium HD.
 - 2026-12-02 (CF6): numeri firmati; prova su spostamento e fondo, generale, senza sovradattamento (2 sessioni).
-- 2026-12-02 (C6): REGOLA_C6 approvata; spostamento riaperto; rene e fegato sigillati.
+- 2026-12-02/03 (C6, C7): REGOLA_C6 approvata, rene e fegato sigillati; costruzione 9: sfasamento, poi spostamento.

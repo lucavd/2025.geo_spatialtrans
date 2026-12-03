@@ -7,7 +7,7 @@ generated: { by: geo-agent/progetto-master, at: 2026-12-02T23:30:00+01:00 }
 ---
 # Fase
 
-Costruzione rientrata dopo la conferma, budget 7 su 7 finito con C7. C7 chiusa come infrastruttura: REGOLA_C6 non corsa (G-PLAUS e G-REC falliti), esito in `docs/costruzione/ESITO_C7.md`. In attesa di Luca: proroga di 2 sessioni per lo sfasamento H&E-RNA oppure scrittura (decisioni 1-3 di `docs/generalita/G-GEN.md`). Conferma: polmone A′ (`docs/conferma/G3.md`), colon B (G-GEN).
+Costruzione, budget 9 (proroga di Luca 2026-12-03, «ok allora»: C8-C9). C7 chiusa come infrastruttura: REGOLA_C6 non corsa (G-PLAUS e G-REC falliti), esito in `docs/costruzione/ESITO_C7.md`. Ordine deciso: prima lo sfasamento H&E-RNA sul polmone; poi la decisione sullo spostamento, con la ricetta dei bordi del polmone rifatta tenendo conto dello sfasamento (l'adattatore di R5 corregge al piu' 6 um, lo sfasamento del polmone e' circa 9 um); sul colon G-REC resta fallito comunque (usare i parametri di S2.0 su SR 4.0.1 cambierebbe la regola: decide Luca); un'eventuale terza sessione si firma a parte. Dopo: decisioni 1-3 di `docs/generalita/G-GEN.md`. Conferma: polmone A′ (`docs/conferma/G3.md`), colon B (G-GEN).
 
 # Dati
 
@@ -46,7 +46,7 @@ Voce più grande in entrambi i tessuti: stroma M-5 (polmone Ysub 0,840 contro ve
 
 # Prossima mossa
 
-Se Luca concede la proroga: sessione A, regola scritta prima: stima automatica dello sfasamento per sezione su quadratini fuori dalle aree di D (correlazione UMI-nuclei, `C7_regdiag_areas.py` come base, con incertezza bootstrap), braccio Yreg = Ysub con le etichette dei nuclei spostate dello sfasamento stimato prima della catena; cancelli: identità a sfasamento 0, ritrovamento dello sfasamento su Yreg; regola di esito come REGOLA_C6 regola 1 (M-5 stroma, D, M-3/M-4). Sessione B: corsa (20 catene, circa 3,4 h a 20 processi) e giudizio. Il driver `tools/costruzione/C7_run.sh` e `C7_D.py` sono riusabili. Altrimenti: scrittura con A′, spostamento e sfasamento come limiti.
+C8, regola scritta prima: stima automatica dello sfasamento per sezione su quadratini fuori dalle aree di D (correlazione UMI-nuclei, `C7_regdiag_areas.py` come base, con incertezza bootstrap), braccio Yreg = Ysub con le etichette dei nuclei spostate dello sfasamento stimato prima della catena; cancelli: identità a sfasamento 0, ritrovamento dello sfasamento su Yreg; regola di esito come REGOLA_C6 regola 1 (M-5 stroma, D, M-3/M-4). C9: corsa (20 catene, un giro a 20 processi, circa 1 h) e giudizio; se Yreg entra, ricetta dei bordi del polmone rifatta con lo sfasamento noto (circa 40 min) e G-PLAUS. Il driver `tools/costruzione/C7_run.sh` e `C7_D.py` sono riusabili. Altrimenti: scrittura con A′, spostamento e sfasamento come limiti.
 
 # Aperti
 

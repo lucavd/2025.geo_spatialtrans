@@ -43,7 +43,7 @@
   "budget": {
     "scommessa": 2,
     "sonda": 9,
-    "costruzione": 7,
+    "costruzione": 9,
     "conferma": 6,
     "scrittura": null
   },
@@ -149,6 +149,18 @@
       "altrimenti": "esito B o C della proposta: il limite un solo blocco resta nell'articolo, messaggio sul polmone (A')",
       "consenso": "Luca 2026-12-02, in chat dopo G3 e la lettura della collezione dei dataset: «ok alla prova» (prova di generalita' sul tumore del colon prima della scrittura, 2-3 sessioni, 4-6 h di calcolo)",
       "righe": 23
+    },
+    {
+      "data": "2026-12-03",
+      "fase": "costruzione",
+      "da": 7,
+      "a": 9,
+      "misura_oggi": 0.20022639442760648,
+      "motivo": "C7 chiusa senza misura (REGOLA_C6 fermata da G-PLAUS e G-REC); voce piu' grande stroma M-5 del polmone (Ysub 0,840 contro vero 0,567); fatto nuovo: sfasamento nuclei H&E-RNA nei dati veri, polmone righe -8,2 colonne -4,0 um, colon -2,0 um, Ysub 0 (ESITO_C7). C8-C9: sfasamento sul polmone (regola scritta prima, braccio Yreg, catena congelata); poi decisione sullo spostamento con la ricetta del polmone rifatta tenendo conto dello sfasamento (eventuale terza sessione da firmare a parte)",
+      "atteso": 0.2,
+      "altrimenti": "scrittura con i numeri firmati (A'), sfasamento e spostamento dichiarati come limiti; decisioni 1-3 di G-GEN",
+      "consenso": "Luca 2026-12-03, in chat, dopo il riassunto di C7 e la correzione del punto 2 (sfasamento prima, decisione sullo spostamento dopo, eventuale terza sessione): «ok allora»",
+      "righe": 28
     }
   ],
   "check": {
