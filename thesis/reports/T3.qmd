@@ -80,22 +80,140 @@ Discrepancies from these expectations are reported as results, not corrected (PR
 
 ## 1.3 Deviations from the pre-registration (recorded, not corrected)
 
-[TO FILL]
+None of the deviations below changes a rule of §1.1 or a number of §4; they concern how the runs were executed.
+
+1. **Lymph node main run, first attempt lost.** The first run (16 workers, log `aim1_lymphoid_main.log`) stopped on 2026-11-24 about 2 minutes into the P phase, after the C− repetitions had been computed but not saved. The cgroup counters of the user showed the memory cap of 96 GiB reached (oom_kill 30), so the cause was most likely the memory limit. The run was repeated with 10 workers (log `aim1_lymphoid_main_run2.log`), with the same seed and inputs.
+2. **Restart from saved batches (PROTOCOLLO §4.3).** At the time of that crash `scripts/07_aim1.R` could not restart from where it stopped, against PROTOCOLLO §4.3. Checkpoints and resume were added afterwards (commit 2c2b114) and tested on the colon pilot, stopped and restarted (§2). Colon and lymph node main runs were made before the change, brain after it.
+3. **Separate number of workers for P** (`workers_P`, saved in the plan CSV) and **one BLAS thread per worker** for the brain runs. Both change speed and memory, not results (§2, reproducibility).
+4. **Cost estimate of the plan.** `core_h_remaining` in the plan output multiplied the time per repetition by all workers even when they exceeded the 10 pilot repetitions, so it overstated the cost (colon main: 200 core-hours printed, about 125 true). Only the printed estimate was affected; the numbers of repetitions are not. Fixed before the brain plan.
+5. **Wording.** "Draw" was replaced by "repetition" in the text on 2026-11-24; the output files keep the column `draw` and the file names `_draws.csv`, identical in the three tissues.
 
 # 2. Check C — software correctness
 
 | Check | Expectation | Outcome | Source |
 |---|---|---|---|
-| VST reimplementation | same HVGs as Seurat | [TO FILL] | `tests/test_aim1.R` |
-| Split by donor | no donor ID in two splits | [TO FILL] | ADEMP §9 point 3a |
-| Reproducibility | same seed gives identical output | [TO FILL] | ADEMP §8 |
-| Cell types | types evaluated as in the rule of 1.1 | [TO FILL] | DECISIONS 2026-10-29 |
+| VST reimplementation | same HVGs as Seurat | not run: Seurat is not installed on the server outside renv, so the comparison was skipped (2026-12-04). The other unit checks of the test passed (VST pass 2 in two windows = one; correlation and Jaccard of a profile with itself = 1; top_k returns k genes; ceiling of identical cells = 1; pooled_mu; run_checkpointed) | `tests/test_aim1.R` |
+| Split by donor | no donor ID in two splits | PASS (2026-12-04): toy data; brain 201 donors, 917,180 cells; colon 20 donors, 89,242 cells; lymph node 21 donors, 185,437 cells | ADEMP §9 point 3a; `tests/test_split.R` |
+| Reproducibility | same seed gives identical output | PASS: colon pilot stopped and restarted, numbers of repetitions as the uninterrupted pilot (C− 1,001, P 2,025) and maximum difference 0 from it; one BLAS thread per worker, maximum difference 2e-14 | ADEMP §8; logs `aim1_colon_pilot_restart1.log`, `aim1_colon_pilot_restart2.log`, `aim1_colon_pilot_blas1.log` |
+| Cell types | types evaluated as in the rule of 1.1 | PASS: target × type pairs recomputed from the split tables equal those of the results (chunk below) | DECISIONS 2026-10-29 |
+| Run completed | each main run ends with `Written`, H1 and §9.2 printed | PASS (chunk in §4.4) | `scripts/07_aim1.R` |
+
+```{r check-types}
+# expected pairs = types with >= 50 cells in the target donor and kept in training (02_split.R tables)
+split_dir <- file.path(data_dir, "derived", "split")
+chk <- do.call(rbind, lapply(tissues, function(t) {
+  ty <- read.csv(file.path(split_dir, sprintf("%s_types.csv", t)))
+  kept <- ty$cell_type[ty$split == "training" & ty$type_kept]
+  exp_n <- sum(ty$split != "training" & ty$n_cells >= 50 & ty$cell_type %in% kept)
+  s <- rd_aim1(t, "summary")
+  obs_n <- if (is.null(s)) NA else nrow(unique(s[s$arm == "E", c("target", "cell_type")]))
+  data.frame(tissue = t, expected = exp_n, observed = obs_n, check = ifelse(exp_n == obs_n, "PASS", "FAIL"))
+}))
+kable(chk)
+```
 
 # 3. Check B — biological plausibility
 
 ## 3.1 Known markers in the right types
 
-[TO FILL]
+Not pre-registered and without a threshold: a descriptive check that the markers found in the training cells (P calibration, `findMarkers`, first 8 per type in its order; file `markers_top8.txt`, written 2026-12-04 from `derived/p_calibration/<tissue>_p_calibration.rds`) appear among the published markers (first 10) of the type with the same or a similar name in the Azimuth references (azimuth.hubmapconsortium.org/references, read 2026-12-04): Human Motor Cortex subclasses (Bakken et al. 2021) for the brain; Human PBMC level 2 and Human Tonsil v2 for immune types. Azimuth has no human intestine reference, so the epithelial and stromal types of the colon are not compared. Old symbols in Azimuth are mapped to the current ones (FAM19A1 = TAFA1; `.AS1` written as `-AS1`).
+
+```{r markers-azimuth}
+mk_file <- file.path(data_dir, "markers_top8.txt")
+mk <- readLines(mk_file)
+tis <- NA; ours <- list()
+for (l in mk) {
+  if (startsWith(l, "## ")) { tis <- sub("^## ", "", trimws(l)); next }
+  if (!grepl(" : ", l)) next
+  p <- strsplit(l, " : ")[[1]]
+  ours[[paste(tis, trimws(p[1]))]] <- strsplit(trimws(p[2]), " +")[[1]]
+}
+az <- list(  # first 10 markers per label, verbatim from the Azimuth references page (2026-12-04)
+  "MC Astro" = c("SLC1A2","ADGRV1","SLC1A3","GPC5","RNF219-AS1","ARHGAP24","CST3","HPSE2","AQP4","COL5A3"),
+  "MC L2/3 IT" = c("CBLN2","EPHA6","LAMA2","CNTN5","PDZD2","CUX2","RASGRF2","TAFA1","LINC01378","CA10"),
+  "MC L5 IT" = c("FSTL4","CNTN5","RORB","FSTL5","IL1RAPL2","CHN2","TOX","CPNE4","CADPS2","POU6F2"),
+  "MC L6 IT" = c("PTPRK","PDZRN4","CDH9","THEMIS","FSTL5","CDH13","CDH12","CBLN2","LY86-AS1","MLIP"),
+  "MC L5 ET" = c("COL5A2","TAFA1","VAT1L","COL24A1","CBLN2","NRP1","PTCHD1-AS","NRG1","HOMER1","SLC35F3"),
+  "MC L5/6 NP" = c("TSHZ2","NPSR1-AS1","HTR2C","ITGA8","ZNF385D","ASIC2","CDH6","CRYM","NXPH2","CPNE4"),
+  "MC L6 CT" = c("ADAMTSL1","KIAA1217","SORCS1","HS3ST4","TRPM3","TOX","SEMA3E","EGFEM1P","MEIS2","SEMA5A"),
+  "MC L6b" = c("HS3ST4","KCNMB2","MDFIC","C10orf11","NTM","CDH9","MARCH1","TLE4","FOXP2","KIAA1217"),
+  "MC Lamp5" = c("FGF13","PTPRT","PRELID2","GRIA4","RELN","PTCHD4","EYA4","MYO16","FBXL7","LAMP5"),
+  "MC Sncg" = c("CNR1","SLC8A1","ASIC2","CXCL14","MAML3","ADARB2","NPAS3","CNTN5","FSTL5","SNCG"),
+  "MC Vip" = c("GALNTL6","LRP1B","VIP","GRM7","KCNT2","THSD7A","ERBB4","SYNPR","ADARB2","SLC24A3"),
+  "MC Sst" = c("GRIK1","RALYL","SST","TRHDE","GRID2","NXPH1","COL25A1","SLC8A1","SOX6","ST6GALNAC5"),
+  "MC Pvalb" = c("ADAMTS17","ERBB4","DPP10","ZNF804A","MYO16","BTBD11","GRIA4","SLIT2","SDK1","PVALB"),
+  "MC Chandelier (cluster)" = c("NPNT","COL15A1","PLEKHH2","NOG","PTHLH","ADAMTS5","COL21A1","TAFA4","HTR1F","SRGAP1"),
+  "MC Oligo" = c("PLP1","ST18","CTNNA3","MBP","MOBP","RNF220","NCKAP5","ENPP2","QKI","SLC44A1"),
+  "MC OPC" = c("VCAN","PDGFRA","OLIG1","SMOC1","COL9A1","STK32A","BCAS1","FERMT1","BCHE","ZCCHC24"),
+  "MC Micro-PVM" = c("DOCK8","P2RY12","APBB1IP","FYB","PTPRC","TBXAS1","CX3CR1","BLNK","SLCO2B1","CSF1R"),
+  "MC Endo" = c("EBF1","ABCG2","CLDN5","FLI1","LEF1","EMCN","IFI27","HLA-E","ADGRL4","CLEC3B"),
+  "MC VLMC" = c("COLEC12","ITIH5","COL1A2","TBX18","EBF1","C7","COL6A2","SRPX2","FLVCR2","FMO2"),
+  "PBMC B naive" = c("IGHM","IGHD","CD79A","IL4R","MS4A1","CXCR4","BTG1","TCL1A","CD79B","YBX3"),
+  "PBMC B memory" = c("MS4A1","COCH","AIM2","BANK1","SSPN","CD79A","TEX9","RALGPS2","TNFRSF13C","LINC01781"),
+  "PBMC Plasmablast" = c("IGHA2","MZB1","TNFRSF17","DERL3","TXNDC5","TNFRSF13B","POU2AF1","CPNE5","HRASLS2","NT5DC2"),
+  "PBMC CD4 Naive" = c("TCF7","CD4","CCR7","IL7R","FHIT","LEF1","MAL","NOSIP","LDHB","PIK3IP1"),
+  "PBMC CD4 TCM" = c("IL7R","TMSB10","CD4","ITGB1","LTB","TRAC","AQP3","LDHB","IL32","MAL"),
+  "PBMC CD4 TEM" = c("IL7R","CCL5","FYB1","GZMK","IL32","GZMA","KLRB1","TRAC","LTB","AQP3"),
+  "PBMC CD4 CTL" = c("GZMH","CD4","FGFBP2","ITGB1","GZMA","CST7","GNLY","B2M","IL32","NKG7"),
+  "PBMC Treg" = c("RTKN2","FOXP3","AC133644.2","CD4","IL2RA","TIGIT","CTLA4","FCRL3","LAIR2","IKZF2"),
+  "PBMC CD8 Naive" = c("CD8B","S100B","CCR7","RGS10","NOSIP","LINC02446","LEF1","CRTAM","CD8A","OXNAD1"),
+  "PBMC CD8 TCM" = c("CD8B","ANXA1","CD8A","KRT1","LINC02446","YBX3","IL7R","TRAC","NELL2","LDHB"),
+  "PBMC CD8 TEM" = c("CCL5","GZMH","CD8A","TRAC","KLRD1","NKG7","GZMK","CST7","CD8B","TRGC2"),
+  "PBMC MAIT" = c("KLRB1","NKG7","GZMK","IL7R","SLC4A10","GZMA","CXCR6","PRSS35","RBM24","NCR3"),
+  "PBMC gdT" = c("TRDC","TRGC1","TRGC2","KLRC1","NKG7","TRDV2","CD7","TRGV9","KLRD1","KLRG1"),
+  "PBMC NK" = c("GNLY","TYROBP","NKG7","FCER1G","GZMB","TRDC","PRF1","FGFBP2","SPON2","KLRF1"),
+  "PBMC NK_CD56bright" = c("XCL2","FCER1G","SPINK2","TRDC","KLRC1","XCL1","SPTSSB","PPP1R9A","NCAM1","TNFRSF11A"),
+  "PBMC ILC" = c("KIT","TRDC","TTLL10","LINC01229","SOX4","KLRB1","TNFRSF18","TNFRSF4","IL1R1","HPGDS"),
+  "PBMC CD14 Mono" = c("S100A9","CTSS","S100A8","LYZ","VCAN","S100A12","IL1B","CD14","G0S2","FCN1"),
+  "PBMC CD16 Mono" = c("CDKN1C","FCGR3A","PTPRC","LST1","IER5","MS4A7","RHOC","IFITM3","AIF1","HES4"),
+  "PBMC cDC2" = c("FCER1A","HLA-DQA1","CLEC10A","CD1C","ENHO","PLD4","GSN","SLC38A1","NDRG2","AFF3"),
+  "PBMC pDC" = c("ITM2C","PLD4","SERPINF1","LILRA4","IL3RA","TPM2","MZB1","SPIB","IRF4","SMPD3"),
+  "PBMC HSPC" = c("SPINK2","PRSS57","CYTL1","EGFL7","GATA2","CD34","SMIM24","AVP","MYB","LAPTM4B"),
+  "Tonsil GCB (DZ + LZ)" = c("SUGCT","MEF2B","NEIL1","SEC14L1","AICDA","BCL7A","MME","BACH2","TCL1A","CD38",
+                             "LMO2","RGS13","SERPINA9","GMDS","FGD6","RFTN1","PLEK","LRMP","BCL2A1"),
+  "Tonsil PC" = c("DERL3","FKBP11","XBP1","MZB1","PRDX4","TXNDC5","SEC11C","IRF4","SSR3","PRDM1"),
+  "Tonsil Mast" = c("CPA3","TPSB2","TPSAB1","MS4A2","FCER1G","TYROBP","HPGD","KIT","HPGDS","RAB32"),
+  "Tonsil aDC" = c("LAMP3","CCR7","FSCN1","SLCO5A1","DUSP5","PRDM16","CCL19","TREML1","SYNPO2","CCL22"),
+  "Tonsil Mono/Macro" = c("LYZ","CST3","TYROBP","AIF1","FCER1G","CD68","IL18","TMEM176B","LGALS1","VCAN"),
+  "Tonsil C1Q Slan-like" = c("LYZ","CST3","C1QA","C1QC","C1QB","TYROBP","AIF1","FCER1G","MMP9","TMEM176B"),
+  "Tonsil ILC" = c("IL7R","FCER1G","TRDC","TNFRSF18","GNLY","AHR","CD200R1","ANXA1","RORC","IL23R")
+)
+map <- c(  # our type -> Azimuth label with the same or a similar name
+  "brain Astro"="MC Astro", "brain EN_L2_3_IT"="MC L2/3 IT", "brain EN_L3_5_IT_1"="MC L5 IT",
+  "brain EN_L3_5_IT_2"="MC L5 IT", "brain EN_L3_5_IT_3"="MC L5 IT", "brain EN_L5_6_NP"="MC L5/6 NP",
+  "brain EN_L5_ET"="MC L5 ET", "brain EN_L6_CT"="MC L6 CT", "brain EN_L6_IT_1"="MC L6 IT",
+  "brain EN_L6_IT_2"="MC L6 IT", "brain EN_L6B"="MC L6b", "brain Endo"="MC Endo", "brain IN_ADARB2"="MC Sncg",
+  "brain IN_LAMP5_LHX6"="MC Lamp5", "brain IN_LAMP5_RELN"="MC Lamp5", "brain IN_PVALB"="MC Pvalb",
+  "brain IN_PVALB_CHC"="MC Chandelier (cluster)", "brain IN_SST"="MC Sst", "brain IN_VIP"="MC Vip",
+  "brain Micro"="MC Micro-PVM", "brain PVM"="MC Micro-PVM", "brain Oligo"="MC Oligo", "brain OPC"="MC OPC",
+  "brain VLMC"="MC VLMC",
+  "lymphoid b_naive"="PBMC B naive", "lymphoid b_memory"="PBMC B memory", "lymphoid b_gc"="Tonsil GCB (DZ + LZ)",
+  "lymphoid plasma_cell"="Tonsil PC", "lymphoid plasmablast"="PBMC Plasmablast",
+  "lymphoid cd4_naive"="PBMC CD4 Naive", "lymphoid cd4_cm"="PBMC CD4 TCM", "lymphoid cd4_tem"="PBMC CD4 TEM",
+  "lymphoid cd4_temra"="PBMC CD4 CTL", "lymphoid cd4_treg"="PBMC Treg", "lymphoid cd8_naive"="PBMC CD8 Naive",
+  "lymphoid cd8_cm"="PBMC CD8 TCM", "lymphoid cd8_tem"="PBMC CD8 TEM", "lymphoid cd8_mait"="PBMC MAIT",
+  "lymphoid cd3_gd"="PBMC gdT", "lymphoid nk_cd56dim"="PBMC NK", "lymphoid nk_cd56br"="PBMC NK_CD56bright",
+  "lymphoid ilc3"="Tonsil ILC", "lymphoid monocyte_classical"="PBMC CD14 Mono",
+  "lymphoid monocyte_nonclassical"="PBMC CD16 Mono", "lymphoid macrophage"="Tonsil Mono/Macro",
+  "lymphoid dc2"="PBMC cDC2", "lymphoid dc_migratory"="Tonsil aDC", "lymphoid pdc"="PBMC pDC",
+  "lymphoid mast_cell"="Tonsil Mast", "lymphoid progenitor"="PBMC HSPC",
+  "colon B"="PBMC B memory", "colon Plasma"="Tonsil PC", "colon Mast"="Tonsil Mast", "colon Macro"="Tonsil C1Q Slan-like",
+  "colon Mono"="PBMC CD14 Mono", "colon NK"="PBMC NK", "colon TCD4"="PBMC CD4 TCM", "colon TCD8"="PBMC CD8 TEM",
+  "colon Tgd"="PBMC gdT", "colon ILC"="PBMC ILC", "colon DC"="PBMC cDC2"
+)
+tab <- do.call(rbind, lapply(names(ours), function(k) {
+  lab <- if (k %in% names(map)) map[[k]] else NA
+  sh <- if (is.na(lab)) character(0) else intersect(ours[[k]], az[[lab]])
+  data.frame(tissue = sub(" .*", "", k), type = sub("^[^ ]+ ", "", k), n_markers_listed = length(ours[[k]]),
+             azimuth = ifelse(is.na(lab), "no reference", lab), n_shared = if (is.na(lab)) NA else length(sh),
+             shared = paste(sh, collapse = " "))
+}))
+kable(tab, row.names = FALSE)
+cat("types compared:", sum(!is.na(tab$n_shared)), "of", nrow(tab), "; with at least one shared marker:",
+    sum(tab$n_shared > 0, na.rm = TRUE), "\n")
+```
+
+[TO FILL] reading after the render.
 
 ## 3.2 Arm P distributions against the held-out and E
 
@@ -129,7 +247,37 @@ show_aim1("ceiling")
 
 ## 4.4 Counter-proof: C− against E, E′ scale
 
-[TO FILL]
+```{r h1-lines}
+# H1, §9.2 and completion lines printed by 07_aim1.R in the main logs
+logs <- file.path(data_dir, c("aim1_colon_main.log", "aim1_lymphoid_main_run2.log", "aim1_brain_main.log"))
+for (f in logs) {
+  x <- grep("^H1|^§9.2|^Written", readLines(f, warn = FALSE), value = TRUE)
+  cat(basename(f), "\n", paste(" ", substr(x, 1, 140), collapse = "\n"), "\n\n")
+}
+```
+
+```{r arm-ranges}
+#| results: asis
+# min, median, max over target x type of each measure, per arm; distance from the noise ceiling
+q3 <- function(x) round(quantile(x, c(0, 0.5, 1), na.rm = TRUE), 3)
+for (t in tissues) {
+  s <- rd_aim1(t, "summary"); cl <- rd_aim1(t, "ceiling")
+  if (is.null(s) || is.null(cl)) next
+  m <- merge(s, cl[, c("target", "cell_type", "ceiling_pearson")])
+  m$minus_ceiling <- m$pearson - m$ceiling_pearson
+  tab <- do.call(rbind, lapply(c("pearson", "jaccard_k100", "silhouette", "minus_ceiling"), function(v) {
+    r <- do.call(rbind, tapply(m[[v]], m$arm, q3))
+    data.frame(measure = v, arm = rownames(r), min = r[, 1], median = r[, 2], max = r[, 3], row.names = NULL)
+  }))
+  tab <- rbind(tab, data.frame(measure = "silhouette", arm = "held-out", t(q3(s$silhouette_target))) |>
+                 setNames(names(tab)))
+  cat("\n\n**", t, "**\n\n", sep = ""); print(kable(tab))
+}
+```
+
+**Pearson and marker overlap (H1, as expected).** In every tissue C− has the lowest Pearson correlation in all target × type pairs (35 of 35 in colon, 45 of 45 in lymph node, 61 of 61 in brain), with values between −0.001 and 0.001, and its top-100 marker overlap with the target is near zero (Jaccard ≤ 0.003). E is closer to the target than E′ in median in every tissue, as expected from a profile averaged over many training donors against a single donor, and no comparison of E or E′ exceeds the noise ceiling by more than 2 × MCSE (§9.2: 0 in every tissue). E stays within 0.003–0.070 of the ceiling.
+
+**Silhouette (H1 not met, reported as a result).** The pre-registration (§1.2) reads H1 also on the silhouette. On this measure C− is the *most* separable arm in every tissue (median 0.65 colon, 0.66 lymph node, 0.72 brain), well above E, E′ and the held-out cells (table above). The permutation of gene labels within each type gives every type an unrelated random profile, so types become far apart in expression space; the silhouette measures how distinct the types are, not whether their profiles are correct. E reproduces the separability of the held-out cells closely (medians 0.22 vs 0.21 colon, 0.03 vs 0.03 lymph node, 0.41 vs 0.41 brain), which is the comparison the measure was meant for. The expectation is not changed (PROTOCOLLO §3.1); the discrepancy goes to the Discussion as a limit of silhouette as a fidelity measure when read alone.
 
 # 5. Verdict and adversarial review
 

@@ -12,44 +12,43 @@ Placeholders: *[from the pilot]* or *[values per tissue]* = values still to be c
 -->
 
 ## 2.1 Study design
+We designed and report the study following the ADEMP structure for simulation studies (Morris et al. 2019), which specifies aims, data-generating mechanisms, estimands, methods and performance measures. The protocol, including the hypotheses, the decision rules and the number of replicates, was fixed before any result of the main study was examined, and deviations from it are listed in Appendix B.
 
-We designed and report the study following the ADEMP structure for simulation studies (Morris et al. 2019), which specifies aims, data-generating mechanisms, estimands, methods and performance measures. The protocol, including the hypotheses, the decision rules and the number of replicates, was fixed before any result was examined, and deviations from it are listed in Appendix B.
+The **principal factor** is the source of the matrix μ of mean expression, with one row per gene and one column per cell type. We compared five arms (Section 2.4), two sources of profiles, empirical (E) and parametric (P), and three reference arms, a negative control (C−), an independent donor (E′) and an oracle (O). All other components of the data-generating process are shared by the arms: the pseudo-spot generator, the noise model, and the spot compositions. 
+Two **secondary factors**, three tissue types and two levels of cell number per spot, are crossed with the principal factor in a fixed grid (Table 2.1), giving 30 data-generating mechanisms. Sequencing depth is not a separate factor, because each tissue was simulated at the depth of Visium HD for that tissue. Each of the six combinations of tissue and cells per spot is matched by a real anchor, made of pseudo-spots built from real cells of a held-out donor (Section 2.5.4). 
+The **estimands** are the mean profile of each cell type for Aim 1 (Section 2.7.1) and the proportion of cells of each type in each spot for Aim 2 (Section 2.7.2), and the hypotheses are stated in Section 2.8.1.
 
-The principal factor is the source of the matrix μ of mean expression, with one row per gene and one column per cell type. We compared six sources, or arms (Section 2.4). All other components of the data-generating process are shared by the arms, namely the generator, the noise model, the spot compositions and, except in arm P, the reference supplied to the methods (Section 2.4.2). Three secondary factors are crossed with the principal factor in a fixed grid (Table 2.1). Five arms (E, P, C−, E′ and O), three tissues and two numbers of cells per spot give 30 data-generating mechanisms, or 36 if the generative arm enters the study (Section 2.4.4). Sequencing depth is not a separate factor, because each tissue was simulated at the depth of Visium HD for that tissue. Each of the six combinations of tissue and cells per spot is matched by a real anchor, made of pseudo-spots built from real cells of a held-out donor (Section 2.5.4). The hypotheses are stated in Section 2.8.1.
+**Table 2.1. Elements of the simulation study.**
 
-**Table 2.1.** Factors of the simulation study.
-
-| Factor | Levels | Section |
-|---|---|---|
-| Expression source (μ) | E (empirical), P (parametric), G (generative), C− (negative control), E′ (independent comparator donor), O (oracle) | 2.4 |
-| Tissue | Colorectal cancer (MMRp), thoracic lymph node, dorsolateral prefrontal cortex | 2.2 |
-| Cells per spot | 2, 10 | 2.5.3 |
-| Sequencing depth per cell | One Visium HD level per tissue, 174 (colon), 62 (lymph node), 121 (brain) UMI | 2.5.3 |
-| Deconvolution method | RCTD, cell2location, SpatialDWLS, MuSiC, NNLS | 2.6 |
+| Element | Levels | Role | Section |
+|---|---|---|---|
+| Expression source (μ) | E (empirical), P (parametric), G (generative), C− (negative control), E′ (independent donor), O (oracle) | Principal factor | 2.4 |
+| Tissue | Colorectal cancer (MMRp), thoracic lymph node, dorsolateral prefrontal cortex | Secondary factor | 2.2 |
+| Cells per spot | 2, 10 | Secondary factor | 2.5.3 |
+| Sequencing depth per cell | One Visium HD level per tissue, 174 (colon), 62 (lymph node), 121 (brain) UMI | Fixed per tissue | 2.5.3 |
+| Deconvolution method | RCTD, cell2location, SpatialDWLS, MuSiC, NNLS | Methods compared | 2.6 |
 
 ## 2.2 Single-cell datasets
+For this project, we used one single-cell RNA sequencing (scRNA-seq) dataset per tissue, and extracted the training, held-out and independent donors from the same dataset. These groups therefore share chemistry, processing pipeline and annotation, and platform effects, which can otherwise dominate the biological signal in reference-based deconvolution (Cable et al. 2022), do not enter the comparisons. We searched CZ CELLxGENE Discover, the Broad Single Cell Portal and the Gene Expression Omnibus. A dataset was eligible if it included at least ten donors and provided, for every cell, a cell-type label and a donor label assigned by the original authors, as in the silver standards of Spotless, whose single-cell datasets "already contain cell type annotations" (Sang-aram et al. 2024). For colon, only healthy tissue or colorectal cancer was eligible. We used the authors' cell-type annotation rather than the harmonised Cell Ontology term, and no cell was re-annotated. The three datasets are summarised in Table 2.2.
 
-We used one single-cell RNA sequencing dataset per tissue. Within a tissue, the training, held-out and comparator donors are different donors of the same dataset. They therefore share chemistry, processing pipeline and annotation, no integration across studies is required, and platform effects, which can otherwise dominate the biological signal in reference-based deconvolution (Cable et al. 2022), do not enter the comparisons. We searched CZ CELLxGENE Discover, the Broad Single Cell Portal and the Gene Expression Omnibus. A dataset was eligible if it included at least ten donors and provided, for every cell, a cell-type label and a donor label assigned by the original authors, a requirement also adopted by Spotless for its single-cell references (Sang-aram et al. 2024). For colon, only healthy tissue or colorectal cancer was eligible. We used the authors' cell-type annotation rather than the harmonised Cell Ontology term, and no cell was re-annotated. The three datasets are summarised in Table 2.2.
-
-**Table 2.2.** Single-cell datasets.
+**Table 2.2. Single-cell datasets.**
 
 | Tissue | Dataset | Technology | Subset used | Donors | Cells | Cell-type field |
-|---|---|---|---|---|---|---|
-| Brain | PsychAD (Fullard et al. 2025) | 10x Genomics 3′ v3, single-nucleus | Dorsolateral prefrontal cortex; disease status "normal"; age ≥ 18 years; donors of unknown age excluded | 208 | 920,515 | `subclass` |
-| Colon | Pelka et al. 2021 | 10x Genomics 3′ v2 | Tumours with proficient mismatch repair (MMRp) | 20 | 89,242 | `ClusterMidway` |
-| Lymph node | Wells et al. 2025 | 10x Genomics 5′ v2 | Thoracic lymph nodes | 21 | 185,437 | `author_cell_type` |
+| ---------- | ----------------------------- | ---------------------------------- | ------------------------------------------------------------------------------------------------------- | ------ | ------- | ------------------ |
+| Brain      | PsychAD (Fullard et al. 2025) | 10x Genomics 3′ v3, single-nucleus | Dorsolateral prefrontal cortex; disease status "normal"; age ≥ 18 years; donors of unknown age excluded | 208    | 920,515 | `subclass`         |
+| Colon      | Pelka et al. 2021             | 10x Genomics 3′ v2                 | Tumours with proficient mismatch repair (MMRp)                                                          | 20     | 89,242  | `ClusterMidway`    |
+| Lymph node | Wells et al. 2025             | 10x Genomics 5′ v2                 | Thoracic lymph nodes                                                                                    | 21     | 185,437 | `author_cell_type` |
 
 Donor and cell counts after the subsetting and the cell filters (Section 2.3.3), before donor quality control (Section 2.3.1), from the CELLxGENE cell metadata (accessed 27 October 2026) and the partition script (Section 2.9).
 
-For brain, PsychAD provides single-nucleus profiles of healthy adult cortex. Single-nucleus data capture only part of the cellular mRNA but still resolve closely related cell types (Bakken et al. 2018). For colon, we restricted the dataset of Pelka et al. (2021) to MMRp tumours, because MMRp and mismatch-repair-deficient tumours differ both in composition and in the expression of the same cell types, and the original authors analysed them separately "to better capture differences between the two immunologically disparate tumor types" (Pelka et al. 2021). For the lymph node, we restricted the atlas of Wells et al. (2025) to one anatomical site, the thoracic lymph node. This dataset contains immune cells only, so lymph node pseudo-spots are mixtures of immune populations without stromal or endothelial cells. Because the three datasets differ in chemistry (3′ cells, 3′ nuclei and 5′ cells), all comparisons were made within tissue.
+For brain, PsychAD provides single-nucleus profiles of healthy adult cortex. **Single-nucleus data capture only part of the cellular mRNA but, when intronic reads are counted, still resolve closely related cell types (Bakken et al. 2018).** For colon, we restricted the dataset of Pelka et al. (2021) to MMRp tumours, because MMRp and mismatch-repair-deficient tumours differ both in composition and in the expression of the same cell types, and the original authors analysed them separately "to better capture differences between the two immunologically disparate tumor types" (Pelka et al. 2021). For the lymph node, we restricted the atlas of Wells et al. (2025) to one anatomical site, the thoracic lymph node. **This dataset was generated from isolated mononuclear immune cells (Wells et al. 2025), so lymph node pseudo-spots are mixtures of immune populations without stromal or endothelial cells.** Because the three datasets differ in chemistry (3′ cells, 3′ nuclei and 5′ cells), all comparisons were made within tissue.
 
 ## 2.3 Data preprocessing
 
 ### 2.3.1 Donor quality control and partition
-
 Donors with an outlying low number of cells were removed from each dataset before the partition. A donor was removed if its number of cells, on the logarithmic scale, was below the median minus three median absolute deviations, the threshold that `scater::isOutlier` applies to cells (Amezquita et al. 2020), here applied to donors. The rule removed seven brain donors, with 61 to 770 nuclei each and 3,335 nuclei in total, and no donor in colon or lymph node.
 
-The data were partitioned by donor, never by cell. Among the donors that passed quality control, four were sampled at random (seed 20261029) to form the held-out group. The first donor sampled is the held-out donor of Aim 2, whose cells build the real anchor, and the second is the comparator donor of arm E′. All remaining donors form the training split (Table 2.3). In colon, all samples of a donor were assigned to the same split. The training split supplies arm E, the calibration of arm P, the library sizes and dispersions of the noise model and the reference given to the methods in every arm except P (Section 2.4.2). An automated test verified that no donor identifier occurs in more than one split. Where a step could not process the full brain training split of about 900,000 nuclei, cells, never donors, were subsampled within that split with a fixed seed.
+The data were partitioned by donor, never by cell. Among the donors that passed quality control, four were sampled at random (seed 20261029) to form the held-out group. The first donor sampled is the held-out donor of Aim 2, whose cells build the real anchor, and the second is the independent donor of arm E′. All remaining donors form the training split (Table 2.3). In colon, all samples of a donor were assigned to the same split. The training split supplies arm E, the calibration of arm P, the library sizes and dispersions of the noise model and the reference given to the methods in every arm except P (Section 2.4.2). An automated test verified that no donor identifier occurs in more than one split. Where a step could not process the full brain training split of about 900,000 nuclei, cells, never donors, were subsampled within that split with a fixed seed.
 
 **Table 2.3.** Donor partition and cell-type sets per tissue.
 
@@ -60,22 +59,19 @@ The data were partitioned by donor, never by cell. Among the donors that passed 
 | Held-out group (in order of selection) | Donor_207, Donor_680, Donor_307, Donor_957 | C104, C105, C134, C162 | 583B, 591C, D543, D512 |
 | Cell types with ≥ 50 training cells (sources and reference) | 27 | 18 | 30 |
 | Cell types with ≥ 50 cells in the first held-out donor (Aim 1) | 20 | 8 | 9 |
-| Cell types with ≥ 50 cells in training, held-out and comparator donor (spots) | 11 | 6 | 7 |
+| Cell types with ≥ 50 cells in training, held-out and independent donor (spots) | 11 | 6 | 7 |
 
-Source: partition script (Section 2.9). The first donor of the held-out group is the held-out donor of Aim 2; the second is the comparator donor of arm E′.
+Source: partition script (Section 2.9). The first donor of the held-out group is the held-out donor of Aim 2; the second is the independent donor of arm E′.
 
 ### 2.3.2 Cell-type sets
-
-A cell type was used in a role only if it had at least 50 cells there, the threshold used by Crowell et al. (2023) to filter groups of their real references, because too few cells interfere with the estimation of simulation parameters. Three sets of cell types follow in each tissue (Table 2.3). The expression sources and the reference of the methods use all types with at least 50 training cells. Aim 1 evaluates the types with at least 50 cells in the target held-out donor, and the remaining types are reported as not evaluated. The pseudo-spots of every arm and of the anchor contain only the types with at least 50 cells in the training split, in the held-out donor and in the comparator donor, so that all arms, E′ included, share the same compositions.
+A cell type was used in a role only if it had at least 50 cells there, the threshold used by Crowell et al. (2023) to filter groups of their real references, because too few cells interfere with the estimation of simulation parameters. Three sets of cell types follow in each tissue (Table 2.3). The expression sources and the reference of the methods use all types with at least 50 training cells. Aim 1 evaluates the types with at least 50 cells in the target held-out donor, and the remaining types are reported as not evaluated. The pseudo-spots of every arm and of the anchor contain only the types with at least 50 cells in the training split, in the held-out donor and in the independent donor, so that all arms, E′ included, share the same compositions.
 
 The reference therefore contains more types than the spots, as a real atlas usually contains more types than a tissue section. Reference types absent from the spots have a true proportion of zero, and any proportion assigned to them counts as error. Types present in the spots but absent from the reference do not occur by construction. The omission of a cell type from the reference is known to increase deconvolution error substantially (Avila Cobos et al. 2020).
 
 ### 2.3.3 Gene and cell filters
-
 Before the partition, we removed cells with fewer than 100 detected genes and cells without an author cell-type label. After the partition, genes were retained if they had a count greater than one in at least ten training cells. The gene list was determined on the training split only and applied unchanged to all splits and arms, so that all matrices μ share the same genes. Both thresholds follow Crowell et al. (2023), who filtered their real references before estimating simulation parameters. Downloaded files were never modified, and all filtered data were written to separate files.
 
 ## 2.4 Expression sources
-
 Each arm supplies a profile matrix μ of dimension G × K, where G is the number of retained genes and K the number of cell types. A column of μ is the relative expression profile of one cell type, that is the expected share of the transcriptome of a cell of that type taken by each gene. The arms differ only in the information from which μ is derived (Table 2.4). The real anchor is not an arm. Its pseudo-spots sum the real cells of the held-out donor (Section 2.5.4), and the ranking of the methods on the anchor is the reference against which the rankings of all arms are compared.
 
 **Table 2.4.** Expression sources compared in the study.
@@ -86,19 +82,17 @@ Each arm supplies a profile matrix μ of dimension G × K, where G is the number
 | P, parametric | Gene means sampled from a gamma distribution; marker genes multiplied by a fold-change | Training donors, only to calibrate the distributions | Yes | Fully synthetic world, with a method reference simulated from μ^P; maximal control, minimal realism |
 | G, generative | Mean profile predicted by GEM-1 from cell-type and tissue terms | Public archives used to train the model | Yes | Generative model trained on public data |
 | C−, negative control | Profiles of arm E with gene labels permuted within each type | Training donors | Yes | Profiles without biological content; expected to fail |
-| E′, comparator donor | Mean profile of the real cells of one other donor | One donor outside training | No | Reference for donor-to-donor variability |
+| E′, independent donor | Mean profile of the real cells of one other donor | One donor outside training | No | Reference for donor-to-donor variability |
 | O, oracle | Mean profile of the real cells of the held-out donor itself | Held-out donor | No | Reference for the effect of the noise model (Aim 2 only) |
 
 ### 2.4.1 Empirical arm (E)
-
 For cell type k, with C_k the set of its training cells and y_gc the count of gene g in cell c, we estimated
 
 $$\mu^{E}_{gk} = \frac{\sum_{c \in C_k} y_{gc}}{\sum_{c \in C_k} L_c}, \qquad L_c = \sum_{g'} y_{g'c},$$
 
-where the library size L_c is summed over all genes before filtering. The columns of μ^E restricted to the retained genes therefore sum to slightly less than one, and the expected count μ_gk L_c reproduces the real counts of the retained genes. This pooled estimate is the maximum-likelihood rate of a Poisson model with log L_c as offset, and it has the "profile times library size" structure used by RCTD (Cable et al. 2022) and muscat (Crowell et al. 2020). We applied the same estimator to the cells of the comparator donor (arm E′), of the held-out donor of Aim 2 (arm O) and of each held-out donor of Aim 1, whose profiles are the targets of the fidelity measures.
+where the library size L_c is summed over all genes before filtering. The columns of μ^E restricted to the retained genes therefore sum to slightly less than one, and the expected count μ_gk L_c reproduces the real counts of the retained genes. This pooled estimate is the maximum-likelihood rate of a Poisson model with log L_c as offset, and it has the "profile times library size" structure used by RCTD (Cable et al. 2022) and muscat (Crowell et al. 2020). We applied the same estimator to the cells of the independent donor (arm E′), of the held-out donor of Aim 2 (arm O) and of each held-out donor of Aim 1, whose profiles are the targets of the fidelity measures.
 
 ### 2.4.2 Parametric arm (P)
-
 We generated μ^P de novo, following Splatter (Zappia et al. 2017). Baseline gene means were sampled from a gamma distribution, a set of marker genes of each type was multiplied by a fold-change, and the columns were normalised to sum to one. No real profile enters μ^P. The training split was used only to calibrate the distributions of baseline means and fold-changes and the number of markers of each type, so that the profiles of P span the same range of expression as those of arm E. The calibrated values are listed in Table 2.5, and a new μ^P was generated in every replicate.
 
 The markers of each type were identified on the training cells with `scran::findMarkers` (Amezquita et al. 2020). This function applies Welch t-tests between each pair of types, blocked on donor, and tests up-regulation against a log2 fold-change threshold of one, as in TREAT (McCarthy & Smyth 2009). A gene was a marker of a type if it was up-regulated against at least half of the other types (`pval.type = "some"`) at a Benjamini–Hochberg false discovery rate (Benjamini & Hochberg 1995) below 0.05. Requiring up-regulation against every other type misses genes shared by related types (Amezquita et al. 2020). In the colon it left seven of the 18 types without markers, four of them present in the pilot pseudo-spots, and these types would have had identical profiles in P. Because the cell-type labels were derived from the same data, the p-values rank genes rather than support strict inference (Amezquita et al. 2020), and we also report the number of markers at a false discovery rate of 0.01. Marker detection used at most 20,000 cells per type in every tissue, sampled at random within each type with a fixed seed, because the brain training split (897,347 nuclei) does not fit in memory. Types with fewer cells entered whole. The size of the cap was set by a check specified in advance in the lymph node (Appendix B). The gene filter, the baseline profile and the fold-changes were computed on all training cells.
@@ -122,27 +116,21 @@ A gene of P has no real counterpart, and its dispersion was taken from the real 
 
 
 ### 2.4.3 Oracle arm (O)
-
 Arm O applies the estimator of Section 2.4.1 to the cells of the held-out donor, from which the real anchor is built, and generates pseudo-spots with the common noise model. It is a reference arm rather than a competing source. Its μ is the true mean profile of the anchor donor, so the difference between the anchor and O measures the effect of the simulated noise model, and the difference between O and the other arms measures the effect of the source of μ. Arm O was used in Aim 2 only, since in Aim 1 its profile coincides with the held-out profile by construction.
 
 ### 2.4.4 Generative arm (G)
-
 Arm G uses the mean profiles returned by the single-cell model of GEM-1 (gem-1-sc, Synthesize Bio) in its mean-estimation mode, queried with public metadata only, namely Cell Ontology terms for cell types and UBERON terms for tissues. The single-cell model was trained on CZ CELLxGENE Discover as of July 2024 (Koytiger et al. 2025). A dataset was therefore eligible for arm G if it was absent from the CELLxGENE Census of 1 July 2024, a condition met by all three datasets. The version of CELLxGENE underlying the model currently served by the provider's API is not known. Arm G enters the study only if written permission to publish, access to the API within the available quota and coverage of the tissues and cell types by the vocabulary of the model are all obtained, and this decision is recorded before any result of the arm is examined *[status of arm G]*. Every query was logged with its date, model identifier, full query and the MD5 checksum of the response.
 
 ### 2.4.5 Negative control (C−)
-
 Arm C− takes μ^E and permutes the gene labels independently within each cell type, with a new permutation in every replicate. The distribution of expression values of each type is preserved, while its biological content is removed.
 
-### 2.4.6 Independent comparator donor (E′)
-
-Arm E′ applies the estimator of Section 2.4.1 to the cells of the comparator donor, on which no parameter was tuned. It provides a reference for donor-to-donor variability against which the other arms are read, and it is not an upper bound on fidelity. The attainable maximum of fidelity is estimated separately by a noise ceiling (Section 2.7.1).
+### 2.4.6 Independent donor (E′)
+Arm E′ applies the estimator of Section 2.4.1 to the cells of the independent donor, on which no parameter was tuned. It provides a reference for donor-to-donor variability against which the other arms are read, and it is not an upper bound on fidelity. The attainable maximum of fidelity is estimated separately by a noise ceiling (Section 2.7.1).
 
 ## 2.5 Simulation of pseudo-spots
-
 We built each pseudo-spot by summing the counts of a small number of simulated cells whose cell types follow a known composition. The scheme follows synthspot (Sang-aram et al. 2024), itself derived from SPOTlight (Elosua-Bayes et al. 2021), in which cells are assigned to a spot, their counts are summed gene by gene, and the sum is downsampled to a target depth. Unlike synthspot, which samples real cells, we generated the cells from a profile matrix μ, so that the source of μ is the only quantity that differs between arms.
 
 ### 2.5.1 Noise model
-
 The count of gene g in a simulated cell c of type k was drawn as
 
 $$y_{gc} \sim \mathrm{NB}\left(\mu_{gk} L_c,\; \phi_g\right), \qquad \mathrm{Var}(y_{gc}) = \mu_{gk} L_c + \phi_g \left(\mu_{gk} L_c\right)^2,$$
@@ -152,7 +140,6 @@ where μ_gk is the relative expression of gene g in type k given by the arm (eac
 The library size L_c was sampled at random from the library sizes of the training cells of type k, as in muscat (Crowell et al. 2020). The dispersions were estimated on the training split with glmGamPoi (Ahlmann-Eltze & Huber 2020), with design `~ cell_type + donor`, log L_c as offset, per-gene maximum-likelihood estimates without shrinkage (`overdispersion_shrinkage = FALSE`) and the default Cox–Reid adjustment. The donor term removes between-donor differences from φ_g. Without it, the simulated cells would vary more than the cells of the single donor from which the anchor is built. Because the brain training split does not fit in memory, the fit used 50,000 training cells in every tissue, sampled with a fixed seed and stratified by cell type in proportion to the share of each type. The size of this sample was set by a check specified in advance in the colon (Appendix B).
 
 ### 2.5.2 Spot composition
-
 Each dataset contained S = 500 spots, the default of synthspot. The composition of spot s over the K_s cell types of the spots (Section 2.3.2) was drawn as
 
 $$\boldsymbol{\pi}_s \sim \mathrm{Dirichlet}(\boldsymbol{\alpha}), \qquad \alpha_k = c \, p_k,$$
@@ -164,7 +151,6 @@ We estimated c from real tissue, separately for each tissue and number of cells 
 The n cells of each spot were then assigned to types by multinomial sampling with probabilities π_s, and the true composition is the fraction of cells of each type, π_sk = n_sk / n.
 
 ### 2.5.3 Cells per spot and sequencing depth
-
 Each spot contained n = 2 or n = 10 cells, the bounds of synthspot. Two cells represent an 8 µm bin of Visium HD, which typically mixes two cell types (Oliveira et al. 2025). Ten cells represent Visium HD bins aggregated at a larger scale, with the same density of UMIs per cell, and not a standard Visium spot.
 
 The target depth of a spot was n times a depth per cell set to that of Visium HD in each tissue. We took the mean UMI count per 8 µm bin under tissue from the Space Ranger metrics of public 10x Genomics samples (References) and divided it by two cells. In the colon the bins held 207 and 488 UMIs (`Visium_HD_Human_Colon_Cancer_P1`, `Visium_HD_Human_Colon_Cancer`), giving 174 UMIs per cell. In the lymph node they held 74.5 and 175.2 UMIs (`Visium_HD_Human_Lymph_Node_FFPE`, `Visium_HD_3prime_Human_Lymph_Node`), giving 62, and in the brain 241.9 UMIs (`Visium_HD_6p5mm_Human_Brain_Cancer`), giving 121. The targets are listed in Table 2.6.
@@ -179,11 +165,9 @@ A spot above its target was downsampled to exactly the target, keeping UMIs samp
 | 10 | 1,740 | 620 | 1,210 |
 
 ### 2.5.4 Real anchor
-
 The anchor consists of pseudo-spots built from real cells of the held-out donor of Aim 2, with the same compositions as the simulated arms. For each spot, the n_sk cells of type k were sampled with replacement from the held-out cells of that type, and their counts were summed and thinned to the target depth. The true composition is therefore known while the expression is entirely real. Each anchor spot was built within a single sample. The colon held-out donor (C104) contributed two aliquots of one tumour specimen, one unsorted (2,241 cells) and one labelled 'Live' in the metadata (645 cells), and anchor spots combine cells from both. Because a held-out donor contains a few thousand cells, for example 2,433 in lymph node donor 583B and 2,886 in colon donor C104, cells are reused across spots and replicates, as in other pseudo-spot simulators. The expected reuse per cell is reported *[value]*.
 
 ### 2.5.5 Generation of a replicate
-
 A replicate contains, for each tissue, the anchor and arms E, P, O, E′ and C− at 2 and 10 cells per spot, that is 12 datasets of 500 spots, or 1,416 datasets per tissue over 118 replicates. The profiles of arms E, E′ and O are fixed. A new profile matrix with its dispersions for arm P, and a new permutation of gene labels for arm C−, were generated at each replicate and shared by the two levels of cells per spot.
 
 Within a replicate, all arms and the anchor share the same compositions, and the simulated arms also share the cell type and library size of every cell. Only μ, and hence the counts, differs between them. These common random numbers make the results of different arms positively correlated within a replicate and thus reduce the Monte Carlo variance of between-arm comparisons (Morris et al. 2019). The anchor uses the same compositions but takes counts and library sizes from the held-out cells. Each dataset was stored with the true proportions of cells and the true proportions of UMIs before thinning.
@@ -204,11 +188,9 @@ Every random step of a replicate used its own sub-stream of the random number st
 | Spots per dataset S | 500 | synthspot default (Sang-aram et al. 2024) |
 
 ### 2.5.6 Verification of the generator
-
 Automatic checks stopped the run if any of them failed. Before generation, they confirmed that the donors of the training, held-out and E′ sets are disjoint. For every replicate, they confirmed that true proportions sum to one and are zero for reference types absent from the spots, that all datasets of a condition contain the same spots and genes, that no spot exceeds its target depth, that the permutation of arm C− preserves the column sums of μ, and that μ^P is normalised with the calibrated number of markers per type. Before the main run, four further checks were applied to the first two replicates of each tissue, covering reproducibility, independence between arms, regeneration of the reference of arm P and variation between replicates. A positive and negative control compared the correlation of the spots of each arm with those of the anchor, with the expected order O above E above C− and O above E′ above C−. The checks and their results are reported in Appendix B.
 
 ## 2.6 Deconvolution methods
-
 Five methods are compared (Table 2.8). They were selected for their formulations and for their performance in independent benchmarks rather than for their popularity, which need not reflect performance (Crowell et al. 2023). RCTD and cell2location were the two best methods overall in Spotless (Sang-aram et al. 2024), and SpatialDWLS, cell2location and RCTD the three best in the benchmark of Li et al. (2022). The three dedicated methods represent three formulations, namely a Poisson likelihood with a correction for platform effects (RCTD), a Bayesian negative binomial model of absolute cell abundance (cell2location) and dampened weighted least squares (SpatialDWLS). Two baselines complete the set, non-negative least squares (NNLS) and MuSiC, a method developed for bulk tissue. CARD (Ma & Zhou 2022) is not included because it exploits the spatial correlation of composition between neighbouring spots, which pseudo-spots without positions do not have.
 
 All methods receive, in every arm except P (Section 2.4.2), the same reference, consisting of at most 1,000 training cells per cell type sampled at random with a fixed seed; types with fewer cells keep all of them. RCTD and Spotless allow up to 10,000 cells per type; the smaller cap limits the cost of the methods that work on dense matrices and loses little information, since in the colon pilot the profile of each capped type correlated with the profile of all its training cells with a Pearson coefficient of at least 0.998. The same check was specified in advance for every tissue, with the cap to be raised to 10,000 if any type fell below 0.99; the lowest coefficients were 0.9989 in the lymph node and 0.9990 in the brain, so the cap of 1,000 was kept. Methods are run with default parameters or the authors' recommended settings, and departures from the defaults are listed in Table 2.8. Built-in filters are left at their defaults, since they are part of the pipeline a user runs. No parameter is tuned on the simulated data. The true number of cells per spot is supplied to the methods that accept it, which constitutes oracle information unavailable in real data.
@@ -236,7 +218,6 @@ MuSiC (Wang et al. 2019) weights genes by the consistency of their expression ac
 ## 2.7 Performance measures
 
 ### 2.7.1 Fidelity (Aim 1)
-
 The estimand of Aim 1 is the profile μ_·k of each cell type, compared with the profile of the same type in a held-out donor, μ^H_·k, estimated as in Section 2.4.1. Fidelity is computed for each arm, tissue and cell type rather than over all types jointly, because types differ in size and complexity (Crowell et al. 2023). The primary measure is the Pearson correlation of the log-profiles over the retained genes,
 
 $$r_k = \mathrm{cor}\left(\log\left(1 + 10^4\,\mu_{\cdot k}\right),\; \log\left(1 + 10^4\,\mu^{H}_{\cdot k}\right)\right),$$
@@ -256,7 +237,6 @@ The split is repeated B times and the ceilings are averaged. B is chosen so that
 The genes of arm P do not correspond to real genes, so its gene-by-gene correlation and marker overlap with the held-out profiles are close to zero by construction. Arm P is therefore evaluated only on distributional properties, each compared with the held-out donor and with arm E, namely the separability of its cell types, measured by the silhouette width as above; the distribution of the gene means, summarised by the 10th, 50th, 90th, 99th and 99.9th percentiles of log(1 + 10⁴ μ) over genes and by the two-sample Kolmogorov–Smirnov distance; and the distribution of the fold-changes of the top 100 markers of each type, summarised in the same way.
 
 ### 2.7.2 Deconvolution error (Aim 2)
-
 The estimand of Aim 2 is the proportion π_sk of cell type k in spot s, defined as a share of cells and used as the truth for every method. For method m in replicate i, with S spots and K_r cell types in the reference,
 
 $$\mathrm{RMSE}_i = \sqrt{\frac{1}{S K_r}\sum_{s=1}^{S}\sum_{k=1}^{K_r}\left(\hat\pi_{sk} - \pi_{sk}\right)^2}, \qquad \mathrm{JSD}_i = \frac{1}{S}\sum_{s=1}^{S} \mathrm{JSD}\left(\hat{\boldsymbol{\pi}}_s,\, \boldsymbol{\pi}_s\right),$$
@@ -270,21 +250,17 @@ $$\pi^{\mathrm{UMI}}_{sk} = \frac{\sum_{c \in s,\, k(c) = k} L_c}{\sum_{c \in s}
 and RCTD and SpatialDWLS are scored against this truth, MuSiC and NNLS against the share of cells.
 
 ### 2.7.3 Rankings and their agreement
-
 Within each arm and condition, the five methods are ranked by mean RMSE and, as a secondary analysis, by mean JSD. Agreement between the ranking of an arm and that of the anchor is measured with Kendall's τ, and agreement among the rankings of all arms with Kendall's W. Their MCSEs are estimated by a bootstrap over replicates with B = 1,000 resamples, more than the 200 usually sufficient for a standard error and enough for percentile intervals (Efron & Tibshirani 1993, chapters 6 and 19). With five methods, τ takes eleven values and a single exchange of two adjacent methods lowers it from 1 to 0.8; the pairwise differences in mean RMSE between methods are therefore reported with their MCSEs, so that exchanges within Monte Carlo error can be identified.
 
 ## 2.8 Statistical analysis
 
 ### 2.8.1 Hypotheses
-
 Three hypotheses were stated before the study. Under H1, among the arms whose genes are real genes, the negative control C− has the lowest fidelity in every tissue, and its ranking of methods differs from that of the anchor. Arm P is excluded from this comparison, because its gene-by-gene agreement with the held-out profiles is null by construction; in Aim 1 it is evaluated on the distributions of gene means and fold-changes and on cell-type separability. Under H2, arm E′ quantifies the fidelity and the agreement with the anchor ranking attained by a second real donor, and provides the scale on which the other arms are interpreted. Under H3, the principal hypothesis, the ranking of methods obtained with arm P or arm G differs from the anchor ranking more than the rankings of the reference arms O and E′ do.
 
 ### 2.8.2 Decision rules
-
 A pair of methods changes sign between an arm and the anchor if the difference in mean RMSE between the two methods has opposite signs in the arm and in the anchor and both differences exceed twice their MCSE. A ranking is considered to differ from the anchor ranking if at least one pair changes sign. For H3, sign changes against the anchor are counted per arm over method pairs, conditions and tissues; H3 is supported for P or G if its count exceeds the counts of both O and E′. With ten pairs, two conditions and three tissues, some sign changes are expected by chance, and the counts of the reference arms O and E′ provide this background. Among the source arms E, P and G, the arm closest to the anchor is the arm with the highest τ, ties being broken by the mean absolute difference in RMSE from the anchor.
 
 ### 2.8.3 Number of replicates
-
 The number of replicates is chosen to reach a target precision of the key performance measure (Morris et al. 2019). Because rankings are decided by differences between methods, the key measure is the paired difference in RMSE between two methods within the same replicate, D_i = RMSE_i(m_1) − RMSE_i(m_2), which under common random numbers varies less than the RMSE of a single method. The smallest relevant difference between two methods is set to δ = 0.02, and the MCSE of D is required to satisfy 2 × MCSE ≤ δ/2, so that
 
 $$n_{\mathrm{sim}} = \left(\frac{4\,\mathrm{SD}_{\mathrm{upper}}(D)}{\delta}\right)^2.$$
@@ -294,11 +270,9 @@ The SD is estimated in a pilot with ten replicates, so its relative standard err
 Arms E and E′ have no Monte Carlo error in Aim 1 once the partition is fixed, since their μ is not random; MCSEs of fidelity are reported for arms P and C−, and for arm G if repeated queries return different profiles. The number of repetitions of P and C− follows the rule of the noise ceiling (Section 2.7.1). The SD of each fidelity measure, per cell type and held-out donor, is estimated from ten repetitions, the upper limit of its 95% confidence interval is taken, and the number of repetitions is ⌈(SD_upper/0.005)²⌉, the largest value over types and measures, with a minimum of ten; it is computed in each tissue *[number of repetitions per tissue]*.
 
 ### 2.8.4 Pilot study
-
-A pilot study, whose results are not part of the findings, provides the SD for n_sim, the computing time per run, the types of failure, the number of spots, the reuse of anchor cells and the check of seed handling (Section 2.9). It is run in colon, lymph node and brain, with arms E and C−, the anchor, the four methods that run on a CPU (RCTD, SpatialDWLS, MuSiC and NNLS) and ten replicates for each arm and condition. The pilot does not use the held-out group. In each tissue, a pilot held-out donor and a pilot comparator donor are sampled from the training donors (seed 20261030), and the pilot reference is built from the remaining training donors, so that all settings fixed by the pilot are chosen within training.
+A pilot study, whose results are not part of the findings, provides the SD for n_sim, the computing time per run, the types of failure, the number of spots, the reuse of anchor cells and the check of seed handling (Section 2.9). It is run in colon, lymph node and brain, with arms E and C−, the anchor, the four methods that run on a CPU (RCTD, SpatialDWLS, MuSiC and NNLS) and ten replicates for each arm and condition. The pilot does not use the held-out group. In each tissue, a pilot held-out donor and a pilot independent donor are sampled from the training donors (seed 20261030), and the pilot reference is built from the remaining training donors, so that all settings fixed by the pilot are chosen within training.
 
 ### 2.8.5 Failures
-
 No quality filter is applied to the pseudo-spots, which are built from filtered cells; each method applies only its built-in filters. A failure is defined as a spot that a method discards or cannot process, a run that does not converge, or an estimated composition with missing values, a proportion below −10⁻⁴ or proportions whose sum differs from one by more than 10⁻⁴. Values between −10⁻⁴ and zero are treated as numerical zeros, set to zero, and the proportions are rescaled to one. The tolerance was first set at 10⁻⁵, above the residues observed in the colon pilot, where RCTD returned two negative values out of about 1.08 million, none below −7 × 10⁻⁷, and above the rounding error expected from single-precision arithmetic, used by cell2location, over 30 cell types (about 3.6 × 10⁻⁶). The residues were then measured in the lymph node and brain pilots, as pre-registered. In the lymph node RCTD returned four negative values under the negative control arm, the smallest −1.37 × 10⁻⁵, so the tolerance was raised, before any result, to the smallest power of ten above the largest residue observed in all pilots, 10⁻⁴. Failure rates computed with the original tolerance of 10⁻⁵ are reported as a sensitivity analysis. Failures are not discarded silently (Morris et al. 2019). They are counted for every combination of method, arm and condition and reported as a result.
 
 No method is excluded from a condition because of failures, and no threshold on the failure rate is applied. The failure rate depends on the arm, so it is an outcome rather than a filter, and a threshold would yield rankings with different sets of methods in different arms, which Kendall's τ could not compare. Excluding a method would also conceal poor performance linked to failure (Pawel et al. 2026). In the main analysis, every failed spot receives as its estimate the share of each reference cell type among all training cells, the best prediction available without information on the spot, used as a null baseline in Spotless (Sang-aram et al. 2024). Failures therefore count in the RMSE, and spots and methods are the same in every arm. The fill affects a method's error only to the extent that the method, where it does return an estimate, performs better than the null baseline. For this reason, the error of the null baseline applied to every spot is reported as a reference value, the RMSE of every method is also reported relative to it (the ratio of the two mean RMSEs in the same arm and condition, below one when the method adds information), and the failure rate is always read alongside the RMSE. Under the composition model of Section 2.5.2 the expected composition of every spot equals the training shares, so the null baseline is close to the best constant prediction, and its error is set by the spread of the true compositions around their mean. With concentration c and n cells per spot, the expected squared error for type k is p_k(1 − p_k)[1/(c + 1) + c/((c + 1)n)], which decreases with n and increases as c decreases. In the pilots this expression gave an RMSE of 0.182 at two cells and 0.149 at ten in colon, 0.137 and 0.105 in the lymph node, and 0.134 and 0.066 in the brain, in agreement with the observed error of the null baseline in every arm and condition. The failure rate, the fraction of spots on which a method fails within a replicate, is a secondary performance measure, averaged over replicates with its Monte Carlo standard error and compared with the rate on the anchor, which gives the level of failure expected on real cells.
@@ -306,23 +280,16 @@ No method is excluded from a condition because of failures, and no threshold on 
 Three sensitivity analyses are planned, in each of which RMSE, τ and W are recomputed. In the first, methods are compared on the spots returned by all methods within a replicate; a method that fails on every spot of a replicate is left out of this common set rather than emptying it. In the second, SpatialDWLS is run with `n_cell` = 50 (Section 2.6). In the third, each method is scored against the truth that its output represents, the share of UMI for RCTD and SpatialDWLS and the share of cells for MuSiC and NNLS (Section 2.7.2). Because n_sim is set on the main analysis, the third analysis is less precise *[SD_upper(D) against the UMI-share truth from the pilots]*.
 
 ### 2.8.6 Control analyses
-
 Three control analyses are planned. First, arm C− is expected to give low fidelity and rankings that differ from the anchor; a ranking unchanged under C− would indicate that the benchmark is insensitive to expression. Second, a synthetic arm whose fidelity exceeds the noise ceiling beyond Monte Carlo error is investigated as a possible error or leakage before the analysis continues; exceeding E′ alone is not taken as evidence of leakage. Third, data provenance is checked in all cases, so that no donor occurs in more than one split and arm G is evaluated only on datasets absent from its training data.
 
 ## 2.9 Software, code and data availability
-
 All analyses are performed in R 4.6.1 (4.6.2 on the computing server), except cell2location, which runs in a dedicated Python environment created with uv, whose package versions are fixed in a lock file kept under version control *[cell2location version]*. R package versions are recorded with renv, and the environment is rebuilt from the lock file on the computing server. The main packages are glmGamPoi 1.24.0, scran 1.40.0, scuttle 1.22.0, bluster 1.22.0, igraph 2.3.4, spacexr 2.2.1, spatialDWLS 0.1.1, MuSiC 1.0.0, nnls 1.6, rhdf5 2.56.1 and scater 1.40.2. The variance-stabilising selection of highly variable genes is reimplemented (Section 2.7.1) and was checked against Seurat 6.0.0, which is not part of the pipeline. Data paths are read from an environment variable, so the same scripts run unchanged on a personal computer and on the server.
 
 The pipeline consists of numbered scripts in the `thesis/` folder of the repository `lucavd/2025.geo_spatialtrans`, branch `thesis/expression-sources`. `01_download.R` downloads the data and records them in a manifest with URL, size, MD5 checksum and date, `02_split.R` performs donor quality control and the partition, `03_reference.R` computes μ for arms E and E′, library sizes, dispersions, the method reference and the held-out cells, `04p_calibrate_p.R` calibrates arm P, `04_simulate.R` generates the pseudo-spots of all arms and the anchor, `05_deconvolve.R` runs the methods, `06_pilot.R`, `06b_pilot_nsim.R` and `06c_pilot_cost.R` run the pilot study and compute n_sim and the computational cost, and `07_aim1.R` computes the fidelity measures of Aim 1. Functions are in `R/` (reading of the count files in `read_h5ad.R` and `stream_counts.R`, partition in `assign_split.R`, generator in `simulate_spots.R`, arm P in `arm_p.R`, method wrappers in `deconvolve.R`, performance measures in `pilot_metrics.R`, Aim 1 measures in `aim1.R`), and automated tests in `tests/` cover the partition, the generator, arms P and O, the dispersion sample, the cell cap for the markers of P and the measures of Aim 1. Downloaded data are not under version control and are never modified; on the server they are downloaded again and their checksums compared with the manifest. Queries to GEM-1 and the checksums of the responses are logged in `synthesize_log/`.
 
 All random steps use fixed seeds written in the code. The donor partition (seed 20261029), the pilot (20261030 and 20261101) and the sampling of the method reference and of the cells for φ_g (20261031) use the seeds fixed when those steps were run. All later steps, namely the main simulation, the calibration of arm P, the noise ceiling and the bootstrap, use the study seed 42, and the state of the random number generator is stored at the start of each replicate (Morris et al. 2019). Parallel processes use independent streams of the L'Ecuyer-CMRG generator derived from the study seed, with a fixed number of workers. The state of the generator was compared after the runs of each method in the pilots of the three tissues, and no method reset it. Simulated datasets, or their seeds and generator states, are stored so that any replicate can be regenerated, and every figure and table is produced by a script from the stored data.
 
-## References added in this chapter
-
-Already in the Introduction: Avila Cobos et al. 2020; Bakken et al. 2018; Cable et al. 2022; Crowell et al. 2023; Dong & Yuan 2021; Kleshchevnikov et al. 2022; Koytiger et al. 2025; Li et al. 2022; Ma & Zhou 2022; Morris et al. 2019; Oliveira et al. 2025; Sang-aram et al. 2024; Song et al. 2024; Svensson 2020; Wang et al. 2019; Zappia et al. 2017.
-
-New in this chapter (to be added to a common reference list):
-
+## References
 Ahlmann-Eltze C, Huber W. glmGamPoi: fitting Gamma-Poisson generalized linear models on single cell count data. *Bioinformatics* 2020. doi:10.1093/bioinformatics/btaa1009
 
 Amezquita RA, et al. Orchestrating single-cell analysis with Bioconductor. *Nature Methods* 2020. doi:10.1038/s41592-019-0654-x

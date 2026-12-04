@@ -1,0 +1,185 @@
+---
+title: "T4 — Simulation of the pseudo-spots"
+subtitle: "Thesis expression-sources · session report (PROTOCOLLO §6, weeks 5–6)"
+date: today
+format:
+  html:
+    toc: true
+    embed-resources: true
+    code-fold: true
+    fig-width: 10
+---
+
+<!--
+Written 2026-12-03, after the main runs of scripts/04_simulate.R (colon and lymph node 2026-11-25, brain 2026-11-29).
+Section 1 copies the checks pre-registered in the header of scripts/04_simulate.R (2026-11-05) and the rules of
+DECISIONS/ADEMP; it is not changed after the results. Render on the server from thesis/reports: quarto render T4.qmd
+(the content check of §2.3 reads every saved replicate: a few minutes per tissue).
+[TO FILL] = still open. Every number in the prose comes from a chunk or from a dated DECISIONS row / ADEMP section.
+-->
+
+```{r setup}
+#| include: false
+lib <- Sys.glob("../renv/library/*/R-4.6/*")
+.libPaths(c(lib, .libPaths()))
+suppressPackageStartupMessages({ library(knitr); library(Matrix) })
+
+data_dir <- Sys.getenv("TESI_DATA")
+stopifnot("TESI_DATA not set" = nzchar(data_dir), dir.exists(data_dir))
+sim_dir <- file.path(data_dir, "sim", "main")
+tissues <- c("colon", "lymphoid", "brain")
+depth_hd <- c(colon = 174, lymphoid = 62, brain = 121)   # UMI per cell, DECISIONS 2026-11-12
+
+# lines of a log matching a pattern, shortened
+log_lines <- function(f, pattern, width = 160) {
+  f <- file.path(data_dir, f)
+  if (!file.exists(f)) return(paste("missing:", basename(f)))
+  substr(grep(pattern, readLines(f, warn = FALSE), value = TRUE), 1, width)
+}
+rd_sim <- function(tissue, what) {
+  f <- file.path(sim_dir, sprintf("%s_sim_%s.csv", tissue, what))
+  if (!file.exists(f)) { message("missing: ", f); return(NULL) }
+  read.csv(f, stringsAsFactors = FALSE)
+}
+```
+
+**Single goal.** Generate the pseudo-spots of every arm and of the real anchor for the main study, check that the generator does what the protocol says, and keep all replicates on disk for Aim 2 (PROTOCOLLO §6, weeks 5–6).
+
+**Dependencies.** T2 (ADEMP v1.5 approved 2026-11-18); main references `scripts/03_reference.R <tissue> main`; P calibration `scripts/04p_calibrate_p.R`. **Branch.** `thesis/expression-sources`. **Data.** `TESI_DATA` on lesexp. **Script.** `scripts/04_simulate.R <tissue> main <n_rep> <workers> [run|check]`.
+
+# 1. Pre-registration
+
+Checks written on 2026-11-05 in the header of `scripts/04_simulate.R`, before the first run; the depth of K1 was moved to the HD level by the amendment of 2026-11-17. Design rules from ADEMP v1.5 and DECISIONS.
+
+## 1.1 Design
+
+| Item | Rule fixed before the run | Source |
+|---|---|---|
+| Arms and anchor | E, P, C−, E′, O and the real anchor; G withdrawn | DECISIONS 2026-11-04, 2026-12-02 |
+| Conditions | 3 tissues × cells per spot 2, 10 × one HD depth per tissue (174, 62, 121 UMI per cell) | DECISIONS 2026-11-12 |
+| Replicates | n_sim = 118 per tissue | DECISIONS 2026-11-12 |
+| Spots | 500 per dataset, same spot names in every dataset | ADEMP §2.2; DECISIONS 2026-11-03 |
+| Compositions | Dirichlet with α_k = c · p_k, c per tissue × cells per spot | DECISIONS 2026-11-06 |
+| Depth | exact thinning to cells × UMI per cell; spots below the target unchanged | DECISIONS 2026-11-02 |
+| Noise | negative binomial, μ_gk × L, L from training cells of the same type, φ per gene from 50,000 training cells | DECISIONS 2026-10-29, 2026-11-11 |
+| Random numbers | one stream per replicate, one sub-stream per arm and step (common random numbers) | header of `04_simulate.R` |
+
+## 1.2 Expectations
+
+| Check | Expectation (the job stops if it fails) |
+|---|---|
+| S1 | cell-share truth rows sum to 1 (1e-12) and are zero on reference types absent from the spots; UMI-share truth rows sum to 1 (1e-9) |
+| S2 | every dataset has the same 500 spot names; real arms and anchor on the reference genes, P on its own genes; one cell table per condition |
+| S3 | after thinning no spot exceeds the target; a spot at or above it ends exactly at it; a spot below it is unchanged |
+| S4 | C− μ has the column sums of E μ (1e-9) |
+| S5 | held-out cells from the held-out donor only; no reference cell from the held-out or E′ donor; the three donor sets disjoint; μ_E′ and μ_O columns in (0.9, 1] |
+| S6 | μ^P on genes P00001…, columns sum to 1 (1e-12), markers per type as in the calibration |
+| R1 (check mode) | replicate 1 generated twice from its stream: identical datasets |
+| R2 (check mode) | without P and E′, the anchor, E, C− and O datasets identical to the full run |
+| R3 (check mode) | P reference rebuilt twice identical, same cells, types and donors as the real reference, column totals / L within 1 % of 1 |
+| R4 (check mode) | replicates 1 and 2 differ in μ^P, C− permutation and compositions |
+| K1, counter-proof (check mode) | mean per-spot Pearson with the anchor (10 cells, HD depth): O > E > C− and O > E′ > C−; E vs E′ without expectation |
+| Depth | at the HD level every spot reaches the target (DECISIONS 2026-11-12) |
+
+Discrepancies from these expectations are reported as results, not corrected (PROTOCOLLO §3.1).
+
+## 1.3 Deviations from the pre-registration (recorded, not corrected)
+
+None in the main runs: each tissue was run once (`run`), after its check run, with 118 replicates written and none already on disk. The K1 expectation of colon was not met (§4) and is reported, not changed.
+
+# 2. Check C — software correctness
+
+## 2.1 Check mode (R1–R4, K1)
+
+```{r check-mode}
+for (t in tissues) cat(sprintf("aim2_%s_check.log", t), "\n",
+                       paste(" ", log_lines(sprintf("aim2_%s_check.log", t), "^PASS|^FAIL|^K1|^All"), collapse = "\n"), "\n\n")
+```
+
+## 2.2 Main runs (S1–S6 inside every replicate)
+
+S1–S6 run inside the generation of every replicate and stop the job on failure, so a completed run with 118 replicates written is a PASS of S1–S6 in every replicate.
+
+```{r main-runs}
+for (t in tissues) cat(sprintf("aim2_%s_sim.log", t), "\n",
+                       paste(" ", log_lines(sprintf("aim2_%s_sim.log", t), "^Done in|^Per replicate|ERROR"), collapse = "\n"), "\n\n")
+jobs <- do.call(rbind, lapply(tissues, rd_sim, what = "jobs"))
+if (!is.null(jobs)) kable(aggregate(cbind(n_rep = rep) ~ tissue, jobs, length))
+```
+
+## 2.3 Content of the saved replicates
+
+Every saved file is read again: 500 spots, counts at the target, cell-share truth rows summing to 1, one distinct seed per replicate.
+
+```{r content}
+content <- do.call(rbind, lapply(tissues, function(t) {
+  files <- Sys.glob(file.path(sim_dir, t, "r*", "c*_d*.rds"))
+  res <- do.call(rbind, lapply(files, function(f) {
+    x <- readRDS(f); m <- x$meta
+    ok_spots <- all(vapply(x$counts, ncol, 1L) == 500)
+    ok_depth <- all(vapply(x$counts, function(z) all(Matrix::colSums(z) == m$target), TRUE))
+    ok_truth <- isTRUE(all.equal(unname(rowSums(as.matrix(x$truth))), rep(1, nrow(x$truth)), tolerance = 1e-12))
+    data.frame(rep = m$rep, seed = paste(m$rep_seed, collapse = "-"), ok = ok_spots && ok_depth && ok_truth)
+  }))
+  data.frame(tissue = t, files = nrow(res), files_ok = sum(res$ok), replicates = length(unique(res$rep)),
+             distinct_seeds = length(unique(res$seed)))
+}))
+kable(content)
+```
+
+# 3. Check B — biological plausibility
+
+## 3.1 Depth: spots at the target
+
+```{r depth}
+dep <- do.call(rbind, lapply(tissues, function(t) {
+  x <- rd_sim(t, "depth"); if (is.null(x)) return(NULL)
+  aggregate(cbind(n_at_target, n_below) ~ tissue + n_cells + dataset, x, sum)
+}))
+if (!is.null(dep)) kable(dep)
+```
+
+## 3.2 Reuse of held-out cells in the anchor
+
+The anchor samples held-out cells with replacement; the observed number of uses per cell is compared with its expectation 500 × cells × p_k / n_k (ADEMP §2.2).
+
+```{r reuse}
+reu <- do.call(rbind, lapply(tissues, function(t) {
+  x <- rd_sim(t, "reuse"); if (is.null(x)) return(NULL)
+  aggregate(cbind(reuse_obs, reuse_exp) ~ tissue + n_cells + type, x, mean)
+}))
+if (!is.null(reu)) kable(transform(reu, reuse_obs = round(reuse_obs, 2), reuse_exp = round(reuse_exp, 2)))
+```
+
+## 3.3 Genes detected per spot, arms against the anchor (descriptive)
+
+Not pre-registered and without thresholds: it shows whether the simulated spots are as sparse as the anchor. Replicates 1–5.
+
+```{r genes-per-spot}
+gps <- do.call(rbind, lapply(tissues, function(t) {
+  files <- Sys.glob(file.path(sim_dir, t, sprintf("r%03d", 1:5), "c*_d*.rds"))
+  do.call(rbind, lapply(files, function(f) {
+    x <- readRDS(f)
+    do.call(rbind, lapply(names(x$counts), function(a)
+      data.frame(tissue = t, n_cells = x$meta$n_cells, dataset = a,
+                 genes_per_spot = median(Matrix::colSums(x$counts[[a]] > 0)))))
+  }))
+}))
+kable(aggregate(genes_per_spot ~ tissue + n_cells + dataset, gps, median))
+```
+
+[TO FILL] reading of 3.1–3.3.
+
+# 4. Counter-proof
+
+K1 (§2.1) is the counter-proof of the generator: C− spots must be unrelated to the anchor (Pearson near 0) and O, built from the held-out donor itself, must be the closest arm.
+
+- **C− fails as required** in every tissue (K1 of C− between −0.0004 and 0.0039).
+- **Lymph node and brain** meet both orderings (O > E > C− and O > E′ > C−).
+- **Colon does not meet O > E′**: O and E′ are equal to the fourth decimal (0.4779), and O − E′ was below zero in the digits not printed, so the check printed the failure. This is reported as a result and the expectation is not changed.
+
+[TO FILL] K1 follow-up on colon (script to be moved to `thesis/scripts/` and rerun with φ from 50,000 cells): repeated over replicates with MCSE, O − E′ is a tie at the HD depth, while without thinning O > E > E′; library size of held-out vs training cells, gene concentration and depth as candidate explanations, and pairs of donors. Preliminary PC results (20 replicates, φ from 20,000 cells) in `notes/k1.log` and `scratch/k1b/k1b.log`, not in the repository.
+
+# 5. Verdict and adversarial review
+
+[TO FILL] after the adversarial review (PROTOCOLLO §3.4): a different agent recomputes the content check (§2.3), the depth table and K1 from the saved files.
