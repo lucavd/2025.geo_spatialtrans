@@ -3,17 +3,17 @@ type: State
 title: "Stato di geo_spatialtrans"
 description: "Memoria fra le sessioni: fase, dati, numeri, bilancio dell'errore, minacce, strade fallite, prossima mossa."
 status: draft
-generated: { by: geo-agent/progetto-master, at: 2026-12-06T10:00:00+01:00 }
+generated: { by: geo-agent/progetto-master, at: 2026-12-06T23:59:00+01:00 }
 ---
 # Fase
 
-Costruzione, budget 9 (proroga di Luca 2026-12-03, «ok allora»). C8 chiusa: lo sfasamento H&E-RNA entra per REGOLA_C8 (`docs/costruzione/ESITO_C8.md`); decisione di Luca 2026-12-06: lo sfasamento resta per ora; dopo la prova sullo spostamento si tiene la versione, con o senza sfasamento, più vicina al vero su polmone e colon; a parità entro l'incertezza si tiene lo sfasamento (PAPER). Resta C9: decisione sullo spostamento con la ricetta dei bordi del polmone rifatta tenendo conto dello sfasamento (ordine deciso da Luca). Dopo: decisioni 1-3 di `docs/generalita/G-GEN.md`. Conferma: polmone A′ (`docs/conferma/G3.md`), colon B (G-GEN).
+Costruzione, budget 9 di 9 finito. C9 chiusa senza bracci: la ricetta dei bordi del polmone a sfasamento fissato fallisce G-PLAUS (`docs/costruzione/ESITO_C9.md`); spostamento = limite dichiarato. Decisione di Luca 2026-12-06 applicata (regola 2 di REGOLA_C9 sui numeri di C8): lo sfasamento resta nel simulatore (colon Δ −0,056 (−0,101; −0,012)). Registro non chiuso: `chiudi` rifiuta con check smoke rosso (Aperti). Conferma: polmone A′ (`docs/conferma/G3.md`), colon B (G-GEN).
 
 # Dati
 
 - Polmone 10x (CG000709, 1 donatore): H1, H2, X1 in `/mnt/micron/geo_spatialtrans/data_lung/`.
 - Colon 10x: P2 taratura (`data_bridge/CRC_P2_SR300`; SR 4.0.1 in `data_real`); P1, P5 letti. Nessun dato nascosto resta.
-- Uscite: `CF_run/`, `CG_run/`, `C7_run/`, `C8_run/` su micron; tabelle `results/conferma/`, `results/generalita/`, `results/costruzione/C6/`, `C7/`, `C8/`.
+- Uscite: `CF_run/`, `CG_run/`, `C7_run/`, `C8_run/`, `C9_run/` su micron; tabelle `results/conferma/`, `results/generalita/`, `results/costruzione/C6/`, `C7/`, `C8/`, `C9/`.
 
 # Numeri dell'articolo (firmati)
 
@@ -28,9 +28,9 @@ Congelato: `S3c_D.py`, B = 2000, seme 20261123, (ii), f = 1,58378 (scritta 1,584
 # Bilancio dell'errore
 
 Voce più grande in entrambi i tessuti: stroma M-5 (polmone Yreg 0,805 contro vero 0,567; colon 0,954 contro 0,799).
-1. Sfasamento H&E-RNA (C8): spiega il 13 % dello scarto di M-5 nello stroma del polmone (11 % dal lato del vero), 4 % nel colon. Chiusa come voce.
-2. Distribuzione dell'RNA attorno ai nuclei (nuova, C8): il simulato è da 1,8 a 3,2 volte più sensibile del vero all'allineamento su M-1, da 1,6 a 4,1 su M-2 (`results/costruzione/C8/align_sensitivity.csv`); con lo sfasamento M-1 del polmone si allontana dal vero (stroma 0,457 contro 0,537), D del polmone sale di 0,30 h. Misura diretta possibile: profilo radiale degli UMI dal nucleo, Vreg contro Yreg.
-3. Spostamento dei trascritti: spiegazione parziale (C6), non provato (C7: ricetta instabile sui bordi del polmone).
+1. Sfasamento H&E-RNA (C8): 13 % dello scarto di M-5 nello stroma del polmone, 4 % nel colon. Chiusa, nel simulatore.
+2. Distribuzione dell'RNA attorno ai nuclei (C8): simulato da 1,8 a 3,2 volte più sensibile del vero all'allineamento su M-1, da 1,6 a 4,1 su M-2 (`results/costruzione/C8/align_sensitivity.csv`). Misura diretta possibile: profilo radiale degli UMI dal nucleo, Vreg contro Yreg. Mai provata.
+3. Spostamento dei trascritti: spiegazione parziale (C6); parametri del polmone non stimabili dai bordi (C7, C9). Limite dichiarato.
 
 # Minacce alla validità
 
@@ -47,13 +47,15 @@ Voce più grande in entrambi i tessuti: stroma M-5 (polmone Yreg 0,805 contro ve
 - A5 con il coseno grezzo (S8); LuCA per i tipi tumorali (S9); nuclei veri per A5 (C4); verità indipendente (C5).
 - Rapporto nucleo/resto per M-1 (C1). Miscela dei profili (C2).
 - Spostamento con ricetta automatica dei bordi (C7): scarto di registrazione e nucleo non separabili sul polmone. Non è un colpo.
+- Stessa ricetta con lo scarto fissato a (−8, −4) µm (C9): G-PLAUS fallito (σ_e 6,64, D 268, w 0,248 fuori), adattamento peggiore di C7 in 17 tessere su 24. Strada chiusa (due tentativi).
 
 # Prossima mossa
 
-C9 (ultima del budget): regola scritta prima per lo spostamento sopra Yreg e sopra Ysub, polmone e colon (la scelta fra i due segue la decisione del 2026-12-06): ricetta dei bordi del polmone con lo sfasamento di H2 fissato (−8, −4 µm) invece che stimato insieme, G-PLAUS; se passa, bracci come REGOLA_C6 con regole di esito su M-5 e su M-1. Il driver `tools/costruzione/C8_run.sh` e `C7_D.py` sono riusabili. Lo spostamento allarga l'RNA attorno ai nuclei: è anche il primo test della voce 2. Altrimenti: scrittura con A′, sfasamento nel simulatore, spostamento come limite.
+Cancello di Luca (budget finito, allarme TETTO): scrittura con A′, sfasamento nel simulatore, spostamento come limite (raccomandata); oppure proroga di 2 sessioni sulla voce 2 (profilo radiale degli UMI, poi una modifica del modello); oppure chiudere. Prima di tutto: riavvio del server, poi `check smoke` e `chiudi --sessione C9` (Aperti).
 
 # Aperti
 
+- Check smoke rosso dal 2026-12-06: C-3 devia di 2,6e-4 sul solo braccio vero (8 UMI su 49 cellule). Causa: driver NVIDIA aggiornato da apt il 2026-12-05 senza riavvio (modulo 595.99, librerie 595.112, «Driver/library version mismatch»); TensorFlow non vede la GPU e StarDist gira sulla CPU. Serve un riavvio (Luca). Poi: `python3 tools/progetto.py check smoke`; `chiudi --sessione C9 --affermazione A2 --ipotesi "spostamento con ricetta dei bordi a sfasamento fissato" --atteso 0` (nessuna misura nuova).
 - DEC-093 R-8: 18 107 geni comuni dichiarati, 18 024 dai file; fonte non trovata.
 - `tools/okf.py check` rosso da SC1.
 - `.venv-enact` non ricostruibile da script; modelli CellTypist in `~/.celltypist`.

@@ -1,0 +1,13 @@
+{
+ "tail": {
+  "tail10_median_params": 0.23984929525213858
+ },
+ "offset_vs_C7": {
+  "n_tiles": 24,
+  "dr_all_fixed": true,
+  "dc_all_fixed": true,
+  "sum_dnll": 10973.388606467804,
+  "n_tiles_c9_better": 7,
+  "median_dnll": 70.63988709673504
+ }
+}

@@ -1,0 +1,248 @@
+{
+ "id": "G-PLAUS",
+ "what": "parametri del polmone H2 dentro l'intervallo dei 5 tessuti del pannello (A1, A23 = tumore e stroma, A4, A5 di S2.0) allargato dai loro intervalli bootstrap",
+ "criterion": "mediana di H2 dentro [min lo, max hi] su A1, A23, A4, A5 (PREREG_recipe.md punto 5)",
+ "source": "results/S2.0/wfix/S2.0_edges_sections.csv",
+ "params": {
+  "sigma_e": {
+   "H2": {
+    "median": 6.63908927907001,
+    "lo": 5.454526094358898,
+    "hi": 7.458244306150016,
+    "n_tiles": 24,
+    "unit": "um"
+   },
+   "envelope": [
+    3.7584476054496254,
+    6.417794726310921
+   ],
+   "inside": false,
+   "ci_inside_envelope": false,
+   "sens_range_of_medians": [
+    4.485594647990861,
+    6.225411090229985
+   ],
+   "sens_inside_range_of_medians": false,
+   "sens_envelope_with_A6": [
+    2.506020954831622,
+    6.417794726310921
+   ],
+   "sens_inside_with_A6": false
+  },
+  "D": {
+   "H2": {
+    "median": 268.54814263114554,
+    "lo": 35.729267892018505,
+    "hi": 9997.886697190404,
+    "n_tiles": 24,
+    "unit": "um"
+   },
+   "envelope": [
+    4.665435711717709,
+    67.47708498712338
+   ],
+   "inside": false,
+   "ci_inside_envelope": false,
+   "sens_range_of_medians": [
+    6.860327792916313,
+    24.74688933131723
+   ],
+   "sens_inside_range_of_medians": false,
+   "sens_envelope_with_A6": [
+    3.421689606870535,
+    10000.00000000001
+   ],
+   "sens_inside_with_A6": true
+  },
+  "w": {
+   "H2": {
+    "median": 0.24758983394359604,
+    "lo": 0.1011181224208717,
+    "hi": 0.4340067440648265,
+    "n_tiles": 24,
+    "unit": "frazione"
+   },
+   "envelope": [
+    0.0320882033456646,
+    0.2194836877366922
+   ],
+   "inside": false,
+   "ci_inside_envelope": false,
+   "sens_range_of_medians": [
+    0.0397346980989574,
+    0.1123012254404895
+   ],
+   "sens_inside_range_of_medians": false,
+   "sens_envelope_with_A6": [
+    0.0320882033456646,
+    0.6179153422201112
+   ],
+   "sens_inside_with_A6": true
+  },
+  "ell": {
+   "H2": {
+    "median": 36.543348854573566,
+    "lo": 26.924089423591735,
+    "hi": 43.01611893925047,
+    "n_tiles": 24,
+    "unit": "um"
+   },
+   "envelope": [
+    18.91264954305263,
+    75.19074665298022
+   ],
+   "inside": true,
+   "ci_inside_envelope": true,
+   "sens_range_of_medians": [
+    24.730357429038083,
+    41.50177210774394
+   ],
+   "sens_inside_range_of_medians": true,
+   "sens_envelope_with_A6": [
+    6.676987042467871,
+    75.19074665298022
+   ],
+   "sens_inside_with_A6": true
+  }
+ },
+ "descriptive": {
+  "b": {
+   "H2": {
+    "median": 0.12955916937380876,
+    "lo": 0.059608855206854584,
+    "hi": 0.1795977304337462,
+    "n_tiles": 24,
+    "unit": "UMI per bin di 2 um"
+   },
+   "A1": {
+    "median": 0.2216435797005041,
+    "lo": 0.173708491677872,
+    "hi": 0.293132365225585,
+    "n_tiles": 130.0
+   },
+   "A23": {
+    "median": 0.3951892904845007,
+    "lo": 0.2622718465801583,
+    "hi": 0.510746188828545,
+    "n_tiles": 59.0
+   },
+   "A4": {
+    "median": 0.0297590362901803,
+    "lo": 0.0225779165935496,
+    "hi": 0.0403427736140139,
+    "n_tiles": 73.0
+   },
+   "A5": {
+    "median": 0.5518613330932979,
+    "lo": 0.4146552207931984,
+    "hi": 0.711540165373024,
+    "n_tiles": 47.0
+   }
+  },
+  "dr": {
+   "H2": {
+    "median": -8.0,
+    "lo": -8.0,
+    "hi": -8.0,
+    "n_tiles": 24,
+    "unit": "um (scarto di registrazione, righe)"
+   },
+   "A1": {
+    "median": 0.0950840801977747,
+    "lo": -0.0997749396473201,
+    "hi": 0.3116717558214424,
+    "n_tiles": 130.0
+   },
+   "A23": {
+    "median": 0.0350939291812807,
+    "lo": -0.3220572294983013,
+    "hi": 0.4306879942143797,
+    "n_tiles": 59.0
+   },
+   "A4": {
+    "median": 0.576630086428723,
+    "lo": 0.2956834024761295,
+    "hi": 0.9735097099105215,
+    "n_tiles": 73.0
+   },
+   "A5": {
+    "median": -0.1557136704125457,
+    "lo": -1.3685109806839866,
+    "hi": 0.7070106307054068,
+    "n_tiles": 47.0
+   }
+  },
+  "dc": {
+   "H2": {
+    "median": -4.0,
+    "lo": -4.0,
+    "hi": -4.0,
+    "n_tiles": 24,
+    "unit": "um (scarto di registrazione, colonne)"
+   },
+   "A1": {
+    "median": -2.2367963226639187,
+    "lo": -2.495382799195073,
+    "hi": -1.8750156132389388,
+    "n_tiles": 130.0
+   },
+   "A23": {
+    "median": -0.1690388210842127,
+    "lo": -0.4938551197583261,
+    "hi": 0.3408687586379499,
+    "n_tiles": 59.0
+   },
+   "A4": {
+    "median": -0.1166623773272891,
+    "lo": -0.4339803036923382,
+    "hi": 0.1775553298788221,
+    "n_tiles": 73.0
+   },
+   "A5": {
+    "median": -0.5467829546634468,
+    "lo": -1.3100719349778187,
+    "hi": 0.7541210825156222,
+    "n_tiles": 47.0
+   }
+  },
+  "a": {
+   "H2": {
+    "median": 1.2244404595057308,
+    "lo": 1.094350588670181,
+    "hi": 1.3614928746115709,
+    "n_tiles": 24,
+    "unit": "scala"
+   },
+   "A1": {
+    "median": 0.983863649557864,
+    "lo": 0.9671918733301296,
+    "hi": 1.011725177674187,
+    "n_tiles": 130.0
+   },
+   "A23": {
+    "median": 1.035183933996651,
+    "lo": 1.013379275382819,
+    "hi": 1.0673780611487484,
+    "n_tiles": 59.0
+   },
+   "A4": {
+    "median": 0.8900276702006683,
+    "lo": 0.7941221115601141,
+    "hi": 0.973371404581675,
+    "n_tiles": 73.0
+   },
+   "A5": {
+    "median": 1.1629965066543253,
+    "lo": 1.054224838566908,
+    "hi": 1.198462785238319,
+    "n_tiles": 47.0
+   }
+  }
+ },
+ "n_inside": 1,
+ "pass": false,
+ "c9_fix_um": [
+  -8.0,
+  -4.0
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "section": "H2",
+ "rule": "C2 (zona di bordo, S2.0)",
+ "sigma_in_um": {
+  "value": 0.7,
+  "fixed": true
+ },
+ "bootstrap": {
+  "B": 2000,
+  "seed": 20261103,
+  "unit": "tessera di bordo (300 um)",
+  "interval": "percentili 2,5 e 97,5 della mediana"
+ },
+ "n_tiles_used": 24,
+ "n_tiles_error": 0,
+ "tiles": {
+  "key": "H2",
+  "n_candidates": 484,
+  "n_admitted_R5": 26,
+  "n_excluded_areas_region": 2,
+  "n_admitted_touching_areas_tile_only": 1,
+  "n_used": 24,
+  "n_admitted_touching_S3_dev_areas_region": 6,
+  "n_npz_left": 24
+ },
+ "n_wfix_replaced": 0,
+ "n_ph5_start_missing": 0,
+ "n_D_at_upper_bound": 10,
+ "n_w_zero": 0,
+ "b_far_glass_R5": 0.1395913318649476,
+ "b_far_rule": "distance >= 300 um",
+ "params": {
+  "sigma_e": {
+   "median": 6.63908927907001,
+   "lo": 5.454526094358898,
+   "hi": 7.458244306150016,
+   "n_tiles": 24,
+   "unit": "um"
+  },
+  "D": {
+   "median": 268.54814263114554,
+   "lo": 35.729267892018505,
+   "hi": 9997.886697190404,
+   "n_tiles": 24,
+   "unit": "um"
+  },
+  "w": {
+   "median": 0.24758983394359604,
+   "lo": 0.1011181224208717,
+   "hi": 0.4340067440648265,
+   "n_tiles": 24,
+   "unit": "frazione"
+  },
+  "ell": {
+   "median": 36.543348854573566,
+   "lo": 26.924089423591735,
+   "hi": 43.01611893925047,
+   "n_tiles": 24,
+   "unit": "um"
+  },
+  "dr": {
+   "median": -8.0,
+   "lo": -8.0,
+   "hi": -8.0,
+   "n_tiles": 24,
+   "unit": "um (scarto di registrazione, righe)"
+  },
+  "dc": {
+   "median": -4.0,
+   "lo": -4.0,
+   "hi": -4.0,
+   "n_tiles": 24,
+   "unit": "um (scarto di registrazione, colonne)"
+  },
+  "a": {
+   "median": 1.2244404595057308,
+   "lo": 1.094350588670181,
+   "hi": 1.3614928746115709,
+   "n_tiles": 24,
+   "unit": "scala"
+  },
+  "b": {
+   "median": 0.12955916937380876,
+   "lo": 0.059608855206854584,
+   "hi": 0.1795977304337462,
+   "n_tiles": 24,
+   "unit": "UMI per bin di 2 um"
+  }
+ },
+ "dAIC_C2_vs_K2_per_tile": {
+  "median": 1.3328994162329764,
+  "lo": -25.404261789054544,
+  "hi": 2.0486833158356603
+ },
+ "K2_nll_recomputed_max_absdiff": 0.003981488989666104
+}
