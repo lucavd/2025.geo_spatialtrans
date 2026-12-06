@@ -92,7 +92,7 @@ None of the deviations below changes a rule of §1.1 or a number of §4; they co
 
 | Check | Expectation | Outcome | Source |
 |---|---|---|---|
-| VST reimplementation | same HVGs as Seurat | not run: Seurat is not installed on the server outside renv, so the comparison was skipped (2026-12-04). The other unit checks of the test passed (VST pass 2 in two windows = one; correlation and Jaccard of a profile with itself = 1; top_k returns k genes; ceiling of identical cells = 1; pooled_mu; run_checkpointed) | `tests/test_aim1.R` |
+| VST reimplementation | same HVGs as Seurat | PASS (2026-12-05): same 2,000 HVGs and same standardized variance as Seurat 6.0.1, installed outside renv in `~/R/seurat_lib` and loaded with `SEURAT_LIB` (log `test_aim1_seurat.log`). The other unit checks of the test passed (VST pass 2 in two windows = one; correlation and Jaccard of a profile with itself = 1; top_k returns k genes; ceiling of identical cells = 1; pooled_mu; run_checkpointed) | `tests/test_aim1.R` |
 | Split by donor | no donor ID in two splits | PASS (2026-12-04): toy data; brain 201 donors, 917,180 cells; colon 20 donors, 89,242 cells; lymph node 21 donors, 185,437 cells | ADEMP §9 point 3a; `tests/test_split.R` |
 | Reproducibility | same seed gives identical output | PASS: colon pilot stopped and restarted, numbers of repetitions as the uninterrupted pilot (C− 1,001, P 2,025) and maximum difference 0 from it; one BLAS thread per worker, maximum difference 2e-14 | ADEMP §8; logs `aim1_colon_pilot_restart1.log`, `aim1_colon_pilot_restart2.log`, `aim1_colon_pilot_blas1.log` |
 | Cell types | types evaluated as in the rule of 1.1 | PASS: target × type pairs recomputed from the split tables equal those of the results (chunk below) | DECISIONS 2026-10-29 |
