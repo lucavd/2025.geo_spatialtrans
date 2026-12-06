@@ -3,11 +3,11 @@ type: State
 title: "Stato di geo_spatialtrans"
 description: "Memoria fra le sessioni: fase, dati, numeri, bilancio dell'errore, minacce, strade fallite, prossima mossa."
 status: draft
-generated: { by: geo-agent/progetto-master, at: 2026-12-03T12:10:00+01:00 }
+generated: { by: geo-agent/progetto-master, at: 2026-12-06T10:00:00+01:00 }
 ---
 # Fase
 
-Costruzione, budget 9 (proroga di Luca 2026-12-03, «ok allora»). C8 chiusa: lo sfasamento H&E-RNA entra per REGOLA_C8 (`docs/costruzione/ESITO_C8.md`); chiesto a Luca se tenerlo (cambia il modello generativo, regola non approvata prima da lui). Resta C9: decisione sullo spostamento con la ricetta dei bordi del polmone rifatta tenendo conto dello sfasamento (ordine deciso da Luca). Dopo: decisioni 1-3 di `docs/generalita/G-GEN.md`. Conferma: polmone A′ (`docs/conferma/G3.md`), colon B (G-GEN).
+Costruzione, budget 9 (proroga di Luca 2026-12-03, «ok allora»). C8 chiusa: lo sfasamento H&E-RNA entra per REGOLA_C8 (`docs/costruzione/ESITO_C8.md`); decisione di Luca 2026-12-06: lo sfasamento resta per ora; dopo la prova sullo spostamento si tiene la versione, con o senza sfasamento, più vicina al vero su polmone e colon; a parità entro l'incertezza si tiene lo sfasamento (PAPER). Resta C9: decisione sullo spostamento con la ricetta dei bordi del polmone rifatta tenendo conto dello sfasamento (ordine deciso da Luca). Dopo: decisioni 1-3 di `docs/generalita/G-GEN.md`. Conferma: polmone A′ (`docs/conferma/G3.md`), colon B (G-GEN).
 
 # Dati
 
@@ -50,7 +50,7 @@ Voce più grande in entrambi i tessuti: stroma M-5 (polmone Yreg 0,805 contro ve
 
 # Prossima mossa
 
-C9 (ultima del budget): regola scritta prima per lo spostamento sopra Yreg (o Ysub, se Luca toglie lo sfasamento): ricetta dei bordi del polmone con lo sfasamento di H2 fissato (−8, −4 µm) invece che stimato insieme, G-PLAUS; se passa, bracci come REGOLA_C6 con regole di esito su M-5 e su M-1. Il driver `tools/costruzione/C8_run.sh` e `C7_D.py` sono riusabili. Lo spostamento allarga l'RNA attorno ai nuclei: è anche il primo test della voce 2. Altrimenti: scrittura con A′, sfasamento nel simulatore, spostamento come limite.
+C9 (ultima del budget): regola scritta prima per lo spostamento sopra Yreg e sopra Ysub, polmone e colon (la scelta fra i due segue la decisione del 2026-12-06): ricetta dei bordi del polmone con lo sfasamento di H2 fissato (−8, −4 µm) invece che stimato insieme, G-PLAUS; se passa, bracci come REGOLA_C6 con regole di esito su M-5 e su M-1. Il driver `tools/costruzione/C8_run.sh` e `C7_D.py` sono riusabili. Lo spostamento allarga l'RNA attorno ai nuclei: è anche il primo test della voce 2. Altrimenti: scrittura con A′, sfasamento nel simulatore, spostamento come limite.
 
 # Aperti
 
