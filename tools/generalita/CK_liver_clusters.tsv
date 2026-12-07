@@ -1,0 +1,18 @@
+cluster	cell_type	source
+Hep (0)	hepatocytes	UCSC Cell Browser rat-liver-atlas/tlh meta.tsv field cluster 'Hep'; Pouyabahar 2023 (doi 10.1016/j.isci.2023.108213) Fig. 1 legend: 'Hep: hepatocyte'
+Hep (1)	hepatocytes	UCSC Cell Browser rat-liver-atlas/tlh meta.tsv field cluster 'Hep'; Pouyabahar 2023 (doi 10.1016/j.isci.2023.108213) Fig. 1 legend: 'Hep: hepatocyte'
+Hep (2)	hepatocytes	UCSC Cell Browser rat-liver-atlas/tlh meta.tsv field cluster 'Hep'; Pouyabahar 2023 (doi 10.1016/j.isci.2023.108213) Fig. 1 legend: 'Hep: hepatocyte'
+Endo (3)	endothelial cells	UCSC Cell Browser rat-liver-atlas/tlh meta.tsv field cluster 'Endo'; Pouyabahar 2023 (doi 10.1016/j.isci.2023.108213) Results: 'scClusters 3 and 11 ... annotated as endothelial-enriched'
+Hep (4)	hepatocytes	UCSC Cell Browser rat-liver-atlas/tlh meta.tsv field cluster 'Hep'; Pouyabahar 2023 (doi 10.1016/j.isci.2023.108213) Fig. 1 legend: 'Hep: hepatocyte'
+Marco/Cd5l Mac (5)	Kupffer-like cells	UCSC Cell Browser rat-liver-atlas/tlh meta.tsv field cluster 'Marco/Cd5l Mac'; Pouyabahar 2023 (doi 10.1016/j.isci.2023.108213) Results, myeloid cells: 'scClusters 5 and 10 ... appear to be more Kupffer cell-like'
+Hep (6)	hepatocytes	UCSC Cell Browser rat-liver-atlas/tlh meta.tsv field cluster 'Hep'; Pouyabahar 2023 (doi 10.1016/j.isci.2023.108213) Fig. 1 legend: 'Hep: hepatocyte'
+Mesenchymal (7)	mesenchymal cells	UCSC Cell Browser rat-liver-atlas/tlh meta.tsv field cluster 'Mesenchymal'; Pouyabahar 2023 (doi 10.1016/j.isci.2023.108213) Results: 'scClusters 7 and 14 ... mesenchymal-like'
+Hep (8)	hepatocytes	UCSC Cell Browser rat-liver-atlas/tlh meta.tsv field cluster 'Hep'; Pouyabahar 2023 (doi 10.1016/j.isci.2023.108213) Fig. 1 legend: 'Hep: hepatocyte'
+Lyz2/Cd74 Mo/Mac (9)	monocytes and macrophages	UCSC Cell Browser rat-liver-atlas/tlh meta.tsv field cluster 'Lyz2/Cd74 Mo/Mac'; Pouyabahar 2023 (doi 10.1016/j.isci.2023.108213) Results, myeloid cells: scCluster 9 'enriched for recently recruited macrophage/monocyte populations' (also contains T cells, cDCs, pDCs)
+Marco/Cd5l Mac (10)	Kupffer-like cells	UCSC Cell Browser rat-liver-atlas/tlh meta.tsv field cluster 'Marco/Cd5l Mac'; Pouyabahar 2023 (doi 10.1016/j.isci.2023.108213) Results, myeloid cells: 'scClusters 5 and 10 ... appear to be more Kupffer cell-like'
+Endo (11)	endothelial cells	UCSC Cell Browser rat-liver-atlas/tlh meta.tsv field cluster 'Endo'; Pouyabahar 2023 (doi 10.1016/j.isci.2023.108213) Results: 'scClusters 3 and 11 ... annotated as endothelial-enriched'
+Hep (12)	hepatocytes	UCSC Cell Browser rat-liver-atlas/tlh meta.tsv field cluster 'Hep'; Pouyabahar 2023 (doi 10.1016/j.isci.2023.108213) Fig. 1 legend: 'Hep: hepatocyte'
+Lymphocyte (13)	lymphocytes	UCSC Cell Browser rat-liver-atlas/tlh meta.tsv field cluster 'Lymphocyte'; not named in the paper text (cluster 13 label only in the cell browser and Fig. 1G)
+Mesenchymal (14)	mesenchymal cells	UCSC Cell Browser rat-liver-atlas/tlh meta.tsv field cluster 'Mesenchymal'; Pouyabahar 2023 (doi 10.1016/j.isci.2023.108213) Results: 'scClusters 7 and 14 ... mesenchymal-like'
+Hep (15)	hepatocytes	UCSC Cell Browser rat-liver-atlas/tlh meta.tsv field cluster 'Hep'; Pouyabahar 2023 (doi 10.1016/j.isci.2023.108213) Fig. 1 legend: 'Hep: hepatocyte'
+Hep (16)	hepatocytes	UCSC Cell Browser rat-liver-atlas/tlh meta.tsv field cluster 'Hep'; Pouyabahar 2023 (doi 10.1016/j.isci.2023.108213) Fig. 1 legend: 'Hep: hepatocyte'

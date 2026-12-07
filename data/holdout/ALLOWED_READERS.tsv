@@ -33,3 +33,11 @@ tools/generalita/CG_areas.py	conferma 5	aree di P1 e P5 (regola di S3, tools/son
 tools/generalita/CG_export.py	conferma 5	ritagli H&E e esportazione delle aree di P1 e P5 (tools/sonda/S3_export.py eseguito con exec)
 tools/generalita/CG_run.sh	conferma 5	driver della prova sul colon: lancia CG_areas, CG_export e la catena congelata sulle esportazioni
 tools/generalita/CG_md5.sh	conferma 5	md5 prima e dopo dei file letti dalla prova sul colon
+tools/generalita/CK_areas.py	costruzione 12	aree di rene e fegato (REGOLA_C11 «Aree»): sola maschera in tessuto dei quadratini da 8 um e H&E, nessuna espressione
+tools/generalita/CK_reference.py	costruzione 12	riferimenti dei tipi di rene e fegato (REGOLA_C11): dalla sezione solo ID e nomi delle feature (metadato)
+tools/generalita/CK_export.py	costruzione 12	ritagli H&E ed esportazione delle aree di rene e fegato (S3_export eseguito con exec); in C12 solo tessera di prova di F3.2 (G-TILE)
+tools/generalita/CK_run.sh	costruzione 12	driver della prova di rene e fegato (REGOLA_C11); in C12 solo G-FROZEN e G-TILE, nessuna misura letta
+tools/generalita/CK_md5.sh	costruzione 12	md5 prima e dopo dei file letti dalla prova di rene e fegato
+tools/generalita/CK_sim.py	costruzione 12	simulazione dei bracci B, Ysub, Yreg di rene e fegato (REGOLA_C11): legge le esportazioni delle aree V e S
+tools/generalita/CK_D.py	costruzione 12	metro ed esiti di rene e fegato (REGOLA_C11): legge le misure, solo nella corsa di C13
+tools/generalita/CK_frozen.py	costruzione 12	G-FROZEN: rigenera unita' del polmone; delle sezioni di rene e fegato non legge nulla

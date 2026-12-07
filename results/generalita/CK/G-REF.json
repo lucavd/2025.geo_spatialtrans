@@ -1,0 +1,283 @@
+{
+ "gate": "G-REF",
+ "rule": "docs/costruzione/REGOLA_C11.md",
+ "erratum": "UCSC matrix was SCTransform-corrected counts; raw GEO counts used (PI decision 2026-12-07)",
+ "checks": [
+  {
+   "check": "hlca_md5_identical:ref_L_counts.mtx",
+   "value": {
+    "rebuilt": "d0d5454bda49da61e73366061714f91f",
+    "frozen": "d0d5454bda49da61e73366061714f91f"
+   },
+   "required": "identical",
+   "pass": true
+  },
+  {
+   "check": "hlca_md5_identical:ref_L_cells.csv",
+   "value": {
+    "rebuilt": "e6109a9ece59c27dbe36e69fa7daa201",
+    "frozen": "e6109a9ece59c27dbe36e69fa7daa201"
+   },
+   "required": "identical",
+   "pass": true
+  },
+  {
+   "check": "hlca_md5_identical:ref_L_genes.tsv",
+   "value": {
+    "rebuilt": "36868df065e396a221ecab5f33d11ef1",
+    "frozen": "36868df065e396a221ecab5f33d11ef1"
+   },
+   "required": "identical",
+   "pass": true
+  },
+  {
+   "check": "hlca_md5_identical:markers_L.csv",
+   "value": {
+    "rebuilt": "bce8f7e7e78dd089edb5ad445f2a5a79",
+    "frozen": "bce8f7e7e78dd089edb5ad445f2a5a79"
+   },
+   "required": "identical",
+   "pass": true
+  },
+  {
+   "check": "hlca_json_identical_except_sec",
+   "value": true,
+   "required": "identical",
+   "pass": true
+  },
+  {
+   "check": "kidney_types",
+   "value": 16,
+   "required": ">= 8",
+   "pass": true
+  },
+  {
+   "check": "kidney_common_genes",
+   "value": 17056,
+   "required": ">= 5000",
+   "pass": true
+  },
+  {
+   "check": "kidney_markers_per_type_min",
+   "value": {
+    "min": 50,
+    "by_type": {
+     "ATL": 50,
+     "CNT": 50,
+     "DCT": 50,
+     "DTL": 50,
+     "EC": 50,
+     "FIB": 50,
+     "IC": 50,
+     "IMM": 50,
+     "NEU": 50,
+     "PC": 50,
+     "PEC": 50,
+     "POD": 50,
+     "PT": 50,
+     "PapE": 50,
+     "TAL": 50,
+     "VSM/P": 50
+    }
+   },
+   "required": ">= 25",
+   "pass": true
+  },
+  {
+   "check": "liver_types",
+   "value": 6,
+   "required": "== 6",
+   "pass": true
+  },
+  {
+   "check": "liver_common_genes",
+   "value": 16811,
+   "required": ">= 5000",
+   "pass": true
+  },
+  {
+   "check": "liver_markers_per_type_min",
+   "value": {
+    "min": 50,
+    "by_type": {
+     "Kupffer-like cells": 50,
+     "endothelial cells": 50,
+     "hepatocytes": 50,
+     "lymphocytes": 50,
+     "mesenchymal cells": 50,
+     "monocytes and macrophages": 50
+    }
+   },
+   "required": ">= 25",
+   "pass": true
+  },
+  {
+   "check": "liver_integer_maxdev_raw",
+   "value": 0.0,
+   "required": "<= 1e-06",
+   "pass": true
+  },
+  {
+   "check": "liver_match_share_unique",
+   "value": 0.995181455113735,
+   "required": ">= 0.99",
+   "pass": true
+  },
+  {
+   "check": "liver_match_raw_total_ge_nCount_share",
+   "value": 1.0,
+   "required": "== 1",
+   "pass": true
+  },
+  {
+   "check": "liver_match_raw_nnz_ge_nFeature_share",
+   "value": 1.0,
+   "required": "== 1",
+   "pass": true
+  },
+  {
+   "check": "liver_match_shuffled_share",
+   "value": 0.0,
+   "required": "< 0.01",
+   "pass": true
+  }
+ ],
+ "pass": {
+  "hlca": true,
+  "kidney": true,
+  "liver": true
+ },
+ "facts": {
+  "kidney": {
+   "n_types": 16,
+   "types": [
+    "ATL",
+    "CNT",
+    "DCT",
+    "DTL",
+    "EC",
+    "FIB",
+    "IC",
+    "IMM",
+    "NEU",
+    "PC",
+    "PEC",
+    "POD",
+    "PT",
+    "PapE",
+    "TAL",
+    "VSM/P"
+   ],
+   "n_pool": 87467,
+   "n_ref": 36849,
+   "n_ref_by_type_min_max": [
+    35,
+    3000
+   ],
+   "types_pool": {
+    "PT": 19433,
+    "TAL": 13258,
+    "PC": 10030,
+    "EC": 8876,
+    "FIB": 8260,
+    "IC": 4806,
+    "IMM": 4512,
+    "DTL": 4216,
+    "DCT": 3812,
+    "CNT": 3415,
+    "ATL": 2865,
+    "VSM/P": 1962,
+    "POD": 1138,
+    "PEC": 527,
+    "PapE": 322,
+    "NEU": 35
+   },
+   "n_genes_common": 17056,
+   "n_genes_panel": 18132,
+   "n_normal": 87467,
+   "n_donors_normal": 13,
+   "raw_nonint": 0,
+   "raw_neg": 0,
+   "md5": "b68726e9dcc45fa04633fdf919c03f15",
+   "url": "https://datasets.cellxgene.cziscience.com/5dc03d39-ac5f-49e1-8630-a64d2e6e293b.h5ad"
+  },
+  "liver": {
+   "n_types": 6,
+   "types": [
+    "Kupffer-like cells",
+    "endothelial cells",
+    "hepatocytes",
+    "lymphocytes",
+    "mesenchymal cells",
+    "monocytes and macrophages"
+   ],
+   "n_pool": 22925,
+   "n_ref": 9639,
+   "n_ref_by_type_min_max": [
+    410,
+    3000
+   ],
+   "types_pool": {
+    "hepatocytes": 16286,
+    "endothelial cells": 2601,
+    "Kupffer-like cells": 1666,
+    "mesenchymal cells": 1249,
+    "monocytes and macrophages": 713,
+    "lymphocytes": 410
+   },
+   "n_genes_common": 16811,
+   "n_genes_panel": 21429,
+   "n_rats": 4,
+   "n_clusters": 17,
+   "n_cells_matched": 22925,
+   "md5_sources": {
+    "match_json": "985c8866e99bab70b1ebbd9c24f681c0",
+    "match_csv": "46cdaf4b5c4496d1f1af6f95425dd9ee",
+    "GSM6784658_RAT_SHAM_DA_M_10WK_004_strained_matrix.mtx.gz": "8a90c09c93b59e65f86306091d67886d",
+    "GSM6784659_RAT_SHAM_DA_M_10WK_003_strained_matrix.mtx.gz": "312081f2dbab4d4f74f10c1654579e39",
+    "GSM6784660_RAT_SHAM_LEW_M_13WK_001_strained_matrix.mtx.gz": "4088907afd8d0d4cf6005192540e6362",
+    "GSM6784661_RAT_SHAM_LEW_M_13WK_002_strained_matrix.mtx.gz": "c8a637bc58f62e902fd0d7f3d31f72c5",
+    "features": "67677c008beb47a4dc2d7911fd59276f"
+   },
+   "urls_mtx": {
+    "GSM6784658_RAT_SHAM_DA_M_10WK_004_strained_matrix.mtx.gz": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM6784nnn/GSM6784658/suppl/GSM6784658_RAT_SHAM_DA_M_10WK_004_strained_matrix.mtx.gz",
+    "GSM6784659_RAT_SHAM_DA_M_10WK_003_strained_matrix.mtx.gz": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM6784nnn/GSM6784659/suppl/GSM6784659_RAT_SHAM_DA_M_10WK_003_strained_matrix.mtx.gz",
+    "GSM6784660_RAT_SHAM_LEW_M_13WK_001_strained_matrix.mtx.gz": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM6784nnn/GSM6784660/suppl/GSM6784660_RAT_SHAM_LEW_M_13WK_001_strained_matrix.mtx.gz",
+    "GSM6784661_RAT_SHAM_LEW_M_13WK_002_strained_matrix.mtx.gz": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM6784nnn/GSM6784661/suppl/GSM6784661_RAT_SHAM_LEW_M_13WK_002_strained_matrix.mtx.gz"
+   },
+   "features_url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7699nnn/GSM7699565/suppl/GSM7699565_SingleNuc_DA_SHAM003_CST_3pr_v3_filtered_matrix_features.tsv.gz",
+   "n_genes_raw": 32883,
+   "n_genes_kept": 16811,
+   "match": {
+    "share_unique": 0.995181455113735,
+    "n_matched": 22925,
+    "n_cells": 23036,
+    "share_raw_total_ge_nCount": 1.0,
+    "share_raw_nnz_ge_nFeature": 1.0,
+    "ratio_raw_total_over_nCount_q": {
+     "min": 2.1013209395727683,
+     "q05": 2.322178848674426,
+     "median": 2.71663034690985,
+     "q95": 3.606413487033256,
+     "max": 15.005105834312213
+    },
+    "shuffled_n_unique": 0,
+    "shuffled_share": 0.0,
+    "unmatched_by_type": {
+     "hepatocytes": 102,
+     "endothelial cells": 7,
+     "Kupffer-like cells": 2
+    },
+    "ucsc_nnz_eq_nFeature_share": 1.0,
+    "n_ucsc_symbols": 13071,
+    "n_ucsc_symbols_unmapped": 0,
+    "skipped_nonzeros_per_cell_median": 0.0,
+    "raw_integer_maxdev": 0.0,
+    "raw_negative": 0,
+    "pass": true
+   },
+   "ref_sct": "/mnt/micron/geo_spatialtrans/CK_run/liver/ref_sct"
+  }
+ },
+ "consequence": null
+}

@@ -1,0 +1,70 @@
+{
+ "gate": "G-TILE",
+ "rule": "docs/costruzione/REGOLA_C11.md \u00abCancelli\u00bb: si leggono solo codice d'uscita e presenza dei file",
+ "tissue": "kidney",
+ "root": "/mnt/micron/geo_spatialtrans/CK_run/kidney/tile",
+ "ref": "/mnt/micron/geo_spatialtrans/CK_run/kidney/ref",
+ "exit_codes": {
+  "tile": 0,
+  "chain_driver": 0,
+  "geom": 0,
+  "chain_fail_lines": 0,
+  "stardist": 0,
+  "crop": 0,
+  "export": 0
+ },
+ "files_present": {
+  "/mnt/micron/geo_spatialtrans/CK_run/kidney/tile/areas_tile_KV.csv": true,
+  "/mnt/micron/geo_spatialtrans/CK_run/kidney/tile/seg/KV_tumour_1/roi.tif": true,
+  "/mnt/micron/geo_spatialtrans/CK_run/kidney/tile/seg/KV_tumour_1/crop.json": true,
+  "/mnt/micron/geo_spatialtrans/CK_run/kidney/tile/seg/KV_tumour_1/stardist.npz": true,
+  "/mnt/micron/geo_spatialtrans/CK_run/kidney/tile/runs/V/KV_tumour_1/bins.parquet": true,
+  "/mnt/micron/geo_spatialtrans/CK_run/kidney/tile/runs/V/KV_tumour_1/X.parquet": true,
+  "/mnt/micron/geo_spatialtrans/CK_run/kidney/tile/runs/V/KV_tumour_1/genes.tsv": true,
+  "/mnt/micron/geo_spatialtrans/CK_run/kidney/tile/runs/V/KV_tumour_1/cells.parquet": true,
+  "/mnt/micron/geo_spatialtrans/CK_run/kidney/tile/runs/V/KV_tumour_1/export.json": true,
+  "/mnt/micron/geo_spatialtrans/CK_run/kidney/tile/runs/V/KV_tumour_1/b2c_label.json": true,
+  "/mnt/micron/geo_spatialtrans/CK_run/kidney/tile/runs/V/KV_tumour_1/exp_labels_expanded.npy": true,
+  "/mnt/micron/geo_spatialtrans/CK_run/kidney/tile/runs/V/KV_tumour_1/blocks.csv": true,
+  "/mnt/micron/geo_spatialtrans/CK_run/kidney/tile/runs/V/KV_tumour_1/blocks_counts.mtx": true,
+  "/mnt/micron/geo_spatialtrans/CK_run/kidney/tile/runs/V/KV_tumour_1/rctd.json": true,
+  "/mnt/micron/geo_spatialtrans/CK_run/kidney/tile/runs/V/KV_tumour_1/rctd_blocks.csv": true,
+  "/mnt/micron/geo_spatialtrans/CK_run/kidney/tile/runs/V/KV_tumour_1/labels_transferred.parquet": true,
+  "/mnt/micron/geo_spatialtrans/CK_run/kidney/tile/runs/V/KV_tumour_1/cells_label.parquet": true,
+  "/mnt/micron/geo_spatialtrans/CK_run/kidney/tile/runs/V/KV_tumour_1/chain_times.tsv": true,
+  "/mnt/micron/geo_spatialtrans/CK_run/kidney/tile/measures/V/KV_tumour_1.json": true
+ },
+ "n_files_present": 19,
+ "n_files": 19,
+ "pass": true,
+ "ref_md5": [
+  "d3f4733879a1e8c590a959aa9b2ddda2",
+  "ref_L_counts.mtx",
+  "3536349e968137840481715011ebed33",
+  "ref_L_cells.csv",
+  "57aa5b236d27e697874e41b5dbb5b987",
+  "ref_L_genes.tsv",
+  "3ee564d37d42f689e717ccb49bb526ba",
+  "markers_L.csv"
+ ],
+ "geometry": {
+  "pass": true,
+  "file": "/mnt/micron/geo_spatialtrans/CK_run/kidney/tile/geometry.json",
+  "auc_identity": {
+   "kidney": 0.9641239212353588,
+   "lung_H2": 0.9303828108829845,
+   "colon_P2": 0.9403505322556309
+  },
+  "auc_margin": {
+   "kidney": 0.4438314267083746,
+   "lung_H2": 0.23893242661379255,
+   "colon_P2": 0.1994293250629836
+  },
+  "nuclear_coverage_tile": 0.083328,
+  "nuclear_coverage_accepted": [
+   0.025852444444444445,
+   0.37590755555555555
+  ]
+ },
+ "geometry_note": "controllo in piu' (coordinatore, C12), non della regola: pass = regola di G-TILE; la corsa richiede anche geometry.pass"
+}

@@ -1,0 +1,78 @@
+{
+ "gate": "G-FROZEN",
+ "rule": "docs/costruzione/REGOLA_C11.md",
+ "pass": true,
+ "n": 61,
+ "n_ok": 61,
+ "rule_commit": "337ea99",
+ "frozen_files": 159,
+ "root": "/mnt/micron/geo_spatialtrans/CK_run/frozen_check",
+ "failing": [],
+ "by_group": [
+  {
+   "group": "B H2_tumour_1_k0",
+   "sum": 4,
+   "count": 4
+  },
+  {
+   "group": "P H2_tumour_1",
+   "sum": 2,
+   "count": 2
+  },
+  {
+   "group": "Yreg H2_tumour_1_k0",
+   "sum": 11,
+   "count": 11
+  },
+  {
+   "group": "Ysub H2_tumour_1_k0",
+   "sum": 10,
+   "count": 10
+  },
+  {
+   "group": "catena Yreg H2c_tumour_1",
+   "sum": 9,
+   "count": 9
+  },
+  {
+   "group": "catena Ysub H2c_tumour_1",
+   "sum": 9,
+   "count": 9
+  },
+  {
+   "group": "esportazione V H2_tumour_1",
+   "sum": 7,
+   "count": 7
+  },
+  {
+   "group": "h (exec)",
+   "sum": 1,
+   "count": 1
+  },
+  {
+   "group": "metro (CK_D dpos)",
+   "sum": 1,
+   "count": 1
+  },
+  {
+   "group": "parametri di B (tumour)",
+   "sum": 2,
+   "count": 2
+  },
+  {
+   "group": "parte 1",
+   "sum": 3,
+   "count": 3
+  },
+  {
+   "group": "profilo intorno al nucleo",
+   "sum": 1,
+   "count": 1
+  },
+  {
+   "group": "stimatore dello sfasamento",
+   "sum": 1,
+   "count": 1
+  }
+ ]
+}

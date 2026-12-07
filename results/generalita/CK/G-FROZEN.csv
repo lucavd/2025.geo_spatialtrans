@@ -1,0 +1,62 @@
+group,item,kind,ok,value
+parte 1,"git diff --stat 337ea99 (albero di lavoro), 159 file",git,True,
+parte 1,git diff --stat 337ea99 HEAD,git,True,
+parte 1,git status dei congelati,git,True,
+Ysub H2_tumour_1_k0,X.parquet,md5,True,c0032a58a1d23a9194d27fb441d4e932
+Ysub H2_tumour_1_k0,bins.parquet,md5,True,d96e43bb560393e32f09c143388e4044
+Ysub H2_tumour_1_k0,cells.parquet,md5,True,85be07dc8a15b991fbc74ff45163ea74
+Ysub H2_tumour_1_k0,territory.npy,md5,True,2fac144b91e8a6ae90116a307b054216
+Ysub H2_tumour_1_k0,cell_truth.npz,md5,True,3b482078f94c3d74ccabd41a5762b18b
+Ysub H2_tumour_1_k0,genes.tsv,md5,True,bddb40ede104fab5ab204d523812180c
+Ysub H2_tumour_1_k0,cells_src.parquet,md5,True,9f5981f8f174e74044e6a692ea04519f
+Ysub H2_tumour_1_k0,C3_check.json,md5,True,5223fe272943094571ff1a130e6b3b6d
+Ysub H2_tumour_1_k0,S4_check.json,json max|diff| (senza sec),True,0 []
+Ysub H2_tumour_1_k0,export.json,json max|diff| (senza sec),True,0 []
+catena Ysub H2c_tumour_1,H2c_tumour_1.json,"json max|diff| (senza b2c_sec,rctd_sec,measures_sec)",True,0 []
+catena Ysub H2c_tumour_1,exp_labels_expanded.npy,md5,True,ffd45fa1cc5127ecb9bc8304495a0b2b
+catena Ysub H2c_tumour_1,blocks.csv,md5,True,0d646fbef4d0a59fc7776f3622161ad5
+catena Ysub H2c_tumour_1,blocks_counts.mtx,md5,True,3d7869775bf35f94662d2ac73f940160
+catena Ysub H2c_tumour_1,rctd_blocks.csv,md5,True,c7ce4d0bff8dacdcfe81296243ae4c3e
+catena Ysub H2c_tumour_1,labels_transferred.parquet,md5,True,74c6aac2cd68aa4ffd971efe1c3804dd
+catena Ysub H2c_tumour_1,cells_label.parquet,md5,True,eb6e4b1bc50a3f21566e59050f78998d
+catena Ysub H2c_tumour_1,b2c_label.json,json max|diff| (senza sec),True,0 []
+catena Ysub H2c_tumour_1,rctd.json,json max|diff| (senza sec),True,0 []
+Yreg H2_tumour_1_k0,bins.parquet,md5,True,dad363476488654ea859651e838484d7
+Yreg H2_tumour_1_k0,X.parquet,md5,True,c0032a58a1d23a9194d27fb441d4e932
+Yreg H2_tumour_1_k0,cells.parquet,md5,True,85be07dc8a15b991fbc74ff45163ea74
+Yreg H2_tumour_1_k0,territory.npy,md5,True,2fac144b91e8a6ae90116a307b054216
+Yreg H2_tumour_1_k0,cell_truth.npz,md5,True,3b482078f94c3d74ccabd41a5762b18b
+Yreg H2_tumour_1_k0,genes.tsv,md5,True,bddb40ede104fab5ab204d523812180c
+Yreg H2_tumour_1_k0,cells_src.parquet,md5,True,9f5981f8f174e74044e6a692ea04519f
+Yreg H2_tumour_1_k0,C3_check.json,md5,True,5223fe272943094571ff1a130e6b3b6d
+Yreg H2_tumour_1_k0,S4_check.json,json max|diff| (senza sec),True,0 []
+Yreg H2_tumour_1_k0,export.json,json max|diff| (senza sec),True,0 []
+Yreg H2_tumour_1_k0,"apply.json: dr, dc, kind, files",json,True,dr=4 dc=2
+catena Yreg H2c_tumour_1,H2c_tumour_1.json,"json max|diff| (senza b2c_sec,rctd_sec,measures_sec)",True,0 []
+catena Yreg H2c_tumour_1,exp_labels_expanded.npy,md5,True,636a800ebb996d851c3346cf8b1254db
+catena Yreg H2c_tumour_1,blocks.csv,md5,True,2d1a87eca541e82ee7631c285f7d8a34
+catena Yreg H2c_tumour_1,blocks_counts.mtx,md5,True,3d7869775bf35f94662d2ac73f940160
+catena Yreg H2c_tumour_1,rctd_blocks.csv,md5,True,8aaedd989c06e52a50092533454818a7
+catena Yreg H2c_tumour_1,labels_transferred.parquet,md5,True,41ff58278a99420ce7ab1025e48a393d
+catena Yreg H2c_tumour_1,cells_label.parquet,md5,True,a824d127a2e7384dcff05c15082b29de
+catena Yreg H2c_tumour_1,b2c_label.json,json max|diff| (senza sec),True,0 []
+catena Yreg H2c_tumour_1,rctd.json,json max|diff| (senza sec),True,0 []
+esportazione V H2_tumour_1,bins.parquet,md5,True,b53c60079e01d4c44684b46cbb7a19da
+esportazione V H2_tumour_1,X.parquet,md5,True,dc10831cb5405a27d75e31c15115f1b6
+esportazione V H2_tumour_1,genes.tsv,md5,True,bddb40ede104fab5ab204d523812180c
+esportazione V H2_tumour_1,cells.parquet,md5,True,2a73401b5afaed3653cd6feacd9bb0db
+esportazione V H2_tumour_1,export.json,json max|diff| (senza sec_export),True,0 []
+esportazione V H2_tumour_1,crop.json,json max|diff| (senza ),True,0 []
+esportazione V H2_tumour_1,roi.tif,md5,True,123646a73e7f7baf5d717decb30fccbe
+P H2_tumour_1,X.parquet,md5,True,570cc90af4e60a5f0b6a29ee2c5950c9
+P H2_tumour_1,export.json,json max|diff| (senza sec_export),True,0 []
+parametri di B (tumour),params_tumour.npz,npz arrays,True,
+parametri di B (tumour),params_tumour.json,md5,True,1cda23c405f9397bd91d61447937ad07
+B H2_tumour_1_k0,X.parquet,md5,True,ae3dcd0175bb25333695766dd1d32acd
+B H2_tumour_1_k0,bins.parquet,md5,True,05aa429f7a47741edb90fe20ada5c922
+B H2_tumour_1_k0,cells.parquet,md5,True,e074834be94ee56089750a84ec4486d8
+B H2_tumour_1_k0,B_check.json,"json max|diff| (senza sec,src)",True,0 []
+profilo intorno al nucleo,nuc_profile_tumour.json,md5,True,cc2e4f33cc3c1995e537d842b9f1009c
+h (exec),h_L.csv tumour = results/conferma/h_L.csv,csv,True,/mnt/micron/geo_spatialtrans/CK_run/frozen_check/hchk/h_L.csv
+metro (CK_D dpos),"D, se, (ii) del gruppo tumour = D_conferma.json",json pass,True,/mnt/micron/geo_spatialtrans/CK_run/frozen_check/dpos/dpos.json
+stimatore dello sfasamento,C8_shiftest su CF_run V H2_tumour_1 = grev_area_shifts.csv,json pass,True,/mnt/micron/geo_spatialtrans/CK_run/frozen_check/shiftpos/shiftpos.json
