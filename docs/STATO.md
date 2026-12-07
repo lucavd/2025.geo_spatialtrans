@@ -55,7 +55,7 @@ Cancello di Luca (budget finito, allarme TETTO): scrittura con A′, sfasamento 
 
 # Aperti
 
-- Check smoke rosso dal 2026-12-06: C-3 devia di 2,6e-4 sul solo braccio vero (8 UMI su 49 cellule). Causa: driver NVIDIA aggiornato da apt il 2026-12-05 senza riavvio (modulo 595.99, librerie 595.112, «Driver/library version mismatch»); TensorFlow non vede la GPU e StarDist gira sulla CPU. Serve un riavvio (Luca). Poi: `python3 tools/progetto.py check smoke`; `chiudi --sessione C9 --affermazione A2 --ipotesi "spostamento con ricetta dei bordi a sfasamento fissato" --atteso 0` (nessuna misura nuova).
+- Check smoke rosso dal 2026-12-06: C-3 devia di 2,6e-4 sul solo braccio vero (8 UMI su 49 cellule). Causa: driver NVIDIA aggiornato da apt il 2026-12-05 senza riavvio (modulo 595.99, librerie 595.112, «Driver/library version mismatch»); TensorFlow non vede la GPU e StarDist gira sulla CPU (torch invece la vede: causa probabile, si prova solo riavviando). Serve un riavvio (Luca), da concordare con gli altri utenti. Poi: `python3 tools/progetto.py check smoke`; `chiudi --sessione C9 --affermazione A2 --ipotesi "spostamento con ricetta dei bordi a sfasamento fissato" --atteso 0` (nessuna misura nuova).
 - DEC-093 R-8: 18 107 geni comuni dichiarati, 18 024 dai file; fonte non trovata.
 - `tools/okf.py check` rosso da SC1.
 - `.venv-enact` non ricostruibile da script; modelli CellTypist in `~/.celltypist`.
