@@ -3,17 +3,17 @@ type: State
 title: "Stato di geo_spatialtrans"
 description: "Memoria fra le sessioni: fase, dati, numeri, bilancio dell'errore, minacce, strade fallite, prossima mossa."
 status: draft
-generated: { by: geo-agent/progetto-master, at: 2026-12-07T13:00:00+01:00 }
+generated: { by: geo-agent/progetto-master, at: 2026-12-07T21:00:00+01:00 }
 ---
 # Fase
 
-Costruzione, budget 9 di 9 finito. C9 corsa senza bracci (`docs/costruzione/ESITO_C9.md`), non registrata: check smoke rosso. Riesame D fatto il 2026-12-07 (`docs/riesame/RIESAME_D.md`, fatti in `FATTI_D.md`): obiettivo continuare con A′; proposta proroga 9 → 14 con regola scritta (§ 6); decide Luca (§ 7). Conferma: polmone A′ (`docs/conferma/G3.md`), colon B (G-GEN).
+Costruzione, 10 sessioni di 14 (proroga del 2026-12-07 dopo il riesame D, `docs/riesame/RIESAME_D.md`). C9 chiusa come colpo su A2 (`ESITO_C9.md`). C10 chiusa: esito 2, niente correzione (`docs/costruzione/ESITO_C10.md`). Conferma: polmone A′ (`docs/conferma/G3.md`), colon B (G-GEN).
 
 # Dati
 
 - Polmone 10x (CG000709, 1 donatore): H1, H2, X1 in `/mnt/micron/geo_spatialtrans/data_lung/`.
 - Colon 10x: P2 taratura; P1, P5 letti. Sigillati: rene umano e fegato di ratto (`data_holdout/HumanKidney_FFPE_SR401`, `RatLiver_6p5mm_SR410`).
-- Uscite: `CF_run/`, `CG_run/`, `C7_run/`, `C8_run/`, `C9_run/` su micron; tabelle `results/conferma/`, `results/generalita/`, `results/costruzione/C6/`-`C9/`, `results/riesame/D/`.
+- Uscite: `CF_run/`, `CG_run/`, `C7_run/`, `C8_run/`, `C9_run/` su micron; tabelle `results/conferma/`, `results/generalita/`, `results/costruzione/C6/`-`C10/`, `results/riesame/D/`.
 
 # Numeri dell'articolo (firmati)
 
@@ -32,7 +32,10 @@ Sostituzione perfetta in Yreg (`results/riesame/D/`):
 2. Polmone: nessuna voce domina (stroma M-1 1,98, M-4 1,88, M-5 1,82 h²); A1 al tetto, non cambia più.
 3. Sfasamento (C8): 4 % dello scarto di stroma M-5 sul colon, 13 % sul polmone. Nel simulatore.
 4. Spostamento: ricetta dei bordi fallita (C7, C9). Limite dichiarato.
-Ipotesi del riesame: lo scarto di M-5 viene da RNA mescolato fra cellule vicine nel vero (spostamento o fondo), non dalla distribuzione dentro la cellula.
+5. Mescolamento fra cellule (C10, stroma): Δ S2_out polmone 0,093 (−0,093; 0,332), colon 0,096 (−0,049; 0,254); ΔG sopra 0; il banale ha lo stesso scarto. Non sostenuto con 5 aree: M-5 è limite comune.
+6. CP-PROF di C10: anello d10 del tumore del polmone (Δw 0,068; 0,018 a 0,124). Piccola.
+
+Rifatto dopo due colpi (C9, C10), 2026-12-07 (`results/riesame/D/C_voices_colon_Yreg.csv`, quote della somma netta): stroma M-5 86,9 %, senza ipotesi aperta (sfasamento tenuto, spostamento chiuso, mescolamento non sostenuto); sopra il 10 % anche tumore M-1 17,6 % (rapporto nucleo/resto fallito in C1) e tumore M-5 17,1 % (C10: Δ S2_out 0,028, −0,107 a 0,144). Il piano approvato da Luca passa alla generalità; riaprire il colon su queste voci è una proposta da portargli, non una mossa già decisa.
 
 # Minacce alla validità
 
@@ -49,18 +52,18 @@ Ipotesi del riesame: lo scarto di M-5 viene da RNA mescolato fra cellule vicine 
 - A5 con il coseno grezzo (S8); LuCA per i tipi tumorali (S9); nuclei veri per A5 (C4); verità indipendente (C5).
 - Rapporto nucleo/resto per M-1 (C1). Miscela dei profili (C2).
 - Spostamento con la ricetta dei bordi: scarto libero (C7) e fissato a (−8, −4) µm (C9), G-PLAUS fallito due volte. Strada chiusa.
+- Mescolamento fra cellule come causa di M-5 (C10, esito 2 di REGOLA_C10): nessuna correzione.
 
 # Prossima mossa
 
-Proroga 9 → 14 registrata (Luca 2026-12-07: «ok proproga prepara la prossima sessione»). C10 = misura del mescolamento fra cellule: regola `docs/costruzione/REGOLA_C10.md` approvata (Luca 2026-12-07: «1. ok»), codice `tools/costruzione/C10_mix.py` provato su un'area (`dry`). Niente riavvio del server: Luca 2026-12-07, «no e non chiederlo più». Ordine di C10: riparare il check senza riavvio (C-3 confronta la catena ridotta con un riferimento scritto con StarDist su GPU; ora StarDist gira su CPU: riferimento separato per il percorso CPU, scritto con `S3_smoke_check.py --init`, scelto dal dispositivo che TensorFlow vede, identità 1e-9 invariata; scarto CPU contro GPU dichiarato), `check smoke`, `chiudi --sessione C9`; poi `.venv/bin/python -B tools/costruzione/C10_mix.py run` (pochi minuti), esito in `results/costruzione/C10/summary.json`. Poi correzione solo con l'esito 1; metro di rene e fegato prima di aprirli; corsa unica contro B; scrittura.
+C11 (costruzione 11 di 14) = metro di rene e fegato prima di aprirli (piano approvato da Luca: riesame, misura della voce 2, correzione solo con esito 1, generalità su rene e fegato, scrittura). Dati sigillati in `data_holdout/` (HumanKidney_FFPE_SR401, RatLiver_6p5mm_SR410): regola scritta prima (aree, riferimento dei tipi, tetto fra metà, pavimento B, soglia = tetto + δ), ok di Luca alle previsioni, poi corsa unica contro B; poi scrittura. Niente riavvio del server (Luca, 2026-12-07).
 
 # Aperti
 
-- Check smoke rosso dal 2026-12-06: solo C-3 (2,648e-04), StarDist su CPU (driver NVIDIA 595.99 contro librerie 595.112, nessun riavvio per decisione di Luca). Il check rosso riscrive `results/misura.json` con il banale: ripristinare con `git checkout`.
-- C9: `chiudi --sessione C9 --affermazione A2 --ipotesi "spostamento con ricetta dei bordi a sfasamento fissato" --atteso 0` dopo il check verde.
+- StarDist su CPU (driver 595.99, librerie 595.112): C-3 usa `results/sonda/S3/smoke_ref_cpu.json` (scarto contro GPU 2,648e-04, nel file). Un check rosso riscrive `results/misura.json` con il banale: `git checkout`.
+- `results/misura.json` resta quello di sviluppo (0,200): gli allarmi TETTO e REGRESSIONE A4 (falso, criterio cambiato il 2026-12-01, d8a2104) vanno riletti su `results/conferma/esiti.json`.
 - DEC-093 R-8: 18 107 geni comuni dichiarati, 18 024 dai file; fonte non trovata.
 - `tools/okf.py check` rosso da SC1.
 - `.venv-enact` non ricostruibile da script; modelli CellTypist in `~/.celltypist`.
 - Non tracciati: `results/F3.2/sheets/` (PNG 18-19 novembre).
 - REGOLA_C6 punto 3: b = 0,197 è il fondo del vetro lontano, non la b della C2 (0,395).
-- Allarme REGRESSIONE A4: falso (criterio cambiato il 2026-12-01, d8a2104).
