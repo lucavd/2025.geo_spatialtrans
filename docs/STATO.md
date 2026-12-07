@@ -52,7 +52,7 @@ Ipotesi del riesame: lo scarto di M-5 viene da RNA mescolato fra cellule vicine 
 
 # Prossima mossa
 
-Luca sceglie fra le tre opzioni di `RIESAME_D.md` § 7 (consiglio: 1). Con l'opzione 1: riavvio (Luca, con gli altri utenti), `check smoke`, `chiudi --sessione C9`, poi `proroga --sessioni 5` con le parole di Luca; C10 = misura del profilo radiale (vicino e lontano dal nucleo, Vreg contro Yreg, stroma e tumore, polmone e colon), con `REGOLA_C10.md` committata prima del calcolo secondo il § 6. Correzione solo se la regola la apre. Poi metro adattato per rene e fegato scritto prima di aprirli (riferimento dei tipi del ratto da trovare), corsa unica Yreg contro B, scrittura.
+Proroga 9 → 14 registrata (Luca 2026-12-07: «ok proproga prepara la prossima sessione»). C10 = misura del mescolamento fra cellule: bozza `docs/costruzione/REGOLA_C10.md` (Vreg contro Ysub; S1 profilo di C1, S2 marcatori estranei per anello; CP-PROF, CP-MIX, CN-SELF; tre esiti), in attesa dell'ok di Luca sulle previsioni. Ordine: riavvio (Luca, con gli altri utenti), `check smoke`, `chiudi --sessione C9`; apertura di C10: fissare file dei tipi e liste dei marcatori di M-3, commit della regola, calcolo. Input: `tools/sonda/C1_params.py` (`profile`), `tools/sonda/C4_diag_geom.py` (`radial`, `nuclei`), `tools/costruzione/C8_common.py`; aree in `CF_run/runs/{V,Ysub}`, `CG_run/runs/{V,Ysub}`, `C8_run/{lung,colon}/runs/{Vreg,Yreg}`. Poi correzione solo con l'esito 1; metro di rene e fegato prima di aprirli; corsa unica contro B; scrittura.
 
 # Aperti
 

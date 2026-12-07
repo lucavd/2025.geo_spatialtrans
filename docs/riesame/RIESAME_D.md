@@ -73,7 +73,7 @@ Proroga: i numeri firmati del polmone non possono più cambiare (A1 al tetto, me
 
 # 6. Regola di esito della sessione di misura (se Luca la conferma; livello: ipotesi)
 
-Ipotesi chiave: lo scarto di stroma M-5 viene da RNA che nel vero si mescola fra cellule vicine (spostamento o fondo) e che nessun braccio produce. Prova più economica: profilo radiale degli UMI dal centro del nucleo, vicino e lontano (oltre il bordo della cellula), Vreg contro Yreg, stroma e tumore, polmone e colon, bootstrap sulle 5 aree. Distanze e statistica si scrivono e si committano in `REGOLA_C10.md` prima del calcolo.
+Ipotesi chiave: lo scarto di stroma M-5 viene da RNA che nel vero si mescola fra cellule vicine (spostamento o fondo) e che nessun braccio produce. Prova più economica: profilo radiale degli UMI dal centro del nucleo, vicino e lontano (oltre il bordo della cellula), Vreg contro Ysub (entrambi allineati; V contro Yreg come sensibilità, correzione del 2026-12-07 in `REGOLA_C10.md`), stroma e tumore, polmone e colon, bootstrap sulle 5 aree. Distanze e statistica si scrivono e si committano in `REGOLA_C10.md` prima del calcolo.
 
 1. Il vero ha più UMI lontano dal nucleo del simulato, intervallo tutto sopra 0, nello stroma di entrambi i tessuti, e il parametro si stima dal profilo senza usare D: si aprono fino a due sessioni di correzione (due colpi), giudicate dalla differenza appaiata sul colon. La correzione avanza se l'intervallo della differenza è tutto sotto 0; cambia lo stato di A1 sul colon solo se chiude almeno il 70 % dello scarto di stroma M-5.
 2. Altrimenti (intervalli a cavallo di 0, segni diversi fra i tessuti, parametro non stimabile senza D): niente correzione; si scrive con A′ e il profilo entra nell'articolo come spiegazione del limite.

@@ -43,7 +43,7 @@
   "budget": {
     "scommessa": 2,
     "sonda": 9,
-    "costruzione": 9,
+    "costruzione": 14,
     "conferma": 6,
     "scrittura": null
   },
@@ -161,6 +161,18 @@
       "altrimenti": "scrittura con i numeri firmati (A'), sfasamento e spostamento dichiarati come limiti; decisioni 1-3 di G-GEN",
       "consenso": "Luca 2026-12-03, in chat, dopo il riassunto di C7 e la correzione del punto 2 (sfasamento prima, decisione sullo spostamento dopo, eventuale terza sessione): «ok allora»",
       "righe": 28
+    },
+    {
+      "data": "2026-12-07",
+      "fase": "costruzione",
+      "da": 9,
+      "a": 14,
+      "misura_oggi": 0.20022639442760648,
+      "motivo": "riesame D (RIESAME_D par. 6-7): sul colon stroma M-5 fa l'87% di D(Yreg); A1 del colon regge solo chiudendone almeno il 71% (20 semi: 54-82%); banale con lo stesso scarto. C10 misura del profilo radiale degli UMI vicino e lontano dal nucleo (1); correzione fino a 2 solo se la regola le apre; metro di rene e fegato scritto prima di aprirli (1); corsa unica Yreg contro il banale (1). Polmone al tetto: A1 non cambia",
+      "atteso": 1.229,
+      "altrimenti": "D del colon resta 1,229 se la regola non apre la correzione (caso piu' probabile; per A1 del colon serve <= 0,56): scrittura con A', profilo radiale come spiegazione del limite di stroma M-5; rene e fegato tolti se il metro non si scrive senza aprirli; nessuna terza proroga",
+      "consenso": "Luca 2026-12-07, in chat, sull'opzione 1 di RIESAME_D: «ok proproga prepara la prossima sessione»",
+      "righe": 30
     }
   ],
   "check": {
