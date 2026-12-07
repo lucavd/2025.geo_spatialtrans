@@ -7,7 +7,7 @@ generated: { by: geo-agent/progetto-master, at: 2026-12-07T13:00:00+01:00 }
 ---
 # Fase
 
-Costruzione, budget 9 di 9 finito. C9 corsa senza bracci (`docs/costruzione/ESITO_C9.md`), non registrata: check smoke rosso, server non riavviato al 2026-12-07. Riesame D fatto il 2026-12-07 (`docs/riesame/RIESAME_D.md`, fatti in `FATTI_D.md`): obiettivo continuare con A′; proposta proroga 9 → 14 con regola scritta (§ 6); decide Luca (§ 7). Conferma: polmone A′ (`docs/conferma/G3.md`), colon B (G-GEN).
+Costruzione, budget 9 di 9 finito. C9 corsa senza bracci (`docs/costruzione/ESITO_C9.md`), non registrata: check smoke rosso. Riesame D fatto il 2026-12-07 (`docs/riesame/RIESAME_D.md`, fatti in `FATTI_D.md`): obiettivo continuare con A′; proposta proroga 9 → 14 con regola scritta (§ 6); decide Luca (§ 7). Conferma: polmone A′ (`docs/conferma/G3.md`), colon B (G-GEN).
 
 # Dati
 
@@ -52,11 +52,11 @@ Ipotesi del riesame: lo scarto di M-5 viene da RNA mescolato fra cellule vicine 
 
 # Prossima mossa
 
-Proroga 9 → 14 registrata (Luca 2026-12-07: «ok proproga prepara la prossima sessione»). C10 = misura del mescolamento fra cellule: regola completa `docs/costruzione/REGOLA_C10.md` (Vreg contro Ysub; S1, S2_out, G; CP-MIX, CN-0, CN-SEED, CP-PROF; esito calcolato dallo script), codice `tools/costruzione/C10_mix.py` provato su un'area (`dry`). Manca l'ok di Luca sulle previsioni. Ordine: riavvio (Luca, con gli altri utenti), `check smoke`, `chiudi --sessione C9`; poi `.venv/bin/python -B tools/costruzione/C10_mix.py run` (pochi minuti), esito in `results/costruzione/C10/summary.json`. Poi correzione solo con l'esito 1; metro di rene e fegato prima di aprirli; corsa unica contro B; scrittura.
+Proroga 9 → 14 registrata (Luca 2026-12-07: «ok proproga prepara la prossima sessione»). C10 = misura del mescolamento fra cellule: regola `docs/costruzione/REGOLA_C10.md` approvata (Luca 2026-12-07: «1. ok»), codice `tools/costruzione/C10_mix.py` provato su un'area (`dry`). Niente riavvio del server: Luca 2026-12-07, «no e non chiederlo più». Ordine di C10: riparare il check senza riavvio (C-3 confronta la catena ridotta con un riferimento scritto con StarDist su GPU; ora StarDist gira su CPU: riferimento separato per il percorso CPU, scritto con `S3_smoke_check.py --init`, scelto dal dispositivo che TensorFlow vede, identità 1e-9 invariata; scarto CPU contro GPU dichiarato), `check smoke`, `chiudi --sessione C9`; poi `.venv/bin/python -B tools/costruzione/C10_mix.py run` (pochi minuti), esito in `results/costruzione/C10/summary.json`. Poi correzione solo con l'esito 1; metro di rene e fegato prima di aprirli; corsa unica contro B; scrittura.
 
 # Aperti
 
-- Check smoke rosso dal 2026-12-06, rifatto il 2026-12-07: solo C-3 (2,648e-04). Causa probabile: driver NVIDIA (modulo 595.99, librerie 595.112) senza riavvio; TensorFlow senza GPU, StarDist sulla CPU. Il check rosso riscrive `results/misura.json` con il banale: ripristinare con `git checkout`.
+- Check smoke rosso dal 2026-12-06: solo C-3 (2,648e-04), StarDist su CPU (driver NVIDIA 595.99 contro librerie 595.112, nessun riavvio per decisione di Luca). Il check rosso riscrive `results/misura.json` con il banale: ripristinare con `git checkout`.
 - C9: `chiudi --sessione C9 --affermazione A2 --ipotesi "spostamento con ricetta dei bordi a sfasamento fissato" --atteso 0` dopo il check verde.
 - DEC-093 R-8: 18 107 geni comuni dichiarati, 18 024 dai file; fonte non trovata.
 - `tools/okf.py check` rosso da SC1.

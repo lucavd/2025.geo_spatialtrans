@@ -2,7 +2,7 @@
 type: Rule
 title: "Costruzione 10: regola scritta prima, profilo radiale e mescolamento fra cellule"
 description: "Misura della voce 2 (RIESAME_D § 6): profilo radiale degli UMI e quota di marcatori estranei per anello attorno ai nuclei, vero allineato contro simulato allineato, polmone e colon; controlli, esiti e che cosa apre la correzione."
-status: draft
+status: approved
 generated: { by: geo-agent/progetto-master, at: 2026-12-07T14:00:00+01:00 }
 sources:
   - { id: riesame, path: docs/riesame/RIESAME_D.md }
@@ -11,7 +11,7 @@ sources:
   - { id: c8, path: tools/costruzione/C8_common.py }
   - { id: code, path: tools/costruzione/C10_mix.py }
 ---
-Completa il 2026-12-07, in attesa dell'ok di Luca sulle previsioni. Codice: `tools/costruzione/C10_mix.py` (`run` calcola tutto, `summary` applica i controlli e la regola di esito). Provato solo su un'area simulata (sotto, Costo). Dopo il calcolo non si cambia.
+Completa il 2026-12-07. Ok di Luca alle previsioni, 2026-12-07 in chat: «1. ok». Codice: `tools/costruzione/C10_mix.py` (`run` calcola tutto, `summary` applica i controlli e la regola di esito). Provato solo su un'area simulata (sotto, Costo). Dopo il calcolo non si cambia.
 
 # Ipotesi
 
@@ -52,7 +52,7 @@ Coppia principale Vreg contro Ysub, nello stroma; V contro Yreg come sensibilit�
 2. Altrimenti (Δ a cavallo di 0, segno diverso fra i tessuti, oppure Δ sopra 0 con ΔG a cavallo di 0, cioè tipizzazione del vero e non mescolamento): niente correzione. Si scrive con A′; S1 e S2 entrano nell'articolo come spiegazione del limite.
 3. Δ con intervallo tutto sotto 0 in entrambi i tessuti: il simulato mescola più del vero, l'ipotesi è smentita. Come 2, e lo scarto di M-5 resta senza spiegazione.
 
-# Previsioni (da approvare)
+# Previsioni (approvate da Luca il 2026-12-07)
 
 - CP-MIX, CN-0, CN-SEED passano: probabilità alta (sull'area di prova S2_out sale da 0,274 a 0,384 al 30 %).
 - CP-PROF: qualche anello può non tornare, perché C1 ha tarato il profilo su altre aree del polmone; probabilità media che tornino tutti.

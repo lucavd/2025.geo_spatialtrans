@@ -50,8 +50,7 @@ Scommessa 2, sonda 5, costruzione 5, conferma 2; scrittura a G3.
 
 # Decisioni del PI
 
-- 2026-11-20 (SC2): polmone 10x, riserva il colon; G0: sonda 5.
-- 2026-11-21 (S1): X2, metro più preciso.
+- 2026-11-20/21 (SC2, S1): polmone 10x, riserva il colon; G0: sonda 5; X2, metro più preciso.
 - 2026-11-23 (S3-S3c): h senza κ, aree omologhe, metà nascosta solo in H2; sonda 7.
 - 2026-11-25 (S6): δ = 1 h; sonda a 9.
 - 2026-11-25/27 (S8, S9): A3 tolta; A5 con ENACT, bin2cell, margine 0,2; A4 con LuCA, CellTypist.
@@ -59,8 +58,8 @@ Scommessa 2, sonda 5, costruzione 5, conferma 2; scrittura a G3.
 - 2026-11-29 (C3): «ok»: decide la differenza appaiata.
 - 2026-11-30 (C4): A5 con verità indipendente, «sia l'ultima».
 - 2026-12-01 (G2): conferma 2, catena congelata, A′.
-- 2026-12-02 (G3): conferma A′; colon prima di scrivere.
-- 2026-12-02 (CF4): riferimento colon senza pazienti Visium HD.
+- 2026-12-02 (G3, CF4): conferma A′; colon prima di scrivere, riferimento senza pazienti Visium HD.
 - 2026-12-02 (CF6): numeri firmati; prova su spostamento e fondo, generale, senza sovradattamento (2 sessioni).
 - 2026-12-02/03 (C6, C7): REGOLA_C6 approvata, rene e fegato sigillati; costruzione 9: sfasamento, poi spostamento.
 - 2026-12-06 (C8): sfasamento tenuto; dopo lo spostamento resta la versione più vicina al vero (polmone, colon); a parità entro l'incertezza, sfasamento.
+- 2026-12-07 (RD): costruzione 14.
