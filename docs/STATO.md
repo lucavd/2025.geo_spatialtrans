@@ -52,7 +52,7 @@ Ipotesi del riesame: lo scarto di M-5 viene da RNA mescolato fra cellule vicine 
 
 # Prossima mossa
 
-Proroga 9 → 14 registrata (Luca 2026-12-07: «ok proproga prepara la prossima sessione»). C10 = misura del mescolamento fra cellule: bozza `docs/costruzione/REGOLA_C10.md` (Vreg contro Ysub; S1 profilo di C1, S2 marcatori estranei per anello; CP-PROF, CP-MIX, CN-SELF; tre esiti), in attesa dell'ok di Luca sulle previsioni. Ordine: riavvio (Luca, con gli altri utenti), `check smoke`, `chiudi --sessione C9`; apertura di C10: fissare file dei tipi e liste dei marcatori di M-3, commit della regola, calcolo. Input: `tools/sonda/C1_params.py` (`profile`), `tools/sonda/C4_diag_geom.py` (`radial`, `nuclei`), `tools/costruzione/C8_common.py`; aree in `CF_run/runs/{V,Ysub}`, `CG_run/runs/{V,Ysub}`, `C8_run/{lung,colon}/runs/{Vreg,Yreg}`. Poi correzione solo con l'esito 1; metro di rene e fegato prima di aprirli; corsa unica contro B; scrittura.
+Proroga 9 → 14 registrata (Luca 2026-12-07: «ok proproga prepara la prossima sessione»). C10 = misura del mescolamento fra cellule: regola completa `docs/costruzione/REGOLA_C10.md` (Vreg contro Ysub; S1, S2_out, G; CP-MIX, CN-0, CN-SEED, CP-PROF; esito calcolato dallo script), codice `tools/costruzione/C10_mix.py` provato su un'area (`dry`). Manca l'ok di Luca sulle previsioni. Ordine: riavvio (Luca, con gli altri utenti), `check smoke`, `chiudi --sessione C9`; poi `.venv/bin/python -B tools/costruzione/C10_mix.py run` (pochi minuti), esito in `results/costruzione/C10/summary.json`. Poi correzione solo con l'esito 1; metro di rene e fegato prima di aprirli; corsa unica contro B; scrittura.
 
 # Aperti
 
