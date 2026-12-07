@@ -35,7 +35,7 @@ Sostituzione perfetta in Yreg (`results/riesame/D/`):
 5. Mescolamento fra cellule (C10, stroma): Δ S2_out polmone 0,093 (−0,093; 0,332), colon 0,096 (−0,049; 0,254); ΔG sopra 0; il banale ha lo stesso scarto. Non sostenuto con 5 aree: M-5 è limite comune.
 6. CP-PROF di C10: anello d10 del tumore del polmone (Δw 0,068; 0,018 a 0,124). Piccola.
 
-Rifatto dopo due colpi (C9, C10), 2026-12-07 (`results/riesame/D/C_voices_colon_Yreg.csv`, quote della somma netta): stroma M-5 86,9 %, senza ipotesi aperta (sfasamento tenuto, spostamento chiuso, mescolamento non sostenuto); sopra il 10 % anche tumore M-1 17,6 % (rapporto nucleo/resto fallito in C1) e tumore M-5 17,1 % (C10: Δ S2_out 0,028, −0,107 a 0,144). Il piano approvato da Luca passa alla generalità; riaprire il colon su queste voci è una proposta da portargli, non una mossa già decisa.
+Rifatto dopo due colpi (C9, C10), 2026-12-07 (`results/riesame/D/C_voices_colon_Yreg.csv`, quote della somma netta): stroma M-5 86,9 %, senza ipotesi aperta (sfasamento tenuto, spostamento chiuso, mescolamento non sostenuto); sopra il 10 % anche tumore M-1 17,6 % (rapporto nucleo/resto fallito in C1) e tumore M-5 17,1 % (C10: Δ S2_out 0,028, −0,107 a 0,144). Tornare sul colon su queste voci: sconsigliato e non scelto da Luca (2026-12-07).
 
 # Minacce alla validità
 
@@ -56,7 +56,7 @@ Rifatto dopo due colpi (C9, C10), 2026-12-07 (`results/riesame/D/C_voices_colon_
 
 # Prossima mossa
 
-C11 (costruzione 11 di 14) = metro di rene e fegato prima di aprirli (piano approvato da Luca: riesame, misura della voce 2, correzione solo con esito 1, generalità su rene e fegato, scrittura). Dati sigillati in `data_holdout/` (HumanKidney_FFPE_SR401, RatLiver_6p5mm_SR410): regola scritta prima (aree, riferimento dei tipi, tetto fra metà, pavimento B, soglia = tetto + δ), ok di Luca alle previsioni, poi corsa unica contro B; poi scrittura. Niente riavvio del server (Luca, 2026-12-07).
+C11 (costruzione 11 di 14) = metro di rene e fegato prima di aprirli (Luca 2026-12-07 dopo C10: «ok la tua proposta»; non si torna sul colon). Dati sigillati in `data_holdout/` (HumanKidney_FFPE_SR401, RatLiver_6p5mm_SR410): regola scritta prima (aree, riferimento dei tipi, tetto fra metà, pavimento B, soglia = tetto + δ), ok di Luca alle previsioni, poi corsa unica contro B; poi scrittura. Niente riavvio del server (Luca, 2026-12-07).
 
 # Aperti
 
