@@ -3,11 +3,11 @@ type: State
 title: "Stato di geo_spatialtrans"
 description: "Memoria fra le sessioni: fase, dati, numeri, bilancio dell'errore, minacce, strade fallite, prossima mossa."
 status: draft
-generated: { by: geo-agent/progetto-master, at: 2026-12-07T21:00:00+01:00 }
+generated: { by: geo-agent/progetto-master, at: 2026-12-07T23:50:00+01:00 }
 ---
 # Fase
 
-Costruzione, 10 sessioni di 14 (proroga del 2026-12-07 dopo il riesame D, `docs/riesame/RIESAME_D.md`). C9 chiusa come colpo su A2 (`ESITO_C9.md`). C10 chiusa: esito 2, niente correzione (`docs/costruzione/ESITO_C10.md`). Conferma: polmone A′ (`docs/conferma/G3.md`), colon B (G-GEN).
+Costruzione, 11 sessioni di 14 (proroga dopo il riesame D, `docs/riesame/RIESAME_D.md`). C9 colpo su A2, C10 esito 2 senza correzione. C11 (infrastruttura): metro di rene e fegato scritto prima di aprire i dati, `docs/costruzione/REGOLA_C11.md`, approvato da Luca. Conferma: polmone A′ (`docs/conferma/G3.md`), colon B (G-GEN).
 
 # Dati
 
@@ -56,7 +56,7 @@ Rifatto dopo due colpi (C9, C10), 2026-12-07 (`results/riesame/D/C_voices_colon_
 
 # Prossima mossa
 
-C11 (costruzione 11 di 14) = metro di rene e fegato prima di aprirli (Luca 2026-12-07 dopo C10: «ok la tua proposta»; non si torna sul colon). Dati sigillati in `data_holdout/` (HumanKidney_FFPE_SR401, RatLiver_6p5mm_SR410): regola scritta prima (aree, riferimento dei tipi, tetto fra metà, pavimento B, soglia = tetto + δ), ok di Luca alle previsioni, poi corsa unica contro B; poi scrittura. Niente riavvio del server (Luca, 2026-12-07).
+C12 (12 di 14): driver `tools/generalita/CK_*.py`, riferimenti, aree e cancelli senza leggere misure, come da `REGOLA_C11.md` (note del driver nella regola). C13: corsa unica, G-REV, esito. C14: chiusura della costruzione, poi scrittura. Driver non pronto per due tessuti a fine C12: corre il solo rene. Pagine 10x di ratto: errore 429, non aggirare.
 
 # Aperti
 

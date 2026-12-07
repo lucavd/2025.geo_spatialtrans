@@ -60,6 +60,6 @@ Scommessa 2, sonda 5, costruzione 5, conferma 2; scrittura a G3.
 - 2026-12-01 (G2): conferma 2, catena congelata, A′.
 - 2026-12-02 (G3, CF4): conferma A′; colon prima di scrivere, riferimento senza pazienti Visium HD.
 - 2026-12-02 (CF6): numeri firmati; prova su spostamento e fondo, generale, senza sovradattamento (2 sessioni).
-- 2026-12-02/03 (C6, C7): REGOLA_C6 approvata, rene e fegato sigillati; costruzione 9: sfasamento, poi spostamento.
-- 2026-12-06 (C8): sfasamento tenuto; dopo lo spostamento resta la versione più vicina al vero (polmone, colon); a parità entro l'incertezza, sfasamento.
-- 2026-12-07 (RD): costruzione 14.
+- 2026-12-02/03 (C6, C7): REGOLA_C6; rene e fegato sigillati; costruzione 9.
+- 2026-12-06 (C8): sfasamento tenuto; fra versioni alla pari, lo sfasamento.
+- 2026-12-07 (RD, C11): costruzione 14; rene e fegato (Lake, Pouyabahar); allargamento solo con A su entrambi.
