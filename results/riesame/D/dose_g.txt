@@ -1,0 +1,20 @@
+colon g=0.0 D=1.229 hi=2.279 thr=1.7356 A1=no
+colon g=0.1 D=1.123 hi=2.179 thr=1.7356 A1=no
+colon g=0.2 D=1.019 hi=2.083 thr=1.7356 A1=no
+colon g=0.3 D=0.917 hi=1.976 thr=1.7356 A1=no
+colon g=0.4 D=0.819 hi=1.914 thr=1.7356 A1=no
+colon g=0.5 D=0.725 hi=1.874 thr=1.7356 A1=no
+colon g=0.6 D=0.638 hi=1.797 thr=1.7356 A1=no
+colon g=0.7 D=0.562 hi=1.736 thr=1.7356 A1=no
+colon g=0.8 D=0.500 hi=1.690 thr=1.7356 A1=regge
+colon g=0.9 D=0.459 hi=1.668 thr=1.7356 A1=regge
+colon g=1.0 D=0.444 hi=1.660 thr=1.7356 A1=regge
+colon gmin grid0.1 (0.8, True) gmin grid0.01 (0.71, True)
+20 semi gmin(0.01): min 0.54 median 0.655 max 0.82 monotone all True
+20 semi gmin(0.1): min 0.6 median 0.7 max 0.9
+lung g=0.0 D=0.673 hi=1.507 thr=1.7598 A1=regge
+lung g=0.5 D=0.582 hi=1.398 thr=1.7598 A1=regge
+lung g=1.0 D=0.549 hi=1.355 thr=1.7598 A1=regge
+colon stroma M5 means {'V': 0.7987, 'Vreg': 0.8123, 'Ysub': 0.9603, 'Yreg': 0.9537, 'B': 0.9433}
+per area {'V': [0.835, 0.774, 0.865, 0.764, 0.755], 'Vreg': [0.848, 0.783, 0.846, 0.778, 0.807], 'Ysub': [0.923, 0.995, 0.958, 0.972, 0.954], 'Yreg': [0.916, 0.988, 0.952, 0.963, 0.949], 'B': [0.938, 0.937, 0.939, 0.946, 0.956]}
+lung stroma M5 means {'V': 0.5671, 'Vreg': 0.5966, 'Ysub': 0.8402, 'Yreg': 0.8052, 'B': 0.8539}
