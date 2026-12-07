@@ -51,7 +51,7 @@ Voce più grande in entrambi i tessuti: stroma M-5 (polmone Yreg 0,805 contro ve
 
 # Prossima mossa
 
-Luca 2026-12-07, in chat: «ok per una sessione extra ed eventualmente due per correggere» (voce 2: una di misura, profilo radiale degli UMI su polmone e colon; fino a 2 di correzione, due colpi) e domanda sui tessuti raccolti. Seconda proroga della costruzione: `proroga` rifiutata senza riesame. Ordine: riavvio, `check smoke`, `chiudi --sessione C9`; riesame (fatti, voce 2, generalità su rene umano e fegato di ratto (mai letti; il cervello di topo è nel pannello): una sezione ciascuno, niente tetto, solo confronto con il banale, una volta sul simulatore finale); poi `proroga` con il consenso di Luca.
+Luca 2026-12-07, in chat: «ok per una sessione extra ed eventualmente due per correggere» (voce 2: una di misura, profilo radiale degli UMI su polmone e colon; fino a 2 di correzione, due colpi); piano approvato: «ok. va bene». Seconda proroga della costruzione: `proroga` rifiutata senza riesame. Ordine: riavvio, `check smoke`, `chiudi --sessione C9`; riesame (fatti, voce 2, generalità su rene umano e fegato di ratto (mai letti; il cervello di topo è nel pannello): una sezione ciascuno, niente tetto, solo confronto con il banale, una volta sul simulatore finale); poi `proroga` con il consenso di Luca.
 
 # Aperti
 
