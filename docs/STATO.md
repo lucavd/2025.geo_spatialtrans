@@ -51,11 +51,11 @@ Voce più grande in entrambi i tessuti: stroma M-5 (polmone Yreg 0,805 contro ve
 
 # Prossima mossa
 
-Cancello di Luca (budget finito, allarme TETTO): scrittura con A′, sfasamento nel simulatore, spostamento come limite (raccomandata); oppure proroga di 2 sessioni sulla voce 2 (profilo radiale degli UMI, poi una modifica del modello); oppure chiudere. Prima di tutto: riavvio del server, poi `check smoke` e `chiudi --sessione C9` (Aperti).
+Luca 2026-12-07, in chat: «ok per una sessione extra ed eventualmente due per correggere» (voce 2: una di misura, profilo radiale degli UMI su polmone e colon; fino a 2 di correzione, due colpi) e domanda sui tessuti raccolti. Seconda proroga della costruzione: `proroga` rifiutata senza riesame. Ordine: riavvio, `check smoke`, `chiudi --sessione C9`; riesame (fatti, voce 2, generalità su rene umano, fegato di ratto, cervello di topo: una sezione ciascuno, niente tetto, solo confronto con il banale, da aprire una volta sul simulatore finale); poi `proroga` con il consenso di Luca.
 
 # Aperti
 
-- Check smoke rosso dal 2026-12-06: C-3 devia di 2,6e-4 sul solo braccio vero (8 UMI su 49 cellule). Causa: driver NVIDIA aggiornato da apt il 2026-12-05 senza riavvio (modulo 595.99, librerie 595.112, «Driver/library version mismatch»); TensorFlow non vede la GPU e StarDist gira sulla CPU (torch invece la vede: causa probabile, si prova solo riavviando). Serve un riavvio (Luca), da concordare con gli altri utenti. Poi: `python3 tools/progetto.py check smoke`; `chiudi --sessione C9 --affermazione A2 --ipotesi "spostamento con ricetta dei bordi a sfasamento fissato" --atteso 0` (nessuna misura nuova).
+- Check smoke rosso dal 2026-12-06: C-3 devia di 2,6e-4 sul solo braccio vero (8 UMI su 49 cellule). Causa probabile: driver NVIDIA aggiornato da apt il 2026-12-05 senza riavvio (modulo 595.99, librerie 595.112); TensorFlow non vede la GPU (torch sì), StarDist gira sulla CPU. Riavvio (Luca) da concordare con gli altri utenti. Poi: `python3 tools/progetto.py check smoke`; `chiudi --sessione C9 --affermazione A2 --ipotesi "spostamento con ricetta dei bordi a sfasamento fissato" --atteso 0` (nessuna misura nuova).
 - DEC-093 R-8: 18 107 geni comuni dichiarati, 18 024 dai file; fonte non trovata.
 - `tools/okf.py check` rosso da SC1.
 - `.venv-enact` non ricostruibile da script; modelli CellTypist in `~/.celltypist`.
