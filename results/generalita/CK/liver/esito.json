@@ -1,0 +1,15 @@
+{
+ "tissue": "liver",
+ "esito": "C",
+ "pavimento_t": 4.876801393472876,
+ "tetto_t": 0.8580208819881422,
+ "soglia_t": 1.8580208819881423,
+ "floor_minus_ceiling": 4.018780511484734,
+ "floor_ceiling_le_1h": false,
+ "regola1": "non regge",
+ "regola2": false,
+ "C4": false,
+ "CP_REF": true,
+ "esito_Ysub": "C",
+ "source": "/home/user/2025.geo_spatialtrans/results/generalita/CK/liver/D_CK.json"
+}

@@ -1,0 +1,20 @@
+{
+ "rule": "docs/costruzione/REGOLA_C11.md \u00abBracci\u00bb Yreg",
+ "estimator": "tools/costruzione/C8_shiftest.py areas (stime puntuali s_row, s_col)",
+ "areas": [
+  "/mnt/micron/geo_spatialtrans/CK_run/kidney/runs/S/KS_tumour_1",
+  "/mnt/micron/geo_spatialtrans/CK_run/kidney/runs/S/KS_tumour_2",
+  "/mnt/micron/geo_spatialtrans/CK_run/kidney/runs/S/KS_tumour_3",
+  "/mnt/micron/geo_spatialtrans/CK_run/kidney/runs/S/KS_tumour_4",
+  "/mnt/micron/geo_spatialtrans/CK_run/kidney/runs/S/KS_tumour_5"
+ ],
+ "s_row_um": -0.950581095176494,
+ "s_col_um": 0.97203221274658,
+ "sign": -1,
+ "fraction": 1.0,
+ "dr": 0,
+ "dc": 0,
+ "imposed_row_um": -0.0,
+ "imposed_col_um": -0.0,
+ "G_STAB_pass": true
+}

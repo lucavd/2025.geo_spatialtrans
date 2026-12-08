@@ -1,0 +1,10 @@
+{
+ "gate": "G-REV",
+ "rule": "docs/costruzione/REGOLA_C11.md \u00abCancelli\u00bb: <= 1e-9",
+ "tissue": "kidney",
+ "who": "sotto-agente senza storia, codice proprio (tools/generalita/CK_grev_D.py)",
+ "values": "results/generalita/CK/kidney/G-REV_values.csv",
+ "n": 14,
+ "max_abs_dev": 3.552713678800501e-15,
+ "pass": true
+}

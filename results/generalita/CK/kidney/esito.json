@@ -1,0 +1,15 @@
+{
+ "tissue": "kidney",
+ "esito": "B",
+ "pavimento_t": 7.307171477516744,
+ "tetto_t": -0.7600904891225045,
+ "soglia_t": 0.23990951087749546,
+ "floor_minus_ceiling": 8.067261966639249,
+ "floor_ceiling_le_1h": false,
+ "regola1": "non regge",
+ "regola2": true,
+ "C4": true,
+ "CP_REF": true,
+ "esito_Ysub": "B",
+ "source": "/home/user/2025.geo_spatialtrans/results/generalita/CK/kidney/D_CK.json"
+}

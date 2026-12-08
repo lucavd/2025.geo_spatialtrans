@@ -1,0 +1,12 @@
+{
+ "rule": "docs/costruzione/REGOLA_C11.md \u00abCancelli\u00bb G-REC (come C8_grec.py)",
+ "n": 5,
+ "est_row": 0.011296875000000003,
+ "exp_row": 0.0,
+ "est_col": 0.011640625000000003,
+ "exp_col": 0.0,
+ "dev_row": 0.011296875000000003,
+ "dev_col": 0.011640625000000003,
+ "limit_um": 1.0,
+ "pass": true
+}

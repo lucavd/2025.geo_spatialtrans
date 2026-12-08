@@ -1,0 +1,15 @@
+{
+ "rule": "docs/costruzione/REGOLA_C11.md \u00abCancelli\u00bb G-STAB",
+ "median_S1_3": [
+  0.3161448609570147,
+  0.5139506256704331
+ ],
+ "median_S3_5": [
+  0.3091200468076399,
+  0.7507368114790278
+ ],
+ "dev_row_um": 0.007024814149374836,
+ "dev_col_um": 0.23678618580859467,
+ "limit_um": 2.0,
+ "pass": true
+}
