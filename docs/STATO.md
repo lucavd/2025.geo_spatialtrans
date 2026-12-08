@@ -3,11 +3,11 @@ type: State
 title: "Stato di geo_spatialtrans"
 description: "Memoria fra le sessioni: fase, dati, numeri, bilancio dell'errore, minacce, strade fallite, prossima mossa."
 status: draft
-generated: { by: geo-agent/progetto-master, at: 2026-12-08T11:35:00+01:00 }
+generated: { by: geo-agent/progetto-master, at: 2026-12-08T21:40:00+01:00 }
 ---
 # Fase
 
-Costruzione, 13 sessioni di 14 (proroga dopo il riesame D). C11: regola di rene e fegato (`docs/costruzione/REGOLA_C11.md`). C12: driver `tools/generalita/CK_*.py`, cancelli preliminari. C13: corsa sigillata, rene B, fegato C (`docs/costruzione/ESITO_C13.md`). Conferma: polmone A′ (`docs/conferma/G3.md`), colon B (G-GEN).
+Costruzione, 14 sessioni di 14: budget finito. C14: messaggio candidato «il metro» esaminato senza calcolo (`docs/costruzione/REGOLA_C14.md`, da approvare). C11-C13: prova sigillata (`REGOLA_C11.md`, `tools/generalita/CK_*.py`), rene B, fegato C (`docs/costruzione/ESITO_C13.md`). Conferma: polmone A′ (`docs/conferma/G3.md`), colon B (G-GEN).
 
 # Dati
 
@@ -58,14 +58,11 @@ Rifatto dopo C9, C10 (2026-12-07, `results/riesame/D/C_voices_colon_Yreg.csv`): 
 
 # Prossima mossa
 
-C14 (14 di 14), scelta di Luca (2026-12-08): messaggio candidato = il metro. Senza calcolo: `ESISTENTE.md` (articolo già scritto, simulatori pubblicati), regola scritta prima, circolarità (simulato dai profili di RCTD), C-4 del fegato. Poi cancello; altrimenti chiudere.
+Cancello di C14, decide Luca: chiudere l'obiettivo (raccomandato, `docs/CHIUSURA.md`) o aprire la prova di REGOLA_C14 (3 sessioni oltre il budget). Fatti di C14: articolo sul metro non trovato (più vicino Open Problems v0.2.0); nessun simulatore pubblicato misurabile così com'è; «più pulito» atteso per costruzione (C2) e noto come principio; M-5 più alta nel simulato in 4 tessuti su 4; controllo positivo passato in 2 su 4; revisore simulato: rigetto Genome Biology.
 
 # Aperti
 
 - StarDist su CPU (driver 595.99, librerie 595.112): C-3 usa `results/sonda/S3/smoke_ref_cpu.json`; rene e fegato segmentati su CPU, polmone e colon su GPU. Un check rosso riscrive `results/misura.json` con il banale: `git checkout`.
 - `results/misura.json` resta quello di sviluppo (0,200): allarmi TETTO e REGRESSIONE A4 (falso, criterio cambiato il 2026-12-01, d8a2104) vanno riletti su `results/conferma/esiti.json`. Allarme INFRASTRUTTURA (C11, C12) atteso: C13 misura.
 - DEC-093 R-8: 18 107 geni comuni dichiarati, 18 024 dai file; fonte non trovata.
-- `tools/okf.py check` rosso da SC1.
-- `.venv-enact` non ricostruibile da script; modelli CellTypist in `~/.celltypist`.
-- Non tracciati: `results/F3.2/sheets/` (PNG 18-19 novembre).
 - REGOLA_C6 punto 3: b = 0,197 è il fondo del vetro lontano, non la b della C2 (0,395).
