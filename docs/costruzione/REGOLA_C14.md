@@ -2,9 +2,9 @@
 type: Rule
 title: "Costruzione 14: regola scritta prima per il messaggio candidato «l'articolo è il metro»"
 description: "Quattro obiezioni al messaggio candidato, che cosa dicono già la ricerca e i dati esistenti, e la regola d'esito della prova (due sessioni di calcolo più il cancello), con «chiudere» fra gli esiti. Nessun calcolo in C14."
-status: draft
+status: stable
 generated: { by: geo-agent/progetto-master, at: 2026-12-08T21:30:00+01:00 }
-pi_approval: pending
+pi_approval: { by: human:luca-vedovelli, at: 2026-12-08, evidence: "prova non aperta: «chiudi tutto fino a che non mi vengono altre idee»" }
 sources:
   - { id: c13, path: docs/costruzione/ESITO_C13.md }
   - { id: c2, path: docs/costruzione/REGOLA_C2.md }

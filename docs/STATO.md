@@ -7,7 +7,7 @@ generated: { by: geo-agent/progetto-master, at: 2026-12-08T21:40:00+01:00 }
 ---
 # Fase
 
-Costruzione, 14 sessioni di 14: budget finito. C14: messaggio candidato «il metro» esaminato senza calcolo (`docs/costruzione/REGOLA_C14.md`, da approvare). C11-C13: prova sigillata (`REGOLA_C11.md`, `tools/generalita/CK_*.py`), rene B, fegato C (`docs/costruzione/ESITO_C13.md`). Conferma: polmone A′ (`docs/conferma/G3.md`), colon B (G-GEN).
+CHIUSO (2026-12-08). Costruzione, 14 sessioni di 14: budget finito. C14: messaggio candidato «il metro» esaminato senza calcolo (`docs/costruzione/REGOLA_C14.md`, non aperta). C11-C13: prova sigillata (`REGOLA_C11.md`, `tools/generalita/CK_*.py`), rene B, fegato C (`docs/costruzione/ESITO_C13.md`). Conferma: polmone A′ (`docs/conferma/G3.md`), colon B (G-GEN).
 
 # Dati
 
@@ -58,7 +58,7 @@ Rifatto dopo C9, C10 (2026-12-07, `results/riesame/D/C_voices_colon_Yreg.csv`): 
 
 # Prossima mossa
 
-Cancello di C14, decide Luca: chiudere l'obiettivo (raccomandato, `docs/CHIUSURA.md`) o aprire la prova di REGOLA_C14 (3 sessioni oltre il budget). Fatti di C14: articolo sul metro non trovato (più vicino Open Problems v0.2.0); nessun simulatore pubblicato misurabile così com'è; «più pulito» atteso per costruzione (C2) e noto come principio; M-5 più alta nel simulato in 4 tessuti su 4; controllo positivo passato in 2 su 4; revisore simulato: rigetto Genome Biology.
+Nessuna: progetto chiuso da Luca il 2026-12-08 («chiudi tutto fino a che non mi vengono altre idee»), `docs/CHIUSURA.md`. Non aprire sessioni di lavoro: si riparte solo da un'idea nuova di Luca, con una scommessa nuova. Prova sul metro non aperta (`REGOLA_C14.md`).
 
 # Aperti
 
