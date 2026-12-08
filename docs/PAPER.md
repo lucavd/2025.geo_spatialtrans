@@ -63,3 +63,4 @@ Scommessa 2, sonda 5, costruzione 5, conferma 2; scrittura a G3.
 - 2026-12-02/03 (C6, C7): REGOLA_C6; rene e fegato sigillati; costruzione 9.
 - 2026-12-06 (C8): sfasamento tenuto; fra versioni alla pari, lo sfasamento.
 - 2026-12-07 (RD, C11, C12): costruzione 14; rene e fegato (Lake, Pouyabahar grezzi); allargamento solo con A su entrambi.
+- 2026-12-08 (C13): rene B, fegato C; «proviamo con 2»: messaggio candidato = il metro (simulatori troppo puliti), da provare su un simulatore pubblicato, «mi devi convincere molto bene».
