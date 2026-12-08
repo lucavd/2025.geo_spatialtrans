@@ -58,7 +58,7 @@ Rifatto dopo C9, C10 (2026-12-07, `results/riesame/D/C_voices_colon_Yreg.csv`): 
 
 # Prossima mossa
 
-C14 (14 di 14), scelta di Luca (2026-12-08): messaggio candidato = il metro. Senza calcolo: ricerca in `ESISTENTE.md` (articolo già scritto; simulatori pubblicati per Visium HD), regola d'esito scritta prima, minaccia di circolarità (simulato dai profili che RCTD usa), C-4 del fegato. Poi cancello con budget della prova. Se non convince: chiudere.
+C14 (14 di 14), scelta di Luca (2026-12-08): messaggio candidato = il metro. Senza calcolo: `ESISTENTE.md` (articolo già scritto, simulatori pubblicati), regola scritta prima, circolarità (simulato dai profili di RCTD), C-4 del fegato. Poi cancello; altrimenti chiudere.
 
 # Aperti
 
