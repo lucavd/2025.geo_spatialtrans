@@ -57,7 +57,7 @@ Rifatto dopo C9, C10 (2026-12-07, `results/riesame/D/C_voices_colon_Yreg.csv`): 
 
 # Prossima mossa
 
-C13 (13 di 14): riga «costruzione 13» in `data/holdout/HOLDOUT_LOG.tsv`, poi `CK_W=10 bash tools/generalita/CK_run.sh run kidney` e `run liver` in parallelo (RCTD circa 20 min per unità, 35 catene per tessuto); il driver si ferma se G-STAB o G-REC falliscono; G-MD5; G-REV con sotto-agente senza storia; esito per tessuto (REGOLA_C11 «Esiti»), CP-REF, C-4. I log di S3_Bparams, S3b_h, C8_shiftest contengono valori stimati: non aprirli prima delle misure. C14: chiusura della costruzione, poi scrittura.
+C13 (13 di 14): riga di HOLDOUT_LOG scritta (8d388cc); lanciare in tmux `CK_W=10 bash tools/generalita/CK_run.sh run kidney` e `run liver` in parallelo (RCTD circa 20 min per unità, 35 catene per tessuto); il driver si ferma se G-STAB o G-REC falliscono; G-MD5; G-REV con sotto-agente senza storia; esito per tessuto (REGOLA_C11 «Esiti»), CP-REF, C-4. I log di S3_Bparams, S3b_h, C8_shiftest contengono valori stimati: non aprirli prima delle misure. C14: chiusura della costruzione, poi scrittura.
 
 # Aperti
 
