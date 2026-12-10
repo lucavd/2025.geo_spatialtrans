@@ -1,6 +1,7 @@
 # fig_style.R — figure style of the thesis. Look taken from Pierangela's scCIK manuscript figure
-# (ink-blue text and lines, thin 0.25 axes, grey facet bars with white bold text, light panel
-# borders, filled points with a thin ink outline, Arial), with sizes inside the Nature Portfolio
+# (ink-blue text and lines, thin 0.25 axes, light panel
+# borders, filled points with a thin ink outline, Arial; facet bars in a light blue per tissue),
+# with sizes inside the Nature Portfolio
 # figure specifications (research-figure-guide.nature.com, read 2026-12-09): width 89 mm (single
 # column) or 183 mm (double column), height at most 170 mm; Arial or Helvetica; text 5–7 pt;
 # panel labels 8 pt bold, upright, lowercase; vector PDF with embedded fonts, RGB; colour-blind-safe
@@ -17,8 +18,13 @@ ink <- "#1f2a44"; gray <- "#8a929b"; light <- "#e6e9ed"   # as in the scCIK figu
 okabe_ito <- c(orange = "#E69F00", sky = "#56B4E9", green = "#009E73", yellow = "#F0E442",
                blue = "#0072B2", vermillion = "#D55E00", purple = "#CC79A7", grey = "#999999")
 
+# Tissues: fixed names and facet-bar colours (light blues, one per tissue), the same in every figure
+tissues <- c("colon", "lymphoid", "brain")
+tissue_lab <- c(colon = "Colon", lymphoid = "Lymph node", brain = "Brain")
+tissue_col <- c(colon = "#8CC4E8", lymphoid = "#A3B5EC", brain = "#7FCBDC")
+
 # Pastel version of a colour: mix with white (amount = share of white)
-pastel <- function(col, amount = 0.45) {
+pastel <- function(col, amount = 0.3) {
   m <- grDevices::col2rgb(col)
   setNames(grDevices::rgb(t(m + (255 - m) * amount), maxColorValue = 255), names(col))
 }
@@ -31,9 +37,11 @@ theme_fig <- function() {
           axis.line = element_line(colour = ink, linewidth = 0.25),
           axis.ticks = element_line(colour = ink, linewidth = 0.25),
           axis.ticks.length = unit(0.8, "mm"),
-          strip.background = element_rect(fill = "grey50", colour = NA),
-          strip.text = element_text(colour = "white", face = "bold", size = fs_m,
+          strip.background = element_rect(fill = "grey80", colour = NA),   # recoloured per tissue
+          strip.text = element_text(colour = ink, face = "bold", size = fs_m,
                                     margin = margin(0.6, 0, 0.6, 0, "mm")),
+          plot.tag = element_text(size = fs_tag, face = "bold", family = fig_font, colour = "black"),
+          plot.tag.position = "topleft",
           panel.border = element_rect(colour = light, fill = NA, linewidth = 0.3),
           panel.spacing = unit(1.5, "mm"),
           plot.title = element_text(face = "bold", size = fs_m, colour = ink, margin = margin(0, 0, 1, 0, "mm")),
@@ -47,11 +55,32 @@ theme_fig <- function() {
           panel.background = element_rect(fill = "white", colour = NA))
 }
 
-# Panel letters a, b, c… (8 pt bold, lowercase, black) and one shared legend on top, for a patchwork
-add_tags <- function(p) {
-  p + plot_layout(guides = "collect") + plot_annotation(tag_levels = "a") &
-    theme(plot.tag = element_text(size = fs_tag, face = "bold", family = fig_font, colour = "black"),
-          legend.position = "top")
+# One row of a figure: one plot per tissue (named list, in tissue order), side by side, each with
+# its own facet-bar colour; same y range in all; y axis labels only on the first; panel letter
+# (8 pt bold lowercase) on the first.
+tissue_row <- function(plots, tag, ylim, widths = rep(1, length(plots))) {
+  for (i in seq_along(plots)) {
+    p <- plots[[i]] + coord_cartesian(ylim = ylim) +
+      theme(strip.background = element_rect(fill = tissue_col[[names(plots)[i]]], colour = NA))
+    if (i == 1) p <- p + labs(tag = tag)
+    else p <- p + theme(axis.title.y = element_blank(), axis.text.y = element_blank(),
+                        axis.ticks.y = element_blank())
+    plots[[i]] <- p
+  }
+  wrap_plots(plots, nrow = 1, widths = widths)
+}
+
+# Rows stacked, one shared legend on top
+stack_rows <- function(...) {
+  wrap_plots(list(...), ncol = 1) + plot_layout(guides = "collect") & theme(legend.position = "top")
+}
+
+# Display names of the cell types (plots/source_data/cell_type_labels.csv: original and display
+# name of every type, also when unchanged); types not in the table keep their name
+type_label <- function(tissue, cell_type, file = "plots/source_data/cell_type_labels.csv") {
+  lab <- read.csv(file)
+  k <- match(paste(tissue, cell_type), paste(lab$tissue, lab$cell_type))
+  ifelse(is.na(k), cell_type, lab$label[k])
 }
 
 save_fig <- function(p, file, height, width = fig_width[["double"]]) {

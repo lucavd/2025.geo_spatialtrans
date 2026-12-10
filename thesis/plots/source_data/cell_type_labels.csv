@@ -1,0 +1,52 @@
+tissue,cell_type,label,changed
+colon,B,B,no
+colon,DC,DC,no
+colon,Endo,Endo,no
+colon,Epi,Epi,no
+colon,EpiT,EpiT,no
+colon,Fibro,Fibro,no
+colon,Macro,Macro,no
+colon,Mast,Mast,no
+colon,Mono,Mono,no
+colon,Peri,Peri,no
+colon,Plasma,Plasma,no
+colon,TCD4,TCD4,no
+colon,TCD8,TCD8,no
+colon,TZBTB16,TZBTB16,no
+colon,Tgd,Tgd,no
+lymphoid,b_gc,B GC,yes
+lymphoid,b_memory,B memory,yes
+lymphoid,b_naive,B naive,yes
+lymphoid,cd4_cm,CD4 CM,yes
+lymphoid,cd4_naive,CD4 naive,yes
+lymphoid,cd4_tem,CD4 TEM,yes
+lymphoid,cd4_treg,CD4 Treg,yes
+lymphoid,cd4_trm,CD4 TRM,yes
+lymphoid,cd8_naive,CD8 naive,yes
+lymphoid,cd8_tem,CD8 TEM,yes
+lymphoid,cd8_trm,CD8 TRM,yes
+lymphoid,ilc3,ILC3,yes
+lymphoid,nk_cd56br,NK CD56bright,yes
+lymphoid,nk_cd56dim,NK CD56dim,yes
+lymphoid,nk_ilc_precursor,NK/ILC precursor,yes
+lymphoid,plasmablast,Plasmablast,yes
+brain,Astro,Astro,no
+brain,EN_L2_3_IT,EN L2/3 IT,yes
+brain,EN_L3_5_IT_1,EN L3/5 IT 1,yes
+brain,EN_L3_5_IT_2,EN L3/5 IT 2,yes
+brain,EN_L3_5_IT_3,EN L3/5 IT 3,yes
+brain,EN_L5_6_NP,EN L5/6 NP,yes
+brain,EN_L6B,EN L6B,yes
+brain,EN_L6_CT,EN L6 CT,yes
+brain,EN_L6_IT_1,EN L6 IT 1,yes
+brain,EN_L6_IT_2,EN L6 IT 2,yes
+brain,IN_ADARB2,IN ADARB2,yes
+brain,IN_LAMP5_LHX6,IN LAMP5 LHX6,yes
+brain,IN_LAMP5_RELN,IN LAMP5 RELN,yes
+brain,IN_PVALB,IN PVALB,yes
+brain,IN_PVALB_CHC,IN PVALB CHC,yes
+brain,IN_SST,IN SST,yes
+brain,IN_VIP,IN VIP,yes
+brain,Micro,Micro,no
+brain,OPC,OPC,no
+brain,Oligo,Oligo,no
