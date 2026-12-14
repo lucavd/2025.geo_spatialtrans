@@ -1,0 +1,1225 @@
+"metric","tissue","n_cells","dataset","method","mean","mcse","n","q025","q975"
+"rmse","brain",2,"anchor","MuSiC",0.16295,0.00016,118,0.15988,0.16672
+"rmse","colon",2,"anchor","MuSiC",0.23575,0.00024,118,0.23078,0.24048
+"rmse","lymphoid",2,"anchor","MuSiC",0.19226,0.00013,118,0.18981,0.19483
+"rmse","brain",10,"anchor","MuSiC",0.11441,6e-05,118,0.1132,0.11576
+"rmse","colon",10,"anchor","MuSiC",0.21176,0.00025,118,0.20631,0.21633
+"rmse","lymphoid",10,"anchor","MuSiC",0.15034,0.00011,118,0.14797,0.15282
+"rmse","brain",2,"Cminus","MuSiC",0.18682,0.00067,118,0.18127,0.19207
+"rmse","colon",2,"Cminus","MuSiC",0.26899,0.00135,118,0.22663,0.28186
+"rmse","lymphoid",2,"Cminus","MuSiC",0.19272,0.00207,118,0.13563,0.20716
+"rmse","brain",10,"Cminus","MuSiC",0.13782,0.00033,118,0.13125,0.14441
+"rmse","colon",10,"Cminus","MuSiC",0.24364,0.00051,118,0.23431,0.255
+"rmse","lymphoid",10,"Cminus","MuSiC",0.17697,0.00033,118,0.17057,0.1846
+"rmse","brain",2,"E","MuSiC",0.15846,0.00017,118,0.15511,0.16236
+"rmse","colon",2,"E","MuSiC",0.18625,0.00028,118,0.18074,0.19139
+"rmse","lymphoid",2,"E","MuSiC",0.19212,0.00012,118,0.18979,0.1945
+"rmse","brain",10,"E","MuSiC",0.11038,6e-05,118,0.10931,0.11165
+"rmse","colon",10,"E","MuSiC",0.13567,2e-04,118,0.13223,0.13969
+"rmse","lymphoid",10,"E","MuSiC",0.14619,0.00014,118,0.14298,0.14893
+"rmse","brain",2,"Eprime","MuSiC",0.16139,0.00018,118,0.15789,0.16525
+"rmse","colon",2,"Eprime","MuSiC",0.21208,0.00028,118,0.20668,0.21743
+"rmse","lymphoid",2,"Eprime","MuSiC",0.19352,0.00011,118,0.19084,0.19569
+"rmse","brain",10,"Eprime","MuSiC",0.11389,6e-05,118,0.11262,0.11517
+"rmse","colon",10,"Eprime","MuSiC",0.1974,0.00019,118,0.19282,0.2008
+"rmse","lymphoid",10,"Eprime","MuSiC",0.15867,1e-04,118,0.15645,0.16065
+"rmse","brain",2,"O","MuSiC",0.16158,0.00017,118,0.15716,0.16531
+"rmse","colon",2,"O","MuSiC",0.22342,0.00022,118,0.21859,0.22734
+"rmse","lymphoid",2,"O","MuSiC",0.19263,0.00014,118,0.18961,0.19568
+"rmse","brain",10,"O","MuSiC",0.11301,6e-05,118,0.11172,0.1144
+"rmse","colon",10,"O","MuSiC",0.21132,0.00021,118,0.20694,0.21514
+"rmse","lymphoid",10,"O","MuSiC",0.15051,0.00014,118,0.1478,0.15349
+"rmse","brain",2,"P","MuSiC",0.13963,0.00065,118,0.12672,0.15303
+"rmse","colon",2,"P","MuSiC",0.24686,0.00169,118,0.21018,0.27197
+"rmse","lymphoid",2,"P","MuSiC",0.20979,0.00099,118,0.19129,0.22286
+"rmse","brain",10,"P","MuSiC",0.09497,0.00061,118,0.08368,0.1074
+"rmse","colon",10,"P","MuSiC",0.20005,0.00215,118,0.15399,0.23077
+"rmse","lymphoid",10,"P","MuSiC",0.16815,0.00083,118,0.14823,0.18111
+"rmse","brain",2,"anchor","NNLS",0.11927,0.00018,118,0.11574,0.12267
+"rmse","colon",2,"anchor","NNLS",0.22985,0.00028,118,0.22444,0.23543
+"rmse","lymphoid",2,"anchor","NNLS",0.17017,0.00022,118,0.16544,0.17486
+"rmse","brain",10,"anchor","NNLS",0.08829,1e-04,118,0.08637,0.09019
+"rmse","colon",10,"anchor","NNLS",0.20407,0.00023,118,0.19781,0.208
+"rmse","lymphoid",10,"anchor","NNLS",0.13652,0.00017,118,0.13326,0.13998
+"rmse","brain",2,"Cminus","NNLS",0.21005,0.00045,118,0.20056,0.21807
+"rmse","colon",2,"Cminus","NNLS",0.28324,0.00118,118,0.24846,0.29745
+"rmse","lymphoid",2,"Cminus","NNLS",0.21036,0.00025,118,0.20601,0.21643
+"rmse","brain",10,"Cminus","NNLS",0.16287,0.00061,118,0.14655,0.17533
+"rmse","colon",10,"Cminus","NNLS",0.26139,0.00173,118,0.20773,0.28599
+"rmse","lymphoid",10,"Cminus","NNLS",0.18415,0.00042,118,0.17639,0.19309
+"rmse","brain",2,"E","NNLS",0.10132,0.00024,118,0.09582,0.10573
+"rmse","colon",2,"E","NNLS",0.17093,0.00032,118,0.16481,0.17773
+"rmse","lymphoid",2,"E","NNLS",0.16357,0.00021,118,0.15954,0.16799
+"rmse","brain",10,"E","NNLS",0.0635,1e-04,118,0.06151,0.06515
+"rmse","colon",10,"E","NNLS",0.12615,0.00025,118,0.12063,0.1311
+"rmse","lymphoid",10,"E","NNLS",0.11833,2e-04,118,0.11369,0.1226
+"rmse","brain",2,"Eprime","NNLS",0.1136,2e-04,118,0.10939,0.11778
+"rmse","colon",2,"Eprime","NNLS",0.20592,0.00024,118,0.20081,0.21108
+"rmse","lymphoid",2,"Eprime","NNLS",0.17951,0.00014,118,0.17617,0.18192
+"rmse","brain",10,"Eprime","NNLS",0.08219,1e-04,118,0.08028,0.08414
+"rmse","colon",10,"Eprime","NNLS",0.17822,0.00018,118,0.17415,0.18238
+"rmse","lymphoid",10,"Eprime","NNLS",0.14541,0.00014,118,0.14257,0.14863
+"rmse","brain",2,"O","NNLS",0.1191,0.00019,118,0.11454,0.12283
+"rmse","colon",2,"O","NNLS",0.2241,0.00027,118,0.21873,0.22898
+"rmse","lymphoid",2,"O","NNLS",0.16877,2e-04,118,0.16478,0.17319
+"rmse","brain",10,"O","NNLS",0.08611,0.00012,118,0.084,0.08882
+"rmse","colon",10,"O","NNLS",0.20222,2e-04,118,0.1977,0.2063
+"rmse","lymphoid",10,"O","NNLS",0.13481,0.00017,118,0.13105,0.13781
+"rmse","brain",2,"P","NNLS",0.11979,0.00059,118,0.10789,0.13069
+"rmse","colon",2,"P","NNLS",0.2539,0.0022,118,0.20395,0.28694
+"rmse","lymphoid",2,"P","NNLS",0.2038,0.00095,118,0.17981,0.21932
+"rmse","brain",10,"P","NNLS",0.07246,0.00043,118,0.06406,0.08078
+"rmse","colon",10,"P","NNLS",0.22861,0.00255,118,0.16914,0.26332
+"rmse","lymphoid",10,"P","NNLS",0.17222,0.00106,118,0.14734,0.18858
+"rmse","brain",2,"anchor","null baseline",0.13551,0.00015,118,0.13274,0.13861
+"rmse","colon",2,"anchor","null baseline",0.17614,0.00021,118,0.17176,0.18069
+"rmse","lymphoid",2,"anchor","null baseline",0.13694,0.00012,118,0.13464,0.13902
+"rmse","brain",10,"anchor","null baseline",0.06515,8e-05,118,0.06345,0.06731
+"rmse","colon",10,"anchor","null baseline",0.14545,0.00024,118,0.13997,0.14975
+"rmse","lymphoid",10,"anchor","null baseline",0.10462,0.00012,118,0.10227,0.10696
+"rmse","brain",2,"Cminus","null baseline",0.13551,0.00015,118,0.13274,0.13861
+"rmse","colon",2,"Cminus","null baseline",0.17614,0.00021,118,0.17176,0.18069
+"rmse","lymphoid",2,"Cminus","null baseline",0.13694,0.00012,118,0.13464,0.13902
+"rmse","brain",10,"Cminus","null baseline",0.06515,8e-05,118,0.06345,0.06731
+"rmse","colon",10,"Cminus","null baseline",0.14545,0.00024,118,0.13997,0.14975
+"rmse","lymphoid",10,"Cminus","null baseline",0.10462,0.00012,118,0.10227,0.10696
+"rmse","brain",2,"E","null baseline",0.13551,0.00015,118,0.13274,0.13861
+"rmse","colon",2,"E","null baseline",0.17614,0.00021,118,0.17176,0.18069
+"rmse","lymphoid",2,"E","null baseline",0.13694,0.00012,118,0.13464,0.13902
+"rmse","brain",10,"E","null baseline",0.06515,8e-05,118,0.06345,0.06731
+"rmse","colon",10,"E","null baseline",0.14545,0.00024,118,0.13997,0.14975
+"rmse","lymphoid",10,"E","null baseline",0.10462,0.00012,118,0.10227,0.10696
+"rmse","brain",2,"Eprime","null baseline",0.13551,0.00015,118,0.13274,0.13861
+"rmse","colon",2,"Eprime","null baseline",0.17614,0.00021,118,0.17176,0.18069
+"rmse","lymphoid",2,"Eprime","null baseline",0.13694,0.00012,118,0.13464,0.13902
+"rmse","brain",10,"Eprime","null baseline",0.06515,8e-05,118,0.06345,0.06731
+"rmse","colon",10,"Eprime","null baseline",0.14545,0.00024,118,0.13997,0.14975
+"rmse","lymphoid",10,"Eprime","null baseline",0.10462,0.00012,118,0.10227,0.10696
+"rmse","brain",2,"O","null baseline",0.13551,0.00015,118,0.13274,0.13861
+"rmse","colon",2,"O","null baseline",0.17614,0.00021,118,0.17176,0.18069
+"rmse","lymphoid",2,"O","null baseline",0.13694,0.00012,118,0.13464,0.13902
+"rmse","brain",10,"O","null baseline",0.06515,8e-05,118,0.06345,0.06731
+"rmse","colon",10,"O","null baseline",0.14545,0.00024,118,0.13997,0.14975
+"rmse","lymphoid",10,"O","null baseline",0.10462,0.00012,118,0.10227,0.10696
+"rmse","brain",2,"P","null baseline",0.13551,0.00015,118,0.13274,0.13861
+"rmse","colon",2,"P","null baseline",0.17614,0.00021,118,0.17176,0.18069
+"rmse","lymphoid",2,"P","null baseline",0.13694,0.00012,118,0.13464,0.13902
+"rmse","brain",10,"P","null baseline",0.06515,8e-05,118,0.06345,0.06731
+"rmse","colon",10,"P","null baseline",0.14545,0.00024,118,0.13997,0.14975
+"rmse","lymphoid",10,"P","null baseline",0.10462,0.00012,118,0.10227,0.10696
+"rmse","brain",2,"anchor","RCTD",0.0697,0.00015,118,0.06692,0.07328
+"rmse","colon",2,"anchor","RCTD",0.14613,0.00039,118,0.1388,0.15408
+"rmse","lymphoid",2,"anchor","RCTD",0.16616,0.00022,118,0.16232,0.1711
+"rmse","brain",10,"anchor","RCTD",0.07325,8e-05,118,0.07137,0.07488
+"rmse","colon",10,"anchor","RCTD",0.09909,0.00029,118,0.09215,0.10505
+"rmse","lymphoid",10,"anchor","RCTD",0.11516,0.00019,118,0.11074,0.11879
+"rmse","brain",2,"Cminus","RCTD",0.17784,0.00024,118,0.17191,0.18237
+"rmse","colon",2,"Cminus","RCTD",0.24041,0.00051,118,0.22929,0.25149
+"rmse","lymphoid",2,"Cminus","RCTD",0.19338,0.00026,118,0.18717,0.19819
+"rmse","brain",10,"Cminus","RCTD",0.11258,0.00013,118,0.10931,0.11525
+"rmse","colon",10,"Cminus","RCTD",0.20216,0.00036,118,0.19421,0.20901
+"rmse","lymphoid",10,"Cminus","RCTD",0.14902,0.00017,118,0.14543,0.15225
+"rmse","brain",2,"E","RCTD",0.0637,0.00014,118,0.06081,0.06635
+"rmse","colon",2,"E","RCTD",0.07707,0.00027,118,0.07296,0.0833
+"rmse","lymphoid",2,"E","RCTD",0.15512,0.00026,118,0.15064,0.16013
+"rmse","brain",10,"E","RCTD",0.06532,8e-05,118,0.06374,0.06682
+"rmse","colon",10,"E","RCTD",0.08109,0.00022,118,0.07673,0.08565
+"rmse","lymphoid",10,"E","RCTD",0.09974,2e-04,118,0.09568,0.10346
+"rmse","brain",2,"Eprime","RCTD",0.06544,0.00014,118,0.06263,0.06822
+"rmse","colon",2,"Eprime","RCTD",0.09778,0.00031,118,0.09107,0.10402
+"rmse","lymphoid",2,"Eprime","RCTD",0.16649,0.00022,118,0.16206,0.17118
+"rmse","brain",10,"Eprime","RCTD",0.0653,9e-05,118,0.06352,0.06713
+"rmse","colon",10,"Eprime","RCTD",0.08439,0.00023,118,0.07958,0.08875
+"rmse","lymphoid",10,"Eprime","RCTD",0.111,0.00018,118,0.10707,0.11471
+"rmse","brain",2,"O","RCTD",0.06631,0.00014,118,0.06355,0.06903
+"rmse","colon",2,"O","RCTD",0.10158,0.00027,118,0.09622,0.10721
+"rmse","lymphoid",2,"O","RCTD",0.16482,0.00024,118,0.15987,0.16992
+"rmse","brain",10,"O","RCTD",0.06704,9e-05,118,0.06494,0.06867
+"rmse","colon",10,"O","RCTD",0.08606,0.00022,118,0.08161,0.09029
+"rmse","lymphoid",10,"O","RCTD",0.11352,0.00018,118,0.10989,0.11725
+"rmse","brain",2,"P","RCTD",0.10101,0.00033,118,0.09393,0.10643
+"rmse","colon",2,"P","RCTD",0.16062,0.00159,118,0.12807,0.19059
+"rmse","lymphoid",2,"P","RCTD",0.1497,0.00077,118,0.13918,0.16896
+"rmse","brain",10,"P","RCTD",0.07063,0.00015,118,0.06804,0.07394
+"rmse","colon",10,"P","RCTD",0.10822,0.00096,118,0.08922,0.13006
+"rmse","lymphoid",10,"P","RCTD",0.14589,0.00059,118,0.13422,0.15836
+"rmse","brain",2,"anchor","spatialDWLS",0.13295,0.00164,118,0.11399,0.1642
+"rmse","colon",2,"anchor","spatialDWLS",0.19378,0.00283,118,0.13289,0.25219
+"rmse","lymphoid",2,"anchor","spatialDWLS",0.20615,0.00053,118,0.19482,0.21622
+"rmse","brain",10,"anchor","spatialDWLS",0.11359,0.00043,118,0.10558,0.12135
+"rmse","colon",10,"anchor","spatialDWLS",0.12231,0.00106,118,0.10518,0.15226
+"rmse","lymphoid",10,"anchor","spatialDWLS",0.15736,0.00042,118,0.15063,0.16821
+"rmse","brain",2,"Cminus","spatialDWLS",0.20472,0.00061,118,0.19181,0.21503
+"rmse","colon",2,"Cminus","spatialDWLS",0.28181,0.00129,118,0.25034,0.30312
+"rmse","lymphoid",2,"Cminus","spatialDWLS",0.22213,0.00038,118,0.21333,0.22999
+"rmse","brain",10,"Cminus","spatialDWLS",0.16103,0.00042,118,0.15156,0.17056
+"rmse","colon",10,"Cminus","spatialDWLS",0.24822,0.00163,118,0.20216,0.27717
+"rmse","lymphoid",10,"Cminus","spatialDWLS",0.18442,0.00055,118,0.17055,0.19493
+"rmse","brain",2,"E","spatialDWLS",0.13663,0.00179,118,0.11181,0.16238
+"rmse","colon",2,"E","spatialDWLS",0.21258,0.00322,118,0.14733,0.24983
+"rmse","lymphoid",2,"E","spatialDWLS",0.20513,6e-04,118,0.1933,0.21678
+"rmse","brain",10,"E","spatialDWLS",0.10542,0.00063,118,0.09404,0.11855
+"rmse","colon",10,"E","spatialDWLS",0.11447,0.00086,118,0.0963,0.13126
+"rmse","lymphoid",10,"E","spatialDWLS",0.15262,0.00038,118,0.14494,0.16143
+"rmse","brain",2,"Eprime","spatialDWLS",0.13833,0.00169,118,0.11184,0.16196
+"rmse","colon",2,"Eprime","spatialDWLS",0.20155,0.00363,118,0.12054,0.25275
+"rmse","lymphoid",2,"Eprime","spatialDWLS",0.20814,6e-04,118,0.19514,0.21917
+"rmse","brain",10,"Eprime","spatialDWLS",0.10703,0.00059,118,0.09599,0.11852
+"rmse","colon",10,"Eprime","spatialDWLS",0.11635,0.00087,118,0.09896,0.13527
+"rmse","lymphoid",10,"Eprime","spatialDWLS",0.1592,0.00045,118,0.1525,0.17485
+"rmse","brain",2,"O","spatialDWLS",0.13618,0.00169,118,0.11384,0.16392
+"rmse","colon",2,"O","spatialDWLS",0.2071,0.00373,118,0.11405,0.24713
+"rmse","lymphoid",2,"O","spatialDWLS",0.20731,0.00048,118,0.19569,0.21632
+"rmse","brain",10,"O","spatialDWLS",0.11116,0.00056,118,0.09997,0.12307
+"rmse","colon",10,"O","spatialDWLS",0.12006,0.00098,118,0.10391,0.14839
+"rmse","lymphoid",10,"O","spatialDWLS",0.15675,0.00046,118,0.14971,0.1688
+"rmse","brain",2,"P","spatialDWLS",0.13881,0.00102,118,0.1237,0.15677
+"rmse","colon",2,"P","spatialDWLS",0.25385,0.0019,118,0.19688,0.27829
+"rmse","lymphoid",2,"P","spatialDWLS",0.20717,0.00361,118,0.13565,0.23343
+"rmse","brain",10,"P","spatialDWLS",0.10651,0.00058,118,0.09738,0.11694
+"rmse","colon",10,"P","spatialDWLS",0.14387,0.00134,118,0.11909,0.17039
+"rmse","lymphoid",10,"P","spatialDWLS",0.17213,0.00303,118,0.10311,0.19804
+"jsd","brain",2,"anchor","MuSiC",0.61611,0.00103,118,0.5958,0.63805
+"jsd","colon",2,"anchor","MuSiC",0.70168,0.00127,118,0.67226,0.72896
+"jsd","lymphoid",2,"anchor","MuSiC",0.92586,8e-04,118,0.91067,0.93841
+"jsd","brain",10,"anchor","MuSiC",0.6266,0.00047,118,0.61532,0.63627
+"jsd","colon",10,"anchor","MuSiC",0.69301,0.00105,118,0.67243,0.71229
+"jsd","lymphoid",10,"anchor","MuSiC",0.81756,0.00081,118,0.80178,0.83285
+"jsd","brain",2,"Cminus","MuSiC",0.8777,0.0041,118,0.84131,0.91657
+"jsd","colon",2,"Cminus","MuSiC",0.93253,0.00674,118,0.62971,0.97574
+"jsd","lymphoid",2,"Cminus","MuSiC",0.90986,0.01216,118,0.57316,0.98002
+"jsd","brain",10,"Cminus","MuSiC",0.81281,0.00194,118,0.77609,0.85299
+"jsd","colon",10,"Cminus","MuSiC",0.93869,0.00252,118,0.86518,0.96877
+"jsd","lymphoid",10,"Cminus","MuSiC",0.98566,7e-04,118,0.97119,0.99721
+"jsd","brain",2,"E","MuSiC",0.58816,0.00107,118,0.56691,0.61182
+"jsd","colon",2,"E","MuSiC",0.47394,0.00123,118,0.44928,0.49738
+"jsd","lymphoid",2,"E","MuSiC",0.94134,7e-04,118,0.92721,0.95561
+"jsd","brain",10,"E","MuSiC",0.60022,0.00044,118,0.59021,0.60844
+"jsd","colon",10,"E","MuSiC",0.37207,0.00077,118,0.35784,0.38931
+"jsd","lymphoid",10,"E","MuSiC",0.79146,0.00088,118,0.76943,0.80771
+"jsd","brain",2,"Eprime","MuSiC",0.60355,0.00112,118,0.5842,0.6312
+"jsd","colon",2,"Eprime","MuSiC",0.57303,0.0012,118,0.54953,0.59836
+"jsd","lymphoid",2,"Eprime","MuSiC",0.96388,5e-04,118,0.95373,0.97363
+"jsd","brain",10,"Eprime","MuSiC",0.63094,0.00045,118,0.621,0.63938
+"jsd","colon",10,"Eprime","MuSiC",0.57456,0.00068,118,0.55889,0.58758
+"jsd","lymphoid",10,"Eprime","MuSiC",0.9332,0.00055,118,0.92141,0.94417
+"jsd","brain",2,"O","MuSiC",0.60805,0.001,118,0.58707,0.62963
+"jsd","colon",2,"O","MuSiC",0.65832,0.00117,118,0.63607,0.68112
+"jsd","lymphoid",2,"O","MuSiC",0.92862,0.00084,118,0.90799,0.94716
+"jsd","brain",10,"O","MuSiC",0.62001,0.00046,118,0.60954,0.62923
+"jsd","colon",10,"O","MuSiC",0.70671,0.00098,118,0.6899,0.72855
+"jsd","lymphoid",10,"O","MuSiC",0.82231,0.00086,118,0.80459,0.83959
+"jsd","brain",2,"P","MuSiC",0.46,0.00419,118,0.37806,0.5414
+"jsd","colon",2,"P","MuSiC",0.756,0.00961,118,0.53856,0.88283
+"jsd","lymphoid",2,"P","MuSiC",0.93376,0.00604,118,0.78751,0.99998
+"jsd","brain",10,"P","MuSiC",0.46519,0.00436,118,0.38337,0.54856
+"jsd","colon",10,"P","MuSiC",0.62928,0.01143,118,0.39147,0.8145
+"jsd","lymphoid",10,"P","MuSiC",0.87949,0.00721,118,0.70907,0.98477
+"jsd","brain",2,"anchor","NNLS",0.39754,0.001,118,0.37631,0.41877
+"jsd","colon",2,"anchor","NNLS",0.65458,0.00141,118,0.62844,0.68174
+"jsd","lymphoid",2,"anchor","NNLS",0.70805,0.0014,118,0.67823,0.73727
+"jsd","brain",10,"anchor","NNLS",0.38987,0.00059,118,0.37775,0.39998
+"jsd","colon",10,"anchor","NNLS",0.64599,0.00112,118,0.61618,0.66748
+"jsd","lymphoid",10,"anchor","NNLS",0.59732,0.00096,118,0.57994,0.61573
+"jsd","brain",2,"Cminus","NNLS",0.88602,0.00302,118,0.80987,0.92878
+"jsd","colon",2,"Cminus","NNLS",0.90883,0.00668,118,0.71379,0.97886
+"jsd","lymphoid",2,"Cminus","NNLS",0.98897,0.00084,118,0.96543,0.9976
+"jsd","brain",10,"Cminus","NNLS",0.79667,0.00347,118,0.68558,0.85106
+"jsd","colon",10,"Cminus","NNLS",0.89287,0.009,118,0.60173,0.98331
+"jsd","lymphoid",10,"Cminus","NNLS",0.99523,0.00067,118,0.98099,1
+"jsd","brain",2,"E","NNLS",0.29481,0.00121,118,0.26769,0.31865
+"jsd","colon",2,"E","NNLS",0.39028,0.00128,118,0.36642,0.42307
+"jsd","lymphoid",2,"E","NNLS",0.67164,0.00142,118,0.64509,0.70107
+"jsd","brain",10,"E","NNLS",0.25747,0.00056,118,0.24628,0.27063
+"jsd","colon",10,"E","NNLS",0.29836,0.00087,118,0.28167,0.31581
+"jsd","lymphoid",10,"E","NNLS",0.49893,0.00116,118,0.47792,0.52131
+"jsd","brain",2,"Eprime","NNLS",0.36703,0.00111,118,0.34705,0.39246
+"jsd","colon",2,"Eprime","NNLS",0.51101,0.00102,118,0.48891,0.53193
+"jsd","lymphoid",2,"Eprime","NNLS",0.82182,0.00102,118,0.79969,0.84098
+"jsd","brain",10,"Eprime","NNLS",0.3758,0.00063,118,0.36185,0.38812
+"jsd","colon",10,"Eprime","NNLS",0.46379,0.00076,118,0.44716,0.47954
+"jsd","lymphoid",10,"Eprime","NNLS",0.74688,0.00084,118,0.72945,0.76492
+"jsd","brain",2,"O","NNLS",0.39599,0.00098,118,0.37902,0.41864
+"jsd","colon",2,"O","NNLS",0.62733,0.00132,118,0.60095,0.6515
+"jsd","lymphoid",2,"O","NNLS",0.70268,0.00137,118,0.67739,0.73019
+"jsd","brain",10,"O","NNLS",0.38628,0.00068,118,0.3742,0.40113
+"jsd","colon",10,"O","NNLS",0.62546,0.00094,118,0.6053,0.64522
+"jsd","lymphoid",10,"O","NNLS",0.58855,0.00105,118,0.56442,0.61185
+"jsd","brain",2,"P","NNLS",0.38287,0.00317,118,0.31469,0.44505
+"jsd","colon",2,"P","NNLS",0.73317,0.01129,118,0.46935,0.88378
+"jsd","lymphoid",2,"P","NNLS",0.90806,0.00674,118,0.75296,0.98788
+"jsd","brain",10,"P","NNLS",0.31039,0.00294,118,0.24743,0.3759
+"jsd","colon",10,"P","NNLS",0.68645,0.01293,118,0.3944,0.85467
+"jsd","lymphoid",10,"P","NNLS",0.86128,0.00772,118,0.6842,0.96589
+"jsd","brain",2,"anchor","null baseline",0.5707,0.00071,118,0.55553,0.58433
+"jsd","colon",2,"anchor","null baseline",0.51792,0.00076,118,0.49923,0.53425
+"jsd","lymphoid",2,"anchor","null baseline",0.57995,0.00046,118,0.5703,0.58834
+"jsd","brain",10,"anchor","null baseline",0.28864,0.00029,118,0.2822,0.29432
+"jsd","colon",10,"anchor","null baseline",0.41399,0.00071,118,0.39804,0.42621
+"jsd","lymphoid",10,"anchor","null baseline",0.41338,5e-04,118,0.40341,0.4231
+"jsd","brain",2,"Cminus","null baseline",0.5707,0.00071,118,0.55553,0.58433
+"jsd","colon",2,"Cminus","null baseline",0.51792,0.00076,118,0.49923,0.53425
+"jsd","lymphoid",2,"Cminus","null baseline",0.57995,0.00046,118,0.5703,0.58834
+"jsd","brain",10,"Cminus","null baseline",0.28864,0.00029,118,0.2822,0.29432
+"jsd","colon",10,"Cminus","null baseline",0.41399,0.00071,118,0.39804,0.42621
+"jsd","lymphoid",10,"Cminus","null baseline",0.41338,5e-04,118,0.40341,0.4231
+"jsd","brain",2,"E","null baseline",0.5707,0.00071,118,0.55553,0.58433
+"jsd","colon",2,"E","null baseline",0.51792,0.00076,118,0.49923,0.53425
+"jsd","lymphoid",2,"E","null baseline",0.57995,0.00046,118,0.5703,0.58834
+"jsd","brain",10,"E","null baseline",0.28864,0.00029,118,0.2822,0.29432
+"jsd","colon",10,"E","null baseline",0.41399,0.00071,118,0.39804,0.42621
+"jsd","lymphoid",10,"E","null baseline",0.41338,5e-04,118,0.40341,0.4231
+"jsd","brain",2,"Eprime","null baseline",0.5707,0.00071,118,0.55553,0.58433
+"jsd","colon",2,"Eprime","null baseline",0.51792,0.00076,118,0.49923,0.53425
+"jsd","lymphoid",2,"Eprime","null baseline",0.57995,0.00046,118,0.5703,0.58834
+"jsd","brain",10,"Eprime","null baseline",0.28864,0.00029,118,0.2822,0.29432
+"jsd","colon",10,"Eprime","null baseline",0.41399,0.00071,118,0.39804,0.42621
+"jsd","lymphoid",10,"Eprime","null baseline",0.41338,5e-04,118,0.40341,0.4231
+"jsd","brain",2,"O","null baseline",0.5707,0.00071,118,0.55553,0.58433
+"jsd","colon",2,"O","null baseline",0.51792,0.00076,118,0.49923,0.53425
+"jsd","lymphoid",2,"O","null baseline",0.57995,0.00046,118,0.5703,0.58834
+"jsd","brain",10,"O","null baseline",0.28864,0.00029,118,0.2822,0.29432
+"jsd","colon",10,"O","null baseline",0.41399,0.00071,118,0.39804,0.42621
+"jsd","lymphoid",10,"O","null baseline",0.41338,5e-04,118,0.40341,0.4231
+"jsd","brain",2,"P","null baseline",0.5707,0.00071,118,0.55553,0.58433
+"jsd","colon",2,"P","null baseline",0.51792,0.00076,118,0.49923,0.53425
+"jsd","lymphoid",2,"P","null baseline",0.57995,0.00046,118,0.5703,0.58834
+"jsd","brain",10,"P","null baseline",0.28864,0.00029,118,0.2822,0.29432
+"jsd","colon",10,"P","null baseline",0.41399,0.00071,118,0.39804,0.42621
+"jsd","lymphoid",10,"P","null baseline",0.41338,5e-04,118,0.40341,0.4231
+"jsd","brain",2,"anchor","RCTD",0.16628,0.00057,118,0.15469,0.17812
+"jsd","colon",2,"anchor","RCTD",0.28636,0.00118,118,0.26171,0.30824
+"jsd","lymphoid",2,"anchor","RCTD",0.69179,0.00152,118,0.65993,0.72302
+"jsd","brain",10,"anchor","RCTD",0.21656,0.00039,118,0.20827,0.22438
+"jsd","colon",10,"anchor","RCTD",0.18478,0.00074,118,0.16863,0.19864
+"jsd","lymphoid",10,"anchor","RCTD",0.48918,0.00119,118,0.46599,0.51347
+"jsd","brain",2,"Cminus","RCTD",0.867,0.00204,118,0.82506,0.90444
+"jsd","colon",2,"Cminus","RCTD",0.87019,0.00329,118,0.79978,0.93434
+"jsd","lymphoid",2,"Cminus","RCTD",0.9365,0.00175,118,0.88883,0.96474
+"jsd","brain",10,"Cminus","RCTD",0.71956,0.00128,118,0.69651,0.749
+"jsd","colon",10,"Cminus","RCTD",0.82364,0.00269,118,0.75851,0.87259
+"jsd","lymphoid",10,"Cminus","RCTD",0.90645,0.00143,118,0.87014,0.9288
+"jsd","brain",2,"E","RCTD",0.13755,0.00056,118,0.12583,0.14886
+"jsd","colon",2,"E","RCTD",0.11528,0.00062,118,0.10312,0.1308
+"jsd","lymphoid",2,"E","RCTD",0.62873,0.00167,118,0.60077,0.66493
+"jsd","brain",10,"E","RCTD",0.18029,0.00035,118,0.17351,0.18707
+"jsd","colon",10,"E","RCTD",0.10595,0.00044,118,0.09796,0.11546
+"jsd","lymphoid",10,"E","RCTD",0.38991,0.00108,118,0.37135,0.41076
+"jsd","brain",2,"Eprime","RCTD",0.15017,6e-04,118,0.13937,0.16573
+"jsd","colon",2,"Eprime","RCTD",0.17401,0.00084,118,0.15821,0.18994
+"jsd","lymphoid",2,"Eprime","RCTD",0.72444,0.00156,118,0.69456,0.75504
+"jsd","brain",10,"Eprime","RCTD",0.18948,0.00037,118,0.18222,0.19884
+"jsd","colon",10,"Eprime","RCTD",0.1379,0.00067,118,0.12631,0.15334
+"jsd","lymphoid",10,"Eprime","RCTD",0.48312,0.00117,118,0.45543,0.50838
+"jsd","brain",2,"O","RCTD",0.15843,0.00054,118,0.14845,0.1712
+"jsd","colon",2,"O","RCTD",0.18697,0.00075,118,0.17308,0.20409
+"jsd","lymphoid",2,"O","RCTD",0.6883,0.00165,118,0.65385,0.72183
+"jsd","brain",10,"O","RCTD",0.19894,0.00034,118,0.19208,0.20489
+"jsd","colon",10,"O","RCTD",0.15986,0.00056,118,0.14829,0.171
+"jsd","lymphoid",10,"O","RCTD",0.48442,0.00106,118,0.46142,0.50509
+"jsd","brain",2,"P","RCTD",0.33244,0.00173,118,0.2972,0.36374
+"jsd","colon",2,"P","RCTD",0.38673,0.00599,118,0.26481,0.51912
+"jsd","lymphoid",2,"P","RCTD",0.64148,0.00448,118,0.58316,0.76645
+"jsd","brain",10,"P","RCTD",0.27222,0.00153,118,0.24287,0.3088
+"jsd","colon",10,"P","RCTD",0.23845,0.00325,118,0.17694,0.31372
+"jsd","lymphoid",10,"P","RCTD",0.75876,0.00526,118,0.65184,0.86994
+"jsd","brain",2,"anchor","spatialDWLS",0.35751,0.00716,118,0.27945,0.49363
+"jsd","colon",2,"anchor","spatialDWLS",0.39529,0.01032,118,0.19977,0.6329
+"jsd","lymphoid",2,"anchor","spatialDWLS",0.78659,0.00319,118,0.72222,0.84966
+"jsd","brain",10,"anchor","spatialDWLS",0.37409,0.00242,118,0.32473,0.42385
+"jsd","colon",10,"anchor","spatialDWLS",0.21794,0.00312,118,0.16848,0.29813
+"jsd","lymphoid",10,"anchor","spatialDWLS",0.54925,0.00264,118,0.50894,0.61584
+"jsd","brain",2,"Cminus","spatialDWLS",0.78559,0.00266,118,0.73272,0.83287
+"jsd","colon",2,"Cminus","spatialDWLS",0.80895,0.00617,118,0.65531,0.91009
+"jsd","lymphoid",2,"Cminus","spatialDWLS",0.88917,0.00222,118,0.83765,0.93202
+"jsd","brain",10,"Cminus","spatialDWLS",0.86265,0.00284,118,0.79558,0.91828
+"jsd","colon",10,"Cminus","spatialDWLS",0.82757,0.00855,118,0.62587,0.94853
+"jsd","lymphoid",10,"Cminus","spatialDWLS",0.89616,0.00348,118,0.79367,0.94942
+"jsd","brain",2,"E","spatialDWLS",0.37264,0.0077,118,0.26594,0.48366
+"jsd","colon",2,"E","spatialDWLS",0.47552,0.01236,118,0.23077,0.62787
+"jsd","lymphoid",2,"E","spatialDWLS",0.77962,0.00374,118,0.69508,0.85257
+"jsd","brain",10,"E","spatialDWLS",0.33292,0.00338,118,0.27308,0.40194
+"jsd","colon",10,"E","spatialDWLS",0.1955,0.00278,118,0.13872,0.2481
+"jsd","lymphoid",10,"E","spatialDWLS",0.52979,0.00227,118,0.48284,0.57264
+"jsd","brain",2,"Eprime","spatialDWLS",0.38438,0.00738,118,0.27156,0.4841
+"jsd","colon",2,"Eprime","spatialDWLS",0.43445,0.01358,118,0.16289,0.64229
+"jsd","lymphoid",2,"Eprime","spatialDWLS",0.79896,0.00353,118,0.73205,0.86029
+"jsd","brain",10,"Eprime","spatialDWLS",0.34477,0.00331,118,0.2821,0.41637
+"jsd","colon",10,"Eprime","spatialDWLS",0.20353,0.00297,118,0.14616,0.27243
+"jsd","lymphoid",10,"Eprime","spatialDWLS",0.56518,0.00274,118,0.52499,0.65773
+"jsd","brain",2,"O","spatialDWLS",0.37816,0.00737,118,0.28527,0.49424
+"jsd","colon",2,"O","spatialDWLS",0.45847,0.0138,118,0.14648,0.61425
+"jsd","lymphoid",2,"O","spatialDWLS",0.79186,0.00297,118,0.7266,0.84359
+"jsd","brain",10,"O","spatialDWLS",0.36862,0.00317,118,0.30924,0.43522
+"jsd","colon",10,"O","spatialDWLS",0.21227,0.00322,118,0.16076,0.28374
+"jsd","lymphoid",10,"O","spatialDWLS",0.54843,0.00274,118,0.50241,0.62187
+"jsd","brain",2,"P","spatialDWLS",0.48687,0.00493,118,0.40323,0.57247
+"jsd","colon",2,"P","spatialDWLS",0.6759,0.00712,118,0.50692,0.77944
+"jsd","lymphoid",2,"P","spatialDWLS",0.84044,0.01347,118,0.57437,0.95055
+"jsd","brain",10,"P","spatialDWLS",0.40455,0.0033,118,0.34359,0.47513
+"jsd","colon",10,"P","spatialDWLS",0.32667,0.00504,118,0.24201,0.42329
+"jsd","lymphoid",10,"P","spatialDWLS",0.75481,0.01533,118,0.40812,0.88872
+"rmse_umi","brain",2,"anchor","MuSiC",0.17505,0.00015,118,0.17213,0.17807
+"rmse_umi","colon",2,"anchor","MuSiC",0.23716,0.00025,118,0.23223,0.24265
+"rmse_umi","lymphoid",2,"anchor","MuSiC",0.19418,0.00013,118,0.19156,0.19645
+"rmse_umi","brain",10,"anchor","MuSiC",0.12667,8e-05,118,0.12497,0.12838
+"rmse_umi","colon",10,"anchor","MuSiC",0.21553,0.00026,118,0.2102,0.22025
+"rmse_umi","lymphoid",10,"anchor","MuSiC",0.15273,0.00012,118,0.15018,0.15539
+"rmse_umi","brain",2,"Cminus","MuSiC",0.1958,0.00056,118,0.19123,0.20065
+"rmse_umi","colon",2,"Cminus","MuSiC",0.2745,0.00129,118,0.2272,0.28649
+"rmse_umi","lymphoid",2,"Cminus","MuSiC",0.19468,0.00201,118,0.13928,0.20882
+"rmse_umi","brain",10,"Cminus","MuSiC",0.14574,3e-04,118,0.14004,0.15286
+"rmse_umi","colon",10,"Cminus","MuSiC",0.25466,0.00051,118,0.24588,0.26503
+"rmse_umi","lymphoid",10,"Cminus","MuSiC",0.17839,0.00032,118,0.17188,0.18573
+"rmse_umi","brain",2,"E","MuSiC",0.16971,0.00016,118,0.16666,0.17295
+"rmse_umi","colon",2,"E","MuSiC",0.18646,0.00028,118,0.18008,0.19154
+"rmse_umi","lymphoid",2,"E","MuSiC",0.19395,0.00011,118,0.19176,0.19617
+"rmse_umi","brain",10,"E","MuSiC",0.12196,7e-05,118,0.12035,0.12351
+"rmse_umi","colon",10,"E","MuSiC",0.1366,0.00017,118,0.13346,0.14009
+"rmse_umi","lymphoid",10,"E","MuSiC",0.1486,0.00013,118,0.14563,0.15124
+"rmse_umi","brain",2,"Eprime","MuSiC",0.17274,0.00017,118,0.16974,0.17647
+"rmse_umi","colon",2,"Eprime","MuSiC",0.21357,0.00028,118,0.20828,0.21903
+"rmse_umi","lymphoid",2,"Eprime","MuSiC",0.19528,0.00011,118,0.19291,0.19745
+"rmse_umi","brain",10,"Eprime","MuSiC",0.12502,7e-05,118,0.1235,0.12657
+"rmse_umi","colon",10,"Eprime","MuSiC",0.20378,2e-04,118,0.1997,0.20749
+"rmse_umi","lymphoid",10,"Eprime","MuSiC",0.16045,1e-04,118,0.15835,0.16261
+"rmse_umi","brain",2,"O","MuSiC",0.17275,0.00015,118,0.17004,0.17585
+"rmse_umi","colon",2,"O","MuSiC",0.22604,0.00023,118,0.22101,0.23035
+"rmse_umi","lymphoid",2,"O","MuSiC",0.1945,0.00013,118,0.19179,0.19759
+"rmse_umi","brain",10,"O","MuSiC",0.12404,7e-05,118,0.1225,0.12541
+"rmse_umi","colon",10,"O","MuSiC",0.22119,0.00022,118,0.21717,0.22565
+"rmse_umi","lymphoid",10,"O","MuSiC",0.15273,0.00014,118,0.15002,0.1557
+"rmse_umi","brain",2,"P","MuSiC",0.15303,5e-04,118,0.14305,0.16193
+"rmse_umi","colon",2,"P","MuSiC",0.25084,0.00177,118,0.21245,0.27552
+"rmse_umi","lymphoid",2,"P","MuSiC",0.21128,0.00098,118,0.19257,0.22417
+"rmse_umi","brain",10,"P","MuSiC",0.11482,0.00033,118,0.10762,0.12277
+"rmse_umi","colon",10,"P","MuSiC",0.20868,0.00248,118,0.15416,0.24201
+"rmse_umi","lymphoid",10,"P","MuSiC",0.16978,0.00084,118,0.14879,0.1824
+"rmse_umi","brain",2,"anchor","NNLS",0.12608,0.00019,118,0.1221,0.1294
+"rmse_umi","colon",2,"anchor","NNLS",0.23142,0.00028,118,0.22603,0.23717
+"rmse_umi","lymphoid",2,"anchor","NNLS",0.17167,0.00022,118,0.16733,0.1763
+"rmse_umi","brain",10,"anchor","NNLS",0.10002,1e-04,118,0.09793,0.10196
+"rmse_umi","colon",10,"anchor","NNLS",0.20858,0.00023,118,0.20321,0.21236
+"rmse_umi","lymphoid",10,"anchor","NNLS",0.13805,0.00017,118,0.13485,0.14193
+"rmse_umi","brain",2,"Cminus","NNLS",0.21857,0.00043,118,0.20998,0.22553
+"rmse_umi","colon",2,"Cminus","NNLS",0.28798,0.00123,118,0.25185,0.3024
+"rmse_umi","lymphoid",2,"Cminus","NNLS",0.21189,0.00025,118,0.20762,0.21805
+"rmse_umi","brain",10,"Cminus","NNLS",0.17248,0.00051,118,0.15981,0.18298
+"rmse_umi","colon",10,"Cminus","NNLS",0.26992,0.00194,118,0.20717,0.29561
+"rmse_umi","lymphoid",10,"Cminus","NNLS",0.18542,0.00042,118,0.17811,0.19419
+"rmse_umi","brain",2,"E","NNLS",0.10655,0.00028,118,0.10049,0.11219
+"rmse_umi","colon",2,"E","NNLS",0.17043,0.00033,118,0.16363,0.17756
+"rmse_umi","lymphoid",2,"E","NNLS",0.165,0.00021,118,0.16084,0.16932
+"rmse_umi","brain",10,"E","NNLS",0.08298,9e-05,118,0.08107,0.0849
+"rmse_umi","colon",10,"E","NNLS",0.12686,0.00025,118,0.12194,0.13142
+"rmse_umi","lymphoid",10,"E","NNLS",0.12011,0.00021,118,0.11578,0.1249
+"rmse_umi","brain",2,"Eprime","NNLS",0.12082,0.00022,118,0.11685,0.12566
+"rmse_umi","colon",2,"Eprime","NNLS",0.20685,0.00025,118,0.20139,0.21254
+"rmse_umi","lymphoid",2,"Eprime","NNLS",0.18117,0.00014,118,0.17796,0.18378
+"rmse_umi","brain",10,"Eprime","NNLS",0.09754,1e-04,118,0.09531,0.09974
+"rmse_umi","colon",10,"Eprime","NNLS",0.17927,2e-04,118,0.17446,0.18299
+"rmse_umi","lymphoid",10,"Eprime","NNLS",0.14712,0.00015,118,0.14423,0.15065
+"rmse_umi","brain",2,"O","NNLS",0.12572,0.00019,118,0.12126,0.12959
+"rmse_umi","colon",2,"O","NNLS",0.22677,0.00028,118,0.2213,0.23197
+"rmse_umi","lymphoid",2,"O","NNLS",0.1701,2e-04,118,0.16612,0.17434
+"rmse_umi","brain",10,"O","NNLS",0.09846,0.00011,118,0.09641,0.10079
+"rmse_umi","colon",10,"O","NNLS",0.21182,0.00019,118,0.20806,0.21557
+"rmse_umi","lymphoid",10,"O","NNLS",0.13576,0.00018,118,0.13176,0.13958
+"rmse_umi","brain",2,"P","NNLS",0.13006,0.00064,118,0.11426,0.14057
+"rmse_umi","colon",2,"P","NNLS",0.25727,0.00233,118,0.20346,0.29141
+"rmse_umi","lymphoid",2,"P","NNLS",0.20529,0.00095,118,0.18031,0.22074
+"rmse_umi","brain",10,"P","NNLS",0.0978,0.00054,118,0.08485,0.1072
+"rmse_umi","colon",10,"P","NNLS",0.23643,0.00296,118,0.16813,0.2743
+"rmse_umi","lymphoid",10,"P","NNLS",0.17365,0.00106,118,0.1463,0.1903
+"rmse_umi","brain",2,"anchor","null baseline",0.15524,1e-04,118,0.15366,0.15742
+"rmse_umi","colon",2,"anchor","null baseline",0.19053,0.00037,118,0.18146,0.19829
+"rmse_umi","lymphoid",2,"anchor","null baseline",0.14045,0.00011,118,0.13805,0.14253
+"rmse_umi","brain",10,"anchor","null baseline",0.08737,9e-05,118,0.08562,0.08937
+"rmse_umi","colon",10,"anchor","null baseline",0.15292,0.00043,118,0.14228,0.15988
+"rmse_umi","lymphoid",10,"anchor","null baseline",0.10772,0.00012,118,0.10535,0.10992
+"rmse_umi","brain",2,"Cminus","null baseline",0.15484,1e-04,118,0.15301,0.15686
+"rmse_umi","colon",2,"Cminus","null baseline",0.18726,4e-04,118,0.17767,0.19522
+"rmse_umi","lymphoid",2,"Cminus","null baseline",0.14036,0.00012,118,0.13798,0.14247
+"rmse_umi","brain",10,"Cminus","null baseline",0.0869,9e-05,118,0.08502,0.0887
+"rmse_umi","colon",10,"Cminus","null baseline",0.1384,0.00045,118,0.12832,0.14612
+"rmse_umi","lymphoid",10,"Cminus","null baseline",0.10774,0.00012,118,0.10535,0.11014
+"rmse_umi","brain",2,"E","null baseline",0.15484,1e-04,118,0.15301,0.15686
+"rmse_umi","colon",2,"E","null baseline",0.18726,4e-04,118,0.17767,0.19522
+"rmse_umi","lymphoid",2,"E","null baseline",0.14036,0.00012,118,0.13798,0.14247
+"rmse_umi","brain",10,"E","null baseline",0.0869,9e-05,118,0.08502,0.0887
+"rmse_umi","colon",10,"E","null baseline",0.1384,0.00045,118,0.12832,0.14612
+"rmse_umi","lymphoid",10,"E","null baseline",0.10774,0.00012,118,0.10535,0.11014
+"rmse_umi","brain",2,"Eprime","null baseline",0.15484,1e-04,118,0.15301,0.15686
+"rmse_umi","colon",2,"Eprime","null baseline",0.18726,4e-04,118,0.17767,0.19522
+"rmse_umi","lymphoid",2,"Eprime","null baseline",0.14036,0.00012,118,0.13798,0.14247
+"rmse_umi","brain",10,"Eprime","null baseline",0.0869,9e-05,118,0.08502,0.0887
+"rmse_umi","colon",10,"Eprime","null baseline",0.1384,0.00045,118,0.12832,0.14612
+"rmse_umi","lymphoid",10,"Eprime","null baseline",0.10774,0.00012,118,0.10535,0.11014
+"rmse_umi","brain",2,"O","null baseline",0.15484,1e-04,118,0.15301,0.15686
+"rmse_umi","colon",2,"O","null baseline",0.18726,4e-04,118,0.17767,0.19522
+"rmse_umi","lymphoid",2,"O","null baseline",0.14036,0.00012,118,0.13798,0.14247
+"rmse_umi","brain",10,"O","null baseline",0.0869,9e-05,118,0.08502,0.0887
+"rmse_umi","colon",10,"O","null baseline",0.1384,0.00045,118,0.12832,0.14612
+"rmse_umi","lymphoid",10,"O","null baseline",0.10774,0.00012,118,0.10535,0.11014
+"rmse_umi","brain",2,"P","null baseline",0.15484,1e-04,118,0.15301,0.15686
+"rmse_umi","colon",2,"P","null baseline",0.18726,4e-04,118,0.17767,0.19522
+"rmse_umi","lymphoid",2,"P","null baseline",0.14036,0.00012,118,0.13798,0.14247
+"rmse_umi","brain",10,"P","null baseline",0.0869,9e-05,118,0.08502,0.0887
+"rmse_umi","colon",10,"P","null baseline",0.1384,0.00045,118,0.12832,0.14612
+"rmse_umi","lymphoid",10,"P","null baseline",0.10774,0.00012,118,0.10535,0.11014
+"rmse_umi","brain",2,"anchor","RCTD",0.05872,0.00019,118,0.05468,0.06234
+"rmse_umi","colon",2,"anchor","RCTD",0.14283,0.00041,118,0.13494,0.15172
+"rmse_umi","lymphoid",2,"anchor","RCTD",0.16774,0.00022,118,0.16372,0.17239
+"rmse_umi","brain",10,"anchor","RCTD",0.04117,1e-04,118,0.03906,0.04337
+"rmse_umi","colon",10,"anchor","RCTD",0.08788,0.00035,118,0.07846,0.09396
+"rmse_umi","lymphoid",10,"anchor","RCTD",0.1175,0.00021,118,0.11311,0.1217
+"rmse_umi","brain",2,"Cminus","RCTD",0.18688,0.00022,118,0.18193,0.19094
+"rmse_umi","colon",2,"Cminus","RCTD",0.24633,0.00051,118,0.23452,0.25731
+"rmse_umi","lymphoid",2,"Cminus","RCTD",0.19506,0.00026,118,0.1888,0.19981
+"rmse_umi","brain",10,"Cminus","RCTD",0.12172,0.00011,118,0.1194,0.12413
+"rmse_umi","colon",10,"Cminus","RCTD",0.2146,0.00037,118,0.20683,0.22212
+"rmse_umi","lymphoid",10,"Cminus","RCTD",0.15059,0.00017,118,0.14681,0.15374
+"rmse_umi","brain",2,"E","RCTD",0.04972,0.00019,118,0.04582,0.05369
+"rmse_umi","colon",2,"E","RCTD",0.05893,3e-04,118,0.05316,0.06573
+"rmse_umi","lymphoid",2,"E","RCTD",0.1563,0.00026,118,0.15161,0.16141
+"rmse_umi","brain",10,"E","RCTD",0.03419,7e-05,118,0.03274,0.03549
+"rmse_umi","colon",10,"E","RCTD",0.02567,0.00013,118,0.02319,0.02878
+"rmse_umi","lymphoid",10,"E","RCTD",0.10011,0.00021,118,0.09571,0.10453
+"rmse_umi","brain",2,"Eprime","RCTD",0.05408,0.00018,118,0.05021,0.05834
+"rmse_umi","colon",2,"Eprime","RCTD",0.08727,0.00034,118,0.07999,0.09411
+"rmse_umi","lymphoid",2,"Eprime","RCTD",0.16796,0.00022,118,0.16389,0.17284
+"rmse_umi","brain",10,"Eprime","RCTD",0.03679,7e-05,118,0.03539,0.03816
+"rmse_umi","colon",10,"Eprime","RCTD",0.04338,0.00028,118,0.03858,0.04896
+"rmse_umi","lymphoid",10,"Eprime","RCTD",0.11205,0.00019,118,0.1083,0.1159
+"rmse_umi","brain",2,"O","RCTD",0.05427,0.00019,118,0.05097,0.0583
+"rmse_umi","colon",2,"O","RCTD",0.09305,3e-04,118,0.08714,0.09956
+"rmse_umi","lymphoid",2,"O","RCTD",0.16619,0.00024,118,0.16123,0.17137
+"rmse_umi","brain",10,"O","RCTD",0.03743,7e-05,118,0.03614,0.03883
+"rmse_umi","colon",10,"O","RCTD",0.0553,0.00024,118,0.05112,0.06047
+"rmse_umi","lymphoid",10,"O","RCTD",0.11484,0.00019,118,0.11091,0.11884
+"rmse_umi","brain",2,"P","RCTD",0.10611,0.00041,118,0.0968,0.11319
+"rmse_umi","colon",2,"P","RCTD",0.159,0.00173,118,0.1232,0.19179
+"rmse_umi","lymphoid",2,"P","RCTD",0.15246,0.00074,118,0.142,0.17095
+"rmse_umi","brain",10,"P","RCTD",0.06569,0.00045,118,0.05531,0.07658
+"rmse_umi","colon",10,"P","RCTD",0.08962,0.00138,118,0.06358,0.12375
+"rmse_umi","lymphoid",10,"P","RCTD",0.1476,0.00061,118,0.13558,0.16036
+"rmse_umi","brain",2,"anchor","spatialDWLS",0.12148,0.00201,118,0.09851,0.15834
+"rmse_umi","colon",2,"anchor","spatialDWLS",0.19138,0.00304,118,0.12406,0.25316
+"rmse_umi","lymphoid",2,"anchor","spatialDWLS",0.2073,0.00054,118,0.19572,0.21757
+"rmse_umi","brain",10,"anchor","spatialDWLS",0.08764,0.00046,118,0.07699,0.09713
+"rmse_umi","colon",10,"anchor","spatialDWLS",0.11025,0.00134,118,0.08648,0.14598
+"rmse_umi","lymphoid",10,"anchor","spatialDWLS",0.15869,4e-04,118,0.15182,0.16995
+"rmse_umi","brain",2,"Cminus","spatialDWLS",0.2146,0.00055,118,0.20272,0.22441
+"rmse_umi","colon",2,"Cminus","spatialDWLS",0.28578,0.00146,118,0.24978,0.31071
+"rmse_umi","lymphoid",2,"Cminus","spatialDWLS",0.22368,0.00038,118,0.21501,0.23142
+"rmse_umi","brain",10,"Cminus","spatialDWLS",0.16559,0.00037,118,0.15758,0.17488
+"rmse_umi","colon",10,"Cminus","spatialDWLS",0.25802,0.00186,118,0.20613,0.28827
+"rmse_umi","lymphoid",10,"Cminus","spatialDWLS",0.18568,0.00055,118,0.17169,0.19622
+"rmse_umi","brain",2,"E","spatialDWLS",0.12536,0.0023,118,0.09308,0.15634
+"rmse_umi","colon",2,"E","spatialDWLS",0.21169,0.00353,118,0.14048,0.2535
+"rmse_umi","lymphoid",2,"E","spatialDWLS",0.20635,0.00061,118,0.19436,0.21796
+"rmse_umi","brain",10,"E","spatialDWLS",0.07679,0.00059,118,0.06445,0.08909
+"rmse_umi","colon",10,"E","spatialDWLS",0.10795,0.00172,118,0.06761,0.13851
+"rmse_umi","lymphoid",10,"E","spatialDWLS",0.15292,0.00038,118,0.14502,0.16153
+"rmse_umi","brain",2,"Eprime","spatialDWLS",0.12938,0.00214,118,0.0957,0.1575
+"rmse_umi","colon",2,"Eprime","spatialDWLS",0.1995,0.00401,118,0.1074,0.25548
+"rmse_umi","lymphoid",2,"Eprime","spatialDWLS",0.2094,6e-04,118,0.19696,0.21981
+"rmse_umi","brain",10,"Eprime","spatialDWLS",0.08046,0.00055,118,0.06998,0.09189
+"rmse_umi","colon",10,"Eprime","spatialDWLS",0.10287,0.00185,118,0.05987,0.14143
+"rmse_umi","lymphoid",10,"Eprime","spatialDWLS",0.15978,0.00046,118,0.15295,0.17545
+"rmse_umi","brain",2,"O","spatialDWLS",0.1273,0.00213,118,0.09936,0.16008
+"rmse_umi","colon",2,"O","spatialDWLS",0.20508,0.00414,118,0.10051,0.25126
+"rmse_umi","lymphoid",2,"O","spatialDWLS",0.20853,0.00049,118,0.19651,0.21743
+"rmse_umi","brain",10,"O","spatialDWLS",0.08771,0.00054,118,0.07634,0.09811
+"rmse_umi","colon",10,"O","spatialDWLS",0.11224,0.00176,118,0.07371,0.14729
+"rmse_umi","lymphoid",10,"O","spatialDWLS",0.15754,0.00047,118,0.15024,0.16943
+"rmse_umi","brain",2,"P","spatialDWLS",0.14623,0.00116,118,0.12609,0.16557
+"rmse_umi","colon",2,"P","spatialDWLS",0.25793,0.00194,118,0.19573,0.28241
+"rmse_umi","lymphoid",2,"P","spatialDWLS",0.209,0.00353,118,0.13947,0.23494
+"rmse_umi","brain",10,"P","spatialDWLS",0.08845,0.00051,118,0.07884,0.10044
+"rmse_umi","colon",10,"P","spatialDWLS",0.13542,0.00178,118,0.10251,0.1712
+"rmse_umi","lymphoid",10,"P","spatialDWLS",0.17368,0.00296,118,0.10633,0.1995
+"rmse_common","brain",2,"anchor","MuSiC",0.16278,0.00022,118,0.15913,0.16769
+"rmse_common","colon",2,"anchor","MuSiC",0.2359,0.00029,118,0.2295,0.24283
+"rmse_common","lymphoid",2,"anchor","MuSiC",0.19256,0.00016,118,0.18911,0.19558
+"rmse_common","brain",10,"anchor","MuSiC",0.11441,6e-05,118,0.1132,0.11576
+"rmse_common","colon",10,"anchor","MuSiC",0.21176,0.00025,118,0.20631,0.21633
+"rmse_common","lymphoid",10,"anchor","MuSiC",0.15035,0.00011,118,0.14809,0.15285
+"rmse_common","brain",2,"Cminus","MuSiC",0.18806,0.00024,116,0.18322,0.19371
+"rmse_common","colon",2,"Cminus","MuSiC",0.2708,0.00078,116,0.25892,0.2819
+"rmse_common","lymphoid",2,"Cminus","MuSiC",0.20151,0.00034,102,0.1947,0.20731
+"rmse_common","brain",10,"Cminus","MuSiC",0.13782,0.00033,118,0.13125,0.14441
+"rmse_common","colon",10,"Cminus","MuSiC",0.24364,0.00051,118,0.23431,0.255
+"rmse_common","lymphoid",10,"Cminus","MuSiC",0.17697,0.00033,118,0.17058,0.18466
+"rmse_common","brain",2,"E","MuSiC",0.15871,0.00022,118,0.15474,0.16325
+"rmse_common","colon",2,"E","MuSiC",0.1858,0.00034,118,0.1786,0.19217
+"rmse_common","lymphoid",2,"E","MuSiC",0.19267,0.00014,118,0.18973,0.19591
+"rmse_common","brain",10,"E","MuSiC",0.11038,6e-05,118,0.10931,0.11165
+"rmse_common","colon",10,"E","MuSiC",0.13567,2e-04,118,0.13223,0.13969
+"rmse_common","lymphoid",10,"E","MuSiC",0.14618,0.00014,118,0.14288,0.14903
+"rmse_common","brain",2,"Eprime","MuSiC",0.16189,0.00022,118,0.15678,0.16674
+"rmse_common","colon",2,"Eprime","MuSiC",0.21168,0.00031,118,0.20595,0.2178
+"rmse_common","lymphoid",2,"Eprime","MuSiC",0.19388,0.00014,118,0.19127,0.19703
+"rmse_common","brain",10,"Eprime","MuSiC",0.11389,6e-05,118,0.11262,0.11517
+"rmse_common","colon",10,"Eprime","MuSiC",0.1974,0.00019,118,0.19282,0.2008
+"rmse_common","lymphoid",10,"Eprime","MuSiC",0.15871,1e-04,118,0.15643,0.16081
+"rmse_common","brain",2,"O","MuSiC",0.16216,0.00024,118,0.15738,0.16768
+"rmse_common","colon",2,"O","MuSiC",0.22177,0.00029,118,0.21567,0.22731
+"rmse_common","lymphoid",2,"O","MuSiC",0.19297,0.00015,118,0.18996,0.19596
+"rmse_common","brain",10,"O","MuSiC",0.11301,6e-05,118,0.11172,0.1144
+"rmse_common","colon",10,"O","MuSiC",0.21132,0.00021,118,0.20694,0.21514
+"rmse_common","lymphoid",10,"O","MuSiC",0.15052,0.00014,118,0.14771,0.15346
+"rmse_common","brain",2,"P","MuSiC",0.13246,0.00092,118,0.11218,0.14882
+"rmse_common","colon",2,"P","MuSiC",0.24643,0.00174,118,0.20903,0.27123
+"rmse_common","lymphoid",2,"P","MuSiC",0.20032,0.00159,117,0.16111,0.22173
+"rmse_common","brain",10,"P","MuSiC",0.09497,0.00061,118,0.08368,0.1074
+"rmse_common","colon",10,"P","MuSiC",0.20005,0.00215,118,0.15399,0.23077
+"rmse_common","lymphoid",10,"P","MuSiC",0.16815,0.00084,118,0.14829,0.18106
+"rmse_common","brain",2,"anchor","NNLS",0.1175,0.00022,118,0.11272,0.12196
+"rmse_common","colon",2,"anchor","NNLS",0.22964,0.00032,118,0.22373,0.23627
+"rmse_common","lymphoid",2,"anchor","NNLS",0.17032,0.00026,118,0.16504,0.17573
+"rmse_common","brain",10,"anchor","NNLS",0.08829,1e-04,118,0.08637,0.09019
+"rmse_common","colon",10,"anchor","NNLS",0.20407,0.00023,118,0.19781,0.208
+"rmse_common","lymphoid",10,"anchor","NNLS",0.13651,0.00017,118,0.13331,0.14012
+"rmse_common","brain",2,"Cminus","NNLS",0.21,0.00047,118,0.20118,0.21757
+"rmse_common","colon",2,"Cminus","NNLS",0.28343,0.00113,118,0.24826,0.29618
+"rmse_common","lymphoid",2,"Cminus","NNLS",0.21018,0.00027,118,0.20491,0.21602
+"rmse_common","brain",10,"Cminus","NNLS",0.16287,0.00061,118,0.14655,0.17533
+"rmse_common","colon",10,"Cminus","NNLS",0.26139,0.00173,118,0.20773,0.28599
+"rmse_common","lymphoid",10,"Cminus","NNLS",0.18414,0.00042,118,0.17639,0.19298
+"rmse_common","brain",2,"E","NNLS",0.09905,0.00033,118,0.09268,0.10685
+"rmse_common","colon",2,"E","NNLS",0.17061,0.00034,118,0.16382,0.17738
+"rmse_common","lymphoid",2,"E","NNLS",0.16439,0.00023,118,0.15968,0.16883
+"rmse_common","brain",10,"E","NNLS",0.0635,1e-04,118,0.06151,0.06515
+"rmse_common","colon",10,"E","NNLS",0.12615,0.00025,118,0.12063,0.1311
+"rmse_common","lymphoid",10,"E","NNLS",0.11831,0.00021,118,0.11373,0.1225
+"rmse_common","brain",2,"Eprime","NNLS",0.11245,0.00031,118,0.10583,0.11844
+"rmse_common","colon",2,"Eprime","NNLS",0.20551,0.00028,118,0.20015,0.21118
+"rmse_common","lymphoid",2,"Eprime","NNLS",0.18045,0.00019,118,0.17663,0.18396
+"rmse_common","brain",10,"Eprime","NNLS",0.08219,1e-04,118,0.08028,0.08414
+"rmse_common","colon",10,"Eprime","NNLS",0.17822,0.00018,118,0.17415,0.18238
+"rmse_common","lymphoid",10,"Eprime","NNLS",0.1454,0.00015,118,0.14256,0.1485
+"rmse_common","brain",2,"O","NNLS",0.11787,0.00023,118,0.11317,0.1222
+"rmse_common","colon",2,"O","NNLS",0.22227,0.00034,118,0.2158,0.22842
+"rmse_common","lymphoid",2,"O","NNLS",0.16911,0.00023,118,0.16436,0.17328
+"rmse_common","brain",10,"O","NNLS",0.08611,0.00012,118,0.084,0.08882
+"rmse_common","colon",10,"O","NNLS",0.20222,2e-04,118,0.1977,0.2063
+"rmse_common","lymphoid",10,"O","NNLS",0.1348,0.00017,118,0.13112,0.13788
+"rmse_common","brain",2,"P","NNLS",0.11125,0.00082,118,0.09449,0.12842
+"rmse_common","colon",2,"P","NNLS",0.25317,0.00226,118,0.20085,0.28582
+"rmse_common","lymphoid",2,"P","NNLS",0.19564,0.00196,118,0.14368,0.2238
+"rmse_common","brain",10,"P","NNLS",0.07246,0.00043,118,0.06406,0.08078
+"rmse_common","colon",10,"P","NNLS",0.22861,0.00255,118,0.16914,0.26332
+"rmse_common","lymphoid",10,"P","NNLS",0.17221,0.00106,118,0.14733,0.18862
+"rmse_common","brain",2,"anchor","RCTD",0.06695,0.00021,118,0.06353,0.07172
+"rmse_common","colon",2,"anchor","RCTD",0.14629,0.00043,118,0.13837,0.15404
+"rmse_common","lymphoid",2,"anchor","RCTD",0.1661,0.00027,118,0.16143,0.17147
+"rmse_common","brain",10,"anchor","RCTD",0.07325,8e-05,118,0.07137,0.07488
+"rmse_common","colon",10,"anchor","RCTD",0.09909,0.00029,118,0.09215,0.10505
+"rmse_common","lymphoid",10,"anchor","RCTD",0.11515,0.00019,118,0.11074,0.11891
+"rmse_common","brain",2,"Cminus","RCTD",0.17867,0.00026,118,0.17279,0.18364
+"rmse_common","colon",2,"Cminus","RCTD",0.24101,0.00053,118,0.22962,0.25245
+"rmse_common","lymphoid",2,"Cminus","RCTD",0.19529,0.00028,118,0.19019,0.20099
+"rmse_common","brain",10,"Cminus","RCTD",0.11258,0.00013,118,0.10931,0.11525
+"rmse_common","colon",10,"Cminus","RCTD",0.20216,0.00036,118,0.19421,0.20901
+"rmse_common","lymphoid",10,"Cminus","RCTD",0.14902,0.00017,118,0.14543,0.15225
+"rmse_common","brain",2,"E","RCTD",0.06192,0.00021,118,0.05744,0.06584
+"rmse_common","colon",2,"E","RCTD",0.07587,0.00028,118,0.07079,0.08205
+"rmse_common","lymphoid",2,"E","RCTD",0.15587,0.00029,118,0.14984,0.1627
+"rmse_common","brain",10,"E","RCTD",0.06532,8e-05,118,0.06374,0.06682
+"rmse_common","colon",10,"E","RCTD",0.08109,0.00022,118,0.07673,0.08565
+"rmse_common","lymphoid",10,"E","RCTD",0.09968,2e-04,118,0.09561,0.10338
+"rmse_common","brain",2,"Eprime","RCTD",0.06377,0.00022,118,0.05911,0.06759
+"rmse_common","colon",2,"Eprime","RCTD",0.09668,0.00034,118,0.09126,0.10417
+"rmse_common","lymphoid",2,"Eprime","RCTD",0.16737,0.00026,118,0.16301,0.17252
+"rmse_common","brain",10,"Eprime","RCTD",0.0653,9e-05,118,0.06352,0.06713
+"rmse_common","colon",10,"Eprime","RCTD",0.08439,0.00023,118,0.07958,0.08875
+"rmse_common","lymphoid",10,"Eprime","RCTD",0.11096,0.00019,118,0.10705,0.11472
+"rmse_common","brain",2,"O","RCTD",0.06447,0.00019,118,0.06064,0.06823
+"rmse_common","colon",2,"O","RCTD",0.09984,0.00029,118,0.09415,0.10592
+"rmse_common","lymphoid",2,"O","RCTD",0.16503,0.00027,118,0.15972,0.17128
+"rmse_common","brain",10,"O","RCTD",0.06704,9e-05,118,0.06494,0.06867
+"rmse_common","colon",10,"O","RCTD",0.08606,0.00022,118,0.08161,0.09029
+"rmse_common","lymphoid",10,"O","RCTD",0.11352,0.00018,118,0.10981,0.11721
+"rmse_common","brain",2,"P","RCTD",0.09215,0.00055,118,0.0813,0.10382
+"rmse_common","colon",2,"P","RCTD",0.15956,0.00167,118,0.12667,0.19265
+"rmse_common","lymphoid",2,"P","RCTD",0.18683,0.00135,118,0.1566,0.2108
+"rmse_common","brain",10,"P","RCTD",0.07063,0.00015,118,0.06804,0.07394
+"rmse_common","colon",10,"P","RCTD",0.10822,0.00096,118,0.08922,0.13006
+"rmse_common","lymphoid",10,"P","RCTD",0.14589,0.00059,118,0.13428,0.15845
+"rmse_common","brain",2,"anchor","spatialDWLS",0.13431,0.00214,118,0.1103,0.17427
+"rmse_common","colon",2,"anchor","spatialDWLS",0.19549,0.00309,118,0.13074,0.25948
+"rmse_common","lymphoid",2,"anchor","spatialDWLS",0.22117,0.00053,118,0.21051,0.2303
+"rmse_common","brain",10,"anchor","spatialDWLS",0.11359,0.00043,118,0.10558,0.12135
+"rmse_common","colon",10,"anchor","spatialDWLS",0.12231,0.00106,118,0.10518,0.15226
+"rmse_common","lymphoid",10,"anchor","spatialDWLS",0.15789,0.00042,118,0.15114,0.16851
+"rmse_common","brain",2,"Cminus","spatialDWLS",0.24353,0.00034,118,0.2377,0.2485
+"rmse_common","colon",2,"Cminus","spatialDWLS",0.30327,0.0012,118,0.27096,0.32038
+"rmse_common","lymphoid",2,"Cminus","spatialDWLS",0.23475,0.00028,118,0.22724,0.23892
+"rmse_common","brain",10,"Cminus","spatialDWLS",0.16103,0.00042,118,0.15156,0.17056
+"rmse_common","colon",10,"Cminus","spatialDWLS",0.24823,0.00163,118,0.20216,0.27717
+"rmse_common","lymphoid",10,"Cminus","spatialDWLS",0.18451,0.00055,118,0.17055,0.19521
+"rmse_common","brain",2,"E","spatialDWLS",0.13964,0.00232,118,0.10755,0.17204
+"rmse_common","colon",2,"E","spatialDWLS",0.21903,0.00368,118,0.14445,0.25908
+"rmse_common","lymphoid",2,"E","spatialDWLS",0.22059,0.00065,118,0.20548,0.2312
+"rmse_common","brain",10,"E","spatialDWLS",0.10542,0.00063,118,0.09404,0.11855
+"rmse_common","colon",10,"E","spatialDWLS",0.11447,0.00086,118,0.0963,0.13126
+"rmse_common","lymphoid",10,"E","spatialDWLS",0.15312,0.00038,118,0.14504,0.16167
+"rmse_common","brain",2,"Eprime","spatialDWLS",0.14217,0.00223,118,0.10817,0.17193
+"rmse_common","colon",2,"Eprime","spatialDWLS",0.20615,0.0041,118,0.11695,0.26299
+"rmse_common","lymphoid",2,"Eprime","spatialDWLS",0.22308,0.00056,118,0.20976,0.23312
+"rmse_common","brain",10,"Eprime","spatialDWLS",0.10703,0.00059,118,0.09599,0.11852
+"rmse_common","colon",10,"Eprime","spatialDWLS",0.11635,0.00087,118,0.09896,0.13527
+"rmse_common","lymphoid",10,"Eprime","spatialDWLS",0.15976,0.00045,118,0.153,0.17491
+"rmse_common","brain",2,"O","spatialDWLS",0.13924,0.00227,118,0.10991,0.17522
+"rmse_common","colon",2,"O","spatialDWLS",0.21377,0.00425,118,0.11155,0.25823
+"rmse_common","lymphoid",2,"O","spatialDWLS",0.22209,0.00053,118,0.21184,0.23121
+"rmse_common","brain",10,"O","spatialDWLS",0.11116,0.00056,118,0.09997,0.12307
+"rmse_common","colon",10,"O","spatialDWLS",0.12006,0.00098,118,0.10391,0.14839
+"rmse_common","lymphoid",10,"O","spatialDWLS",0.15724,0.00047,118,0.14984,0.16951
+"rmse_common","brain",2,"P","spatialDWLS",0.14973,0.00258,118,0.11279,0.19308
+"rmse_common","colon",2,"P","spatialDWLS",0.27255,0.00169,115,0.23339,0.2952
+"rmse_common","lymphoid",2,"P","spatialDWLS",0.23226,0.00059,90,0.21866,0.24015
+"rmse_common","brain",10,"P","spatialDWLS",0.10686,0.00047,117,0.09808,0.11697
+"rmse_common","colon",10,"P","spatialDWLS",0.14383,0.00139,114,0.11903,0.17039
+"rmse_common","lymphoid",10,"P","spatialDWLS",0.18765,0.00061,96,0.17744,0.19852
+"rmse_rel","brain",2,"anchor","MuSiC",1.20265,0.0013,118,1.17509,1.22732
+"rmse_rel","colon",2,"anchor","MuSiC",1.33872,0.00233,118,1.28999,1.3905
+"rmse_rel","lymphoid",2,"anchor","MuSiC",1.40405,0.00104,118,1.38241,1.42467
+"rmse_rel","brain",10,"anchor","MuSiC",1.75635,0.00204,118,1.71398,1.79562
+"rmse_rel","colon",10,"anchor","MuSiC",1.45646,0.00323,118,1.39732,1.52711
+"rmse_rel","lymphoid",10,"anchor","MuSiC",1.43714,0.00154,118,1.40541,1.46729
+"rmse_rel","brain",2,"Cminus","MuSiC",1.37878,0.00499,118,1.33662,1.42852
+"rmse_rel","colon",2,"Cminus","MuSiC",1.52743,0.00787,118,1.31833,1.60777
+"rmse_rel","lymphoid",2,"Cminus","MuSiC",1.40735,0.01504,118,1,1.51641
+"rmse_rel","brain",10,"Cminus","MuSiC",2.11566,0.0052,118,2.01157,2.24229
+"rmse_rel","colon",10,"Cminus","MuSiC",1.67553,0.00417,118,1.58964,1.75524
+"rmse_rel","lymphoid",10,"Cminus","MuSiC",1.69168,0.0032,118,1.63171,1.76344
+"rmse_rel","brain",2,"E","MuSiC",1.16946,0.00138,118,1.14394,1.20145
+"rmse_rel","colon",2,"E","MuSiC",1.05758,0.00206,118,1.01248,1.10026
+"rmse_rel","lymphoid",2,"E","MuSiC",1.40303,0.0011,118,1.38344,1.42467
+"rmse_rel","brain",10,"E","MuSiC",1.69444,0.00202,118,1.65411,1.73512
+"rmse_rel","colon",10,"E","MuSiC",0.93299,0.0019,118,0.89845,0.97839
+"rmse_rel","lymphoid",10,"E","MuSiC",1.39745,0.00149,118,1.3602,1.4208
+"rmse_rel","brain",2,"Eprime","MuSiC",1.19107,0.00135,118,1.16731,1.22218
+"rmse_rel","colon",2,"Eprime","MuSiC",1.20427,0.00216,118,1.16073,1.25781
+"rmse_rel","lymphoid",2,"Eprime","MuSiC",1.41329,0.00102,118,1.39517,1.43374
+"rmse_rel","brain",10,"Eprime","MuSiC",1.74831,0.00199,118,1.7124,1.78531
+"rmse_rel","colon",10,"Eprime","MuSiC",1.35763,0.00266,118,1.30504,1.41832
+"rmse_rel","lymphoid",10,"Eprime","MuSiC",1.51681,0.00123,118,1.49246,1.54117
+"rmse_rel","brain",2,"O","MuSiC",1.19247,0.00131,118,1.16774,1.21667
+"rmse_rel","colon",2,"O","MuSiC",1.26868,0.00213,118,1.2208,1.31628
+"rmse_rel","lymphoid",2,"O","MuSiC",1.40671,0.00108,118,1.38388,1.43078
+"rmse_rel","brain",10,"O","MuSiC",1.73477,0.00199,118,1.69152,1.77773
+"rmse_rel","colon",10,"O","MuSiC",1.45337,0.00306,118,1.39482,1.52692
+"rmse_rel","lymphoid",10,"O","MuSiC",1.43878,0.00144,118,1.40854,1.46317
+"rmse_rel","brain",2,"P","MuSiC",1.03052,0.0048,118,0.94101,1.13685
+"rmse_rel","colon",2,"P","MuSiC",1.40201,0.01006,118,1.17794,1.56017
+"rmse_rel","lymphoid",2,"P","MuSiC",1.53194,0.00714,118,1.40791,1.63674
+"rmse_rel","brain",10,"P","MuSiC",1.45773,0.00918,118,1.29703,1.66631
+"rmse_rel","colon",10,"P","MuSiC",1.37567,0.01482,118,1.06481,1.58181
+"rmse_rel","lymphoid",10,"P","MuSiC",1.6075,0.00815,118,1.42064,1.74561
+"rmse_rel","brain",2,"anchor","NNLS",0.88027,0.00152,118,0.84666,0.90906
+"rmse_rel","colon",2,"anchor","NNLS",1.30522,0.00244,118,1.25367,1.35966
+"rmse_rel","lymphoid",2,"anchor","NNLS",1.24274,0.00179,118,1.20684,1.28196
+"rmse_rel","brain",10,"anchor","NNLS",1.35546,0.00221,118,1.3125,1.40596
+"rmse_rel","colon",10,"anchor","NNLS",1.40349,0.00296,118,1.34411,1.46477
+"rmse_rel","lymphoid",10,"anchor","NNLS",1.30508,0.00193,118,1.26574,1.34199
+"rmse_rel","brain",2,"Cminus","NNLS",1.55024,0.00356,118,1.4744,1.60953
+"rmse_rel","colon",2,"Cminus","NNLS",1.60818,0.00666,118,1.42379,1.69589
+"rmse_rel","lymphoid",2,"Cminus","NNLS",1.53624,0.00203,118,1.49508,1.58411
+"rmse_rel","brain",10,"Cminus","NNLS",2.50038,0.00989,118,2.25085,2.68398
+"rmse_rel","colon",10,"Cminus","NNLS",1.79764,0.01213,118,1.43892,1.99847
+"rmse_rel","lymphoid",10,"Cminus","NNLS",1.76031,0.00419,118,1.68429,1.86348
+"rmse_rel","brain",2,"E","NNLS",0.74779,0.00197,118,0.70739,0.78669
+"rmse_rel","colon",2,"E","NNLS",0.97054,0.00199,118,0.93182,1.01117
+"rmse_rel","lymphoid",2,"E","NNLS",1.19454,0.00169,118,1.16034,1.22932
+"rmse_rel","brain",10,"E","NNLS",0.97485,0.00196,118,0.92993,1.00917
+"rmse_rel","colon",10,"E","NNLS",0.86756,0.00206,118,0.82587,0.90972
+"rmse_rel","lymphoid",10,"E","NNLS",1.13112,0.00211,118,1.08663,1.17684
+"rmse_rel","brain",2,"Eprime","NNLS",0.83839,0.00158,118,0.80788,0.87282
+"rmse_rel","colon",2,"Eprime","NNLS",1.16927,0.00192,118,1.12566,1.20471
+"rmse_rel","lymphoid",2,"Eprime","NNLS",1.31094,0.00132,118,1.28312,1.33831
+"rmse_rel","brain",10,"Eprime","NNLS",1.26171,0.00221,118,1.21315,1.30681
+"rmse_rel","colon",10,"Eprime","NNLS",1.22564,0.00215,118,1.18161,1.27921
+"rmse_rel","lymphoid",10,"Eprime","NNLS",1.38996,0.00147,118,1.35848,1.4132
+"rmse_rel","brain",2,"O","NNLS",0.879,0.00158,118,0.84481,0.915
+"rmse_rel","colon",2,"O","NNLS",1.27255,0.00232,118,1.22186,1.32347
+"rmse_rel","lymphoid",2,"O","NNLS",1.23255,0.00168,118,1.19818,1.26414
+"rmse_rel","brain",10,"O","NNLS",1.3219,0.00249,118,1.27148,1.37502
+"rmse_rel","colon",10,"O","NNLS",1.39074,0.00267,118,1.3433,1.44717
+"rmse_rel","lymphoid",10,"O","NNLS",1.28872,0.00194,118,1.24498,1.33057
+"rmse_rel","brain",2,"P","NNLS",0.88401,0.00422,118,0.79153,0.97088
+"rmse_rel","colon",2,"P","NNLS",1.44213,0.01301,118,1.15597,1.65154
+"rmse_rel","lymphoid",2,"P","NNLS",1.48831,0.00691,118,1.30473,1.59399
+"rmse_rel","brain",10,"P","NNLS",1.11247,0.00679,118,0.97886,1.24559
+"rmse_rel","colon",10,"P","NNLS",1.57234,0.01777,118,1.15992,1.83138
+"rmse_rel","lymphoid",10,"P","NNLS",1.64632,0.0102,118,1.41412,1.80335
+"rmse_rel","brain",2,"anchor","null baseline",1,0,118,1,1
+"rmse_rel","colon",2,"anchor","null baseline",1,0,118,1,1
+"rmse_rel","lymphoid",2,"anchor","null baseline",1,0,118,1,1
+"rmse_rel","brain",10,"anchor","null baseline",1,0,118,1,1
+"rmse_rel","colon",10,"anchor","null baseline",1,0,118,1,1
+"rmse_rel","lymphoid",10,"anchor","null baseline",1,0,118,1,1
+"rmse_rel","brain",2,"Cminus","null baseline",1,0,118,1,1
+"rmse_rel","colon",2,"Cminus","null baseline",1,0,118,1,1
+"rmse_rel","lymphoid",2,"Cminus","null baseline",1,0,118,1,1
+"rmse_rel","brain",10,"Cminus","null baseline",1,0,118,1,1
+"rmse_rel","colon",10,"Cminus","null baseline",1,0,118,1,1
+"rmse_rel","lymphoid",10,"Cminus","null baseline",1,0,118,1,1
+"rmse_rel","brain",2,"E","null baseline",1,0,118,1,1
+"rmse_rel","colon",2,"E","null baseline",1,0,118,1,1
+"rmse_rel","lymphoid",2,"E","null baseline",1,0,118,1,1
+"rmse_rel","brain",10,"E","null baseline",1,0,118,1,1
+"rmse_rel","colon",10,"E","null baseline",1,0,118,1,1
+"rmse_rel","lymphoid",10,"E","null baseline",1,0,118,1,1
+"rmse_rel","brain",2,"Eprime","null baseline",1,0,118,1,1
+"rmse_rel","colon",2,"Eprime","null baseline",1,0,118,1,1
+"rmse_rel","lymphoid",2,"Eprime","null baseline",1,0,118,1,1
+"rmse_rel","brain",10,"Eprime","null baseline",1,0,118,1,1
+"rmse_rel","colon",10,"Eprime","null baseline",1,0,118,1,1
+"rmse_rel","lymphoid",10,"Eprime","null baseline",1,0,118,1,1
+"rmse_rel","brain",2,"O","null baseline",1,0,118,1,1
+"rmse_rel","colon",2,"O","null baseline",1,0,118,1,1
+"rmse_rel","lymphoid",2,"O","null baseline",1,0,118,1,1
+"rmse_rel","brain",10,"O","null baseline",1,0,118,1,1
+"rmse_rel","colon",10,"O","null baseline",1,0,118,1,1
+"rmse_rel","lymphoid",10,"O","null baseline",1,0,118,1,1
+"rmse_rel","brain",2,"P","null baseline",1,0,118,1,1
+"rmse_rel","colon",2,"P","null baseline",1,0,118,1,1
+"rmse_rel","lymphoid",2,"P","null baseline",1,0,118,1,1
+"rmse_rel","brain",10,"P","null baseline",1,0,118,1,1
+"rmse_rel","colon",10,"P","null baseline",1,0,118,1,1
+"rmse_rel","lymphoid",10,"P","null baseline",1,0,118,1,1
+"rmse_rel","brain",2,"anchor","RCTD",0.51444,0.00134,118,0.48889,0.54699
+"rmse_rel","colon",2,"anchor","RCTD",0.82984,0.00259,118,0.78145,0.88019
+"rmse_rel","lymphoid",2,"anchor","RCTD",1.21346,0.00188,118,1.17838,1.25378
+"rmse_rel","brain",10,"anchor","RCTD",1.12455,0.00212,118,1.08328,1.16968
+"rmse_rel","colon",10,"anchor","RCTD",0.68155,0.00246,118,0.63205,0.73674
+"rmse_rel","lymphoid",10,"anchor","RCTD",1.10084,0.00209,118,1.05478,1.13806
+"rmse_rel","brain",2,"Cminus","RCTD",1.3125,0.0018,118,1.27366,1.34514
+"rmse_rel","colon",2,"Cminus","RCTD",1.36505,0.00306,118,1.30308,1.43186
+"rmse_rel","lymphoid",2,"Cminus","RCTD",1.41221,0.00184,118,1.36823,1.44618
+"rmse_rel","brain",10,"Cminus","RCTD",1.72823,0.00276,118,1.6777,1.79505
+"rmse_rel","colon",10,"Cminus","RCTD",1.39024,0.00312,118,1.33012,1.46051
+"rmse_rel","lymphoid",10,"Cminus","RCTD",1.42447,0.00153,118,1.39369,1.45178
+"rmse_rel","brain",2,"E","RCTD",0.4702,0.00124,118,0.44225,0.49358
+"rmse_rel","colon",2,"E","RCTD",0.43762,0.00161,118,0.40728,0.47416
+"rmse_rel","lymphoid",2,"E","RCTD",1.13286,0.00208,118,1.09654,1.18196
+"rmse_rel","brain",10,"E","RCTD",1.00278,0.00183,118,0.96365,1.03722
+"rmse_rel","colon",10,"E","RCTD",0.55771,0.00182,118,0.51708,0.59166
+"rmse_rel","lymphoid",10,"E","RCTD",0.95343,0.00201,118,0.91154,0.98816
+"rmse_rel","brain",2,"Eprime","RCTD",0.48298,0.00124,118,0.45741,0.50702
+"rmse_rel","colon",2,"Eprime","RCTD",0.55519,0.0018,118,0.51688,0.59195
+"rmse_rel","lymphoid",2,"Eprime","RCTD",1.21586,0.00182,118,1.17766,1.25615
+"rmse_rel","brain",10,"Eprime","RCTD",1.00249,0.00195,118,0.96336,1.04337
+"rmse_rel","colon",10,"Eprime","RCTD",0.58035,0.00168,118,0.54165,0.61693
+"rmse_rel","lymphoid",10,"Eprime","RCTD",1.0611,0.00188,118,1.02151,1.09729
+"rmse_rel","brain",2,"O","RCTD",0.48945,0.00124,118,0.46533,0.5132
+"rmse_rel","colon",2,"O","RCTD",0.5768,0.00177,118,0.5423,0.61477
+"rmse_rel","lymphoid",2,"O","RCTD",1.20374,0.00203,118,1.16497,1.24465
+"rmse_rel","brain",10,"O","RCTD",1.02917,0.00194,118,0.9849,1.06859
+"rmse_rel","colon",10,"O","RCTD",0.59188,0.00172,118,0.55797,0.62751
+"rmse_rel","lymphoid",10,"O","RCTD",1.08516,0.0019,118,1.04505,1.12194
+"rmse_rel","brain",2,"P","RCTD",0.74545,0.00242,118,0.69349,0.78833
+"rmse_rel","colon",2,"P","RCTD",0.91216,0.00915,118,0.72938,1.08258
+"rmse_rel","lymphoid",2,"P","RCTD",1.09314,0.00556,118,1.01844,1.24076
+"rmse_rel","brain",10,"P","RCTD",1.08424,0.00252,118,1.02988,1.13827
+"rmse_rel","colon",10,"P","RCTD",0.74404,0.00645,118,0.61158,0.89762
+"rmse_rel","lymphoid",10,"P","RCTD",1.3947,0.00582,118,1.28737,1.50829
+"rmse_rel","brain",2,"anchor","spatialDWLS",0.98158,0.01238,118,0.83232,1.22014
+"rmse_rel","colon",2,"anchor","spatialDWLS",1.10085,0.01642,118,0.75711,1.44921
+"rmse_rel","lymphoid",2,"anchor","spatialDWLS",1.5055,0.00393,118,1.42074,1.58571
+"rmse_rel","brain",10,"anchor","spatialDWLS",1.74361,0.00667,118,1.61301,1.86256
+"rmse_rel","colon",10,"anchor","spatialDWLS",0.84143,0.00761,118,0.71722,1.04904
+"rmse_rel","lymphoid",10,"anchor","spatialDWLS",1.50434,0.00437,118,1.43748,1.61424
+"rmse_rel","brain",2,"Cminus","spatialDWLS",1.51095,0.00469,118,1.40001,1.59188
+"rmse_rel","colon",2,"Cminus","spatialDWLS",1.60024,0.00763,118,1.42157,1.72701
+"rmse_rel","lymphoid",2,"Cminus","spatialDWLS",1.62218,0.00296,118,1.56063,1.67703
+"rmse_rel","brain",10,"Cminus","spatialDWLS",2.47212,0.0071,118,2.31171,2.62431
+"rmse_rel","colon",10,"Cminus","spatialDWLS",1.70701,0.01137,118,1.39367,1.89606
+"rmse_rel","lymphoid",10,"Cminus","spatialDWLS",1.76279,0.00492,118,1.63251,1.85086
+"rmse_rel","brain",2,"E","spatialDWLS",1.00864,0.01338,118,0.82297,1.21212
+"rmse_rel","colon",2,"E","spatialDWLS",1.20764,0.01863,118,0.81429,1.44962
+"rmse_rel","lymphoid",2,"E","spatialDWLS",1.49804,0.00436,118,1.42066,1.5944
+"rmse_rel","brain",10,"E","spatialDWLS",1.61851,0.01021,118,1.43524,1.82947
+"rmse_rel","colon",10,"E","spatialDWLS",0.78766,0.00651,118,0.65881,0.90409
+"rmse_rel","lymphoid",10,"E","spatialDWLS",1.45897,0.00374,118,1.38145,1.53298
+"rmse_rel","brain",2,"Eprime","spatialDWLS",1.02138,0.0128,118,0.82469,1.20416
+"rmse_rel","colon",2,"Eprime","spatialDWLS",1.1447,0.02079,118,0.68265,1.4484
+"rmse_rel","lymphoid",2,"Eprime","spatialDWLS",1.51995,0.00425,118,1.43128,1.6153
+"rmse_rel","brain",10,"Eprime","spatialDWLS",1.64311,0.00928,118,1.45491,1.81902
+"rmse_rel","colon",10,"Eprime","spatialDWLS",0.8005,0.00646,118,0.67921,0.93113
+"rmse_rel","lymphoid",10,"Eprime","spatialDWLS",1.52188,0.00451,118,1.44553,1.66207
+"rmse_rel","brain",2,"O","spatialDWLS",1.0053,0.01261,118,0.83339,1.22312
+"rmse_rel","colon",2,"O","spatialDWLS",1.17675,0.02154,118,0.6479,1.4229
+"rmse_rel","lymphoid",2,"O","spatialDWLS",1.51399,0.00353,118,1.43043,1.57083
+"rmse_rel","brain",10,"O","spatialDWLS",1.70633,0.00873,118,1.52898,1.87267
+"rmse_rel","colon",10,"O","spatialDWLS",0.82593,0.00709,118,0.71506,1.03988
+"rmse_rel","lymphoid",10,"O","spatialDWLS",1.49851,0.00474,118,1.41311,1.609
+"rmse_rel","brain",2,"P","spatialDWLS",1.02458,0.00765,118,0.91395,1.1573
+"rmse_rel","colon",2,"P","spatialDWLS",1.44148,0.01103,118,1.12026,1.60192
+"rmse_rel","lymphoid",2,"P","spatialDWLS",1.51342,0.02656,118,1,1.71342
+"rmse_rel","brain",10,"P","spatialDWLS",1.63508,0.00906,118,1.47857,1.7961
+"rmse_rel","colon",10,"P","spatialDWLS",0.98945,0.00925,118,0.80388,1.17105
+"rmse_rel","lymphoid",10,"P","spatialDWLS",1.64558,0.02902,118,1,1.9145
+"fail_rate","brain",2,"anchor","MuSiC",0,0,118,0,0
+"fail_rate","colon",2,"anchor","MuSiC",0,0,118,0,0
+"fail_rate","lymphoid",2,"anchor","MuSiC",0,0,118,0,0
+"fail_rate","brain",10,"anchor","MuSiC",0,0,118,0,0
+"fail_rate","colon",10,"anchor","MuSiC",0,0,118,0,0
+"fail_rate","lymphoid",10,"anchor","MuSiC",0,0,118,0,0
+"fail_rate","brain",2,"Cminus","MuSiC",0.01695,0.01193,118,0,0
+"fail_rate","colon",2,"Cminus","MuSiC",0.01695,0.01193,118,0,0
+"fail_rate","lymphoid",2,"Cminus","MuSiC",0.13559,0.03165,118,0,1
+"fail_rate","brain",10,"Cminus","MuSiC",0,0,118,0,0
+"fail_rate","colon",10,"Cminus","MuSiC",0,0,118,0,0
+"fail_rate","lymphoid",10,"Cminus","MuSiC",0,0,118,0,0
+"fail_rate","brain",2,"E","MuSiC",0,0,118,0,0
+"fail_rate","colon",2,"E","MuSiC",0,0,118,0,0
+"fail_rate","lymphoid",2,"E","MuSiC",0,0,118,0,0
+"fail_rate","brain",10,"E","MuSiC",0,0,118,0,0
+"fail_rate","colon",10,"E","MuSiC",0,0,118,0,0
+"fail_rate","lymphoid",10,"E","MuSiC",0,0,118,0,0
+"fail_rate","brain",2,"Eprime","MuSiC",0,0,118,0,0
+"fail_rate","colon",2,"Eprime","MuSiC",0,0,118,0,0
+"fail_rate","lymphoid",2,"Eprime","MuSiC",0,0,118,0,0
+"fail_rate","brain",10,"Eprime","MuSiC",0,0,118,0,0
+"fail_rate","colon",10,"Eprime","MuSiC",0,0,118,0,0
+"fail_rate","lymphoid",10,"Eprime","MuSiC",0,0,118,0,0
+"fail_rate","brain",2,"O","MuSiC",0,0,118,0,0
+"fail_rate","colon",2,"O","MuSiC",0,0,118,0,0
+"fail_rate","lymphoid",2,"O","MuSiC",0,0,118,0,0
+"fail_rate","brain",10,"O","MuSiC",0,0,118,0,0
+"fail_rate","colon",10,"O","MuSiC",0,0,118,0,0
+"fail_rate","lymphoid",10,"O","MuSiC",0,0,118,0,0
+"fail_rate","brain",2,"P","MuSiC",0,0,118,0,0
+"fail_rate","colon",2,"P","MuSiC",0,0,118,0,0
+"fail_rate","lymphoid",2,"P","MuSiC",0.00847,0.00847,118,0,0
+"fail_rate","brain",10,"P","MuSiC",0,0,118,0,0
+"fail_rate","colon",10,"P","MuSiC",0,0,118,0,0
+"fail_rate","lymphoid",10,"P","MuSiC",0,0,118,0,0
+"fail_rate","brain",2,"anchor","NNLS",0,0,118,0,0
+"fail_rate","colon",2,"anchor","NNLS",0,0,118,0,0
+"fail_rate","lymphoid",2,"anchor","NNLS",0,0,118,0,0
+"fail_rate","brain",10,"anchor","NNLS",0,0,118,0,0
+"fail_rate","colon",10,"anchor","NNLS",0,0,118,0,0
+"fail_rate","lymphoid",10,"anchor","NNLS",0,0,118,0,0
+"fail_rate","brain",2,"Cminus","NNLS",0,0,118,0,0
+"fail_rate","colon",2,"Cminus","NNLS",0,0,118,0,0
+"fail_rate","lymphoid",2,"Cminus","NNLS",0,0,118,0,0
+"fail_rate","brain",10,"Cminus","NNLS",0,0,118,0,0
+"fail_rate","colon",10,"Cminus","NNLS",0,0,118,0,0
+"fail_rate","lymphoid",10,"Cminus","NNLS",0,0,118,0,0
+"fail_rate","brain",2,"E","NNLS",0,0,118,0,0
+"fail_rate","colon",2,"E","NNLS",0,0,118,0,0
+"fail_rate","lymphoid",2,"E","NNLS",0,0,118,0,0
+"fail_rate","brain",10,"E","NNLS",0,0,118,0,0
+"fail_rate","colon",10,"E","NNLS",0,0,118,0,0
+"fail_rate","lymphoid",10,"E","NNLS",0,0,118,0,0
+"fail_rate","brain",2,"Eprime","NNLS",0,0,118,0,0
+"fail_rate","colon",2,"Eprime","NNLS",0,0,118,0,0
+"fail_rate","lymphoid",2,"Eprime","NNLS",0,0,118,0,0
+"fail_rate","brain",10,"Eprime","NNLS",0,0,118,0,0
+"fail_rate","colon",10,"Eprime","NNLS",0,0,118,0,0
+"fail_rate","lymphoid",10,"Eprime","NNLS",0,0,118,0,0
+"fail_rate","brain",2,"O","NNLS",0,0,118,0,0
+"fail_rate","colon",2,"O","NNLS",0,0,118,0,0
+"fail_rate","lymphoid",2,"O","NNLS",0,0,118,0,0
+"fail_rate","brain",10,"O","NNLS",0,0,118,0,0
+"fail_rate","colon",10,"O","NNLS",0,0,118,0,0
+"fail_rate","lymphoid",10,"O","NNLS",0,0,118,0,0
+"fail_rate","brain",2,"P","NNLS",0,0,118,0,0
+"fail_rate","colon",2,"P","NNLS",0,0,118,0,0
+"fail_rate","lymphoid",2,"P","NNLS",0,0,118,0,0
+"fail_rate","brain",10,"P","NNLS",0,0,118,0,0
+"fail_rate","colon",10,"P","NNLS",0,0,118,0,0
+"fail_rate","lymphoid",10,"P","NNLS",0,0,118,0,0
+"fail_rate","brain",2,"anchor","null baseline",0,0,118,0,0
+"fail_rate","colon",2,"anchor","null baseline",0,0,118,0,0
+"fail_rate","lymphoid",2,"anchor","null baseline",0,0,118,0,0
+"fail_rate","brain",10,"anchor","null baseline",0,0,118,0,0
+"fail_rate","colon",10,"anchor","null baseline",0,0,118,0,0
+"fail_rate","lymphoid",10,"anchor","null baseline",0,0,118,0,0
+"fail_rate","brain",2,"Cminus","null baseline",0,0,118,0,0
+"fail_rate","colon",2,"Cminus","null baseline",0,0,118,0,0
+"fail_rate","lymphoid",2,"Cminus","null baseline",0,0,118,0,0
+"fail_rate","brain",10,"Cminus","null baseline",0,0,118,0,0
+"fail_rate","colon",10,"Cminus","null baseline",0,0,118,0,0
+"fail_rate","lymphoid",10,"Cminus","null baseline",0,0,118,0,0
+"fail_rate","brain",2,"E","null baseline",0,0,118,0,0
+"fail_rate","colon",2,"E","null baseline",0,0,118,0,0
+"fail_rate","lymphoid",2,"E","null baseline",0,0,118,0,0
+"fail_rate","brain",10,"E","null baseline",0,0,118,0,0
+"fail_rate","colon",10,"E","null baseline",0,0,118,0,0
+"fail_rate","lymphoid",10,"E","null baseline",0,0,118,0,0
+"fail_rate","brain",2,"Eprime","null baseline",0,0,118,0,0
+"fail_rate","colon",2,"Eprime","null baseline",0,0,118,0,0
+"fail_rate","lymphoid",2,"Eprime","null baseline",0,0,118,0,0
+"fail_rate","brain",10,"Eprime","null baseline",0,0,118,0,0
+"fail_rate","colon",10,"Eprime","null baseline",0,0,118,0,0
+"fail_rate","lymphoid",10,"Eprime","null baseline",0,0,118,0,0
+"fail_rate","brain",2,"O","null baseline",0,0,118,0,0
+"fail_rate","colon",2,"O","null baseline",0,0,118,0,0
+"fail_rate","lymphoid",2,"O","null baseline",0,0,118,0,0
+"fail_rate","brain",10,"O","null baseline",0,0,118,0,0
+"fail_rate","colon",10,"O","null baseline",0,0,118,0,0
+"fail_rate","lymphoid",10,"O","null baseline",0,0,118,0,0
+"fail_rate","brain",2,"P","null baseline",0,0,118,0,0
+"fail_rate","colon",2,"P","null baseline",0,0,118,0,0
+"fail_rate","lymphoid",2,"P","null baseline",0,0,118,0,0
+"fail_rate","brain",10,"P","null baseline",0,0,118,0,0
+"fail_rate","colon",10,"P","null baseline",0,0,118,0,0
+"fail_rate","lymphoid",10,"P","null baseline",0,0,118,0,0
+"fail_rate","brain",2,"anchor","RCTD",0,0,118,0,0
+"fail_rate","colon",2,"anchor","RCTD",0,0,118,0,0
+"fail_rate","lymphoid",2,"anchor","RCTD",0,0,118,0,0
+"fail_rate","brain",10,"anchor","RCTD",0,0,118,0,0
+"fail_rate","colon",10,"anchor","RCTD",0,0,118,0,0
+"fail_rate","lymphoid",10,"anchor","RCTD",0,0,118,0,0
+"fail_rate","brain",2,"Cminus","RCTD",0.00088,0.00013,118,0,0.004
+"fail_rate","colon",2,"Cminus","RCTD",0.00125,0.00021,118,0,0.00615
+"fail_rate","lymphoid",2,"Cminus","RCTD",0.03647,0.00161,118,0.0117,0.07415
+"fail_rate","brain",10,"Cminus","RCTD",0,0,118,0,0
+"fail_rate","colon",10,"Cminus","RCTD",0,0,118,0,0
+"fail_rate","lymphoid",10,"Cminus","RCTD",0,0,118,0,0
+"fail_rate","brain",2,"E","RCTD",0,0,118,0,0
+"fail_rate","colon",2,"E","RCTD",0,0,118,0,0
+"fail_rate","lymphoid",2,"E","RCTD",0,0,118,0,0
+"fail_rate","brain",10,"E","RCTD",0,0,118,0,0
+"fail_rate","colon",10,"E","RCTD",0,0,118,0,0
+"fail_rate","lymphoid",10,"E","RCTD",0,0,118,0,0
+"fail_rate","brain",2,"Eprime","RCTD",0,0,118,0,0
+"fail_rate","colon",2,"Eprime","RCTD",0,0,118,0,0
+"fail_rate","lymphoid",2,"Eprime","RCTD",0,0,118,0,0
+"fail_rate","brain",10,"Eprime","RCTD",0,0,118,0,0
+"fail_rate","colon",10,"Eprime","RCTD",0,0,118,0,0
+"fail_rate","lymphoid",10,"Eprime","RCTD",0,0,118,0,0
+"fail_rate","brain",2,"O","RCTD",0,0,118,0,0
+"fail_rate","colon",2,"O","RCTD",0,0,118,0,0
+"fail_rate","lymphoid",2,"O","RCTD",0,0,118,0,0
+"fail_rate","brain",10,"O","RCTD",0,0,118,0,0
+"fail_rate","colon",10,"O","RCTD",0,0,118,0,0
+"fail_rate","lymphoid",10,"O","RCTD",0,0,118,0,0
+"fail_rate","brain",2,"P","RCTD",0,0,118,0,0
+"fail_rate","colon",2,"P","RCTD",0.00175,0.00036,118,0,0.0103
+"fail_rate","lymphoid",2,"P","RCTD",0.75292,0.01501,118,0.3368,0.95015
+"fail_rate","brain",10,"P","RCTD",0,0,118,0,0
+"fail_rate","colon",10,"P","RCTD",0,0,118,0,0
+"fail_rate","lymphoid",10,"P","RCTD",2e-04,8e-05,118,0,0.00215
+"fail_rate","brain",2,"anchor","spatialDWLS",0.20922,0.0044,118,0.15185,0.312
+"fail_rate","colon",2,"anchor","spatialDWLS",0.08141,0.0031,118,0.03585,0.1518
+"fail_rate","lymphoid",2,"anchor","spatialDWLS",0.21053,0.00478,118,0.1297,0.3126
+"fail_rate","brain",10,"anchor","spatialDWLS",0,0,118,0,0
+"fail_rate","colon",10,"anchor","spatialDWLS",0,0,118,0,0
+"fail_rate","lymphoid",10,"anchor","spatialDWLS",0.01014,0.00055,118,0.00185,0.022
+"fail_rate","brain",2,"Cminus","spatialDWLS",0.42186,0.00541,118,0.3211,0.5423
+"fail_rate","colon",2,"Cminus","spatialDWLS",0.19507,0.00543,118,0.0954,0.30305
+"fail_rate","lymphoid",2,"Cminus","spatialDWLS",0.15869,0.0038,118,0.09,0.2541
+"fail_rate","brain",10,"Cminus","spatialDWLS",2e-05,2e-05,118,0,0
+"fail_rate","colon",10,"Cminus","spatialDWLS",5e-05,3e-05,118,0,0.00015
+"fail_rate","lymphoid",10,"Cminus","spatialDWLS",0.00137,0.00019,118,0,0.006
+"fail_rate","brain",2,"E","spatialDWLS",0.22815,0.00517,118,0.14355,0.3229
+"fail_rate","colon",2,"E","spatialDWLS",0.11688,0.00367,118,0.04585,0.1963
+"fail_rate","lymphoid",2,"E","spatialDWLS",0.21453,0.00511,118,0.11385,0.3212
+"fail_rate","brain",10,"E","spatialDWLS",0,0,118,0,0
+"fail_rate","colon",10,"E","spatialDWLS",0,0,118,0,0
+"fail_rate","lymphoid",10,"E","spatialDWLS",0.01031,0.00058,118,0,0.02215
+"fail_rate","brain",2,"Eprime","spatialDWLS",0.24742,0.00549,118,0.16,0.3463
+"fail_rate","colon",2,"Eprime","spatialDWLS",0.10349,0.00421,118,0.0257,0.2023
+"fail_rate","lymphoid",2,"Eprime","spatialDWLS",0.20432,0.00532,118,0.10325,0.32535
+"fail_rate","brain",10,"Eprime","spatialDWLS",0,0,118,0,0
+"fail_rate","colon",10,"Eprime","spatialDWLS",3e-05,2e-05,118,0,0
+"fail_rate","lymphoid",10,"Eprime","spatialDWLS",0.01064,0.00085,118,0.00185,0.026
+"fail_rate","brain",2,"O","spatialDWLS",0.24397,0.00523,118,0.1597,0.34845
+"fail_rate","colon",2,"O","spatialDWLS",0.12254,0.00432,118,0.04555,0.22245
+"fail_rate","lymphoid",2,"O","spatialDWLS",0.20283,0.00473,118,0.11585,0.314
+"fail_rate","brain",10,"O","spatialDWLS",0,0,118,0,0
+"fail_rate","colon",10,"O","spatialDWLS",0,0,118,0,0
+"fail_rate","lymphoid",10,"O","spatialDWLS",0.00934,0.00059,118,0,0.026
+"fail_rate","brain",2,"P","spatialDWLS",0.60515,0.00541,118,0.48,0.70445
+"fail_rate","colon",2,"P","spatialDWLS",0.22475,0.01206,118,0.13985,0.3636
+"fail_rate","lymphoid",2,"P","spatialDWLS",0.29071,0.03663,118,0.024,1
+"fail_rate","brain",10,"P","spatialDWLS",0.00847,0.00847,118,0,0
+"fail_rate","colon",10,"P","spatialDWLS",0.0339,0.01673,118,0,1
+"fail_rate","lymphoid",10,"P","spatialDWLS",0.18715,0.03597,118,0,1
+"fail_rate_1e5","brain",2,"anchor","MuSiC",0,0,118,0,0
+"fail_rate_1e5","colon",2,"anchor","MuSiC",0,0,118,0,0
+"fail_rate_1e5","lymphoid",2,"anchor","MuSiC",0,0,118,0,0
+"fail_rate_1e5","brain",10,"anchor","MuSiC",0,0,118,0,0
+"fail_rate_1e5","colon",10,"anchor","MuSiC",0,0,118,0,0
+"fail_rate_1e5","lymphoid",10,"anchor","MuSiC",0,0,118,0,0
+"fail_rate_1e5","brain",2,"Cminus","MuSiC",0.01695,0.01193,118,0,0
+"fail_rate_1e5","colon",2,"Cminus","MuSiC",0.01695,0.01193,118,0,0
+"fail_rate_1e5","lymphoid",2,"Cminus","MuSiC",0.13559,0.03165,118,0,1
+"fail_rate_1e5","brain",10,"Cminus","MuSiC",0,0,118,0,0
+"fail_rate_1e5","colon",10,"Cminus","MuSiC",0,0,118,0,0
+"fail_rate_1e5","lymphoid",10,"Cminus","MuSiC",0,0,118,0,0
+"fail_rate_1e5","brain",2,"E","MuSiC",0,0,118,0,0
+"fail_rate_1e5","colon",2,"E","MuSiC",0,0,118,0,0
+"fail_rate_1e5","lymphoid",2,"E","MuSiC",0,0,118,0,0
+"fail_rate_1e5","brain",10,"E","MuSiC",0,0,118,0,0
+"fail_rate_1e5","colon",10,"E","MuSiC",0,0,118,0,0
+"fail_rate_1e5","lymphoid",10,"E","MuSiC",0,0,118,0,0
+"fail_rate_1e5","brain",2,"Eprime","MuSiC",0,0,118,0,0
+"fail_rate_1e5","colon",2,"Eprime","MuSiC",0,0,118,0,0
+"fail_rate_1e5","lymphoid",2,"Eprime","MuSiC",0,0,118,0,0
+"fail_rate_1e5","brain",10,"Eprime","MuSiC",0,0,118,0,0
+"fail_rate_1e5","colon",10,"Eprime","MuSiC",0,0,118,0,0
+"fail_rate_1e5","lymphoid",10,"Eprime","MuSiC",0,0,118,0,0
+"fail_rate_1e5","brain",2,"O","MuSiC",0,0,118,0,0
+"fail_rate_1e5","colon",2,"O","MuSiC",0,0,118,0,0
+"fail_rate_1e5","lymphoid",2,"O","MuSiC",0,0,118,0,0
+"fail_rate_1e5","brain",10,"O","MuSiC",0,0,118,0,0
+"fail_rate_1e5","colon",10,"O","MuSiC",0,0,118,0,0
+"fail_rate_1e5","lymphoid",10,"O","MuSiC",0,0,118,0,0
+"fail_rate_1e5","brain",2,"P","MuSiC",0,0,118,0,0
+"fail_rate_1e5","colon",2,"P","MuSiC",0,0,118,0,0
+"fail_rate_1e5","lymphoid",2,"P","MuSiC",0.00847,0.00847,118,0,0
+"fail_rate_1e5","brain",10,"P","MuSiC",0,0,118,0,0
+"fail_rate_1e5","colon",10,"P","MuSiC",0,0,118,0,0
+"fail_rate_1e5","lymphoid",10,"P","MuSiC",0,0,118,0,0
+"fail_rate_1e5","brain",2,"anchor","NNLS",0,0,118,0,0
+"fail_rate_1e5","colon",2,"anchor","NNLS",0,0,118,0,0
+"fail_rate_1e5","lymphoid",2,"anchor","NNLS",0,0,118,0,0
+"fail_rate_1e5","brain",10,"anchor","NNLS",0,0,118,0,0
+"fail_rate_1e5","colon",10,"anchor","NNLS",0,0,118,0,0
+"fail_rate_1e5","lymphoid",10,"anchor","NNLS",0,0,118,0,0
+"fail_rate_1e5","brain",2,"Cminus","NNLS",0,0,118,0,0
+"fail_rate_1e5","colon",2,"Cminus","NNLS",0,0,118,0,0
+"fail_rate_1e5","lymphoid",2,"Cminus","NNLS",0,0,118,0,0
+"fail_rate_1e5","brain",10,"Cminus","NNLS",0,0,118,0,0
+"fail_rate_1e5","colon",10,"Cminus","NNLS",0,0,118,0,0
+"fail_rate_1e5","lymphoid",10,"Cminus","NNLS",0,0,118,0,0
+"fail_rate_1e5","brain",2,"E","NNLS",0,0,118,0,0
+"fail_rate_1e5","colon",2,"E","NNLS",0,0,118,0,0
+"fail_rate_1e5","lymphoid",2,"E","NNLS",0,0,118,0,0
+"fail_rate_1e5","brain",10,"E","NNLS",0,0,118,0,0
+"fail_rate_1e5","colon",10,"E","NNLS",0,0,118,0,0
+"fail_rate_1e5","lymphoid",10,"E","NNLS",0,0,118,0,0
+"fail_rate_1e5","brain",2,"Eprime","NNLS",0,0,118,0,0
+"fail_rate_1e5","colon",2,"Eprime","NNLS",0,0,118,0,0
+"fail_rate_1e5","lymphoid",2,"Eprime","NNLS",0,0,118,0,0
+"fail_rate_1e5","brain",10,"Eprime","NNLS",0,0,118,0,0
+"fail_rate_1e5","colon",10,"Eprime","NNLS",0,0,118,0,0
+"fail_rate_1e5","lymphoid",10,"Eprime","NNLS",0,0,118,0,0
+"fail_rate_1e5","brain",2,"O","NNLS",0,0,118,0,0
+"fail_rate_1e5","colon",2,"O","NNLS",0,0,118,0,0
+"fail_rate_1e5","lymphoid",2,"O","NNLS",0,0,118,0,0
+"fail_rate_1e5","brain",10,"O","NNLS",0,0,118,0,0
+"fail_rate_1e5","colon",10,"O","NNLS",0,0,118,0,0
+"fail_rate_1e5","lymphoid",10,"O","NNLS",0,0,118,0,0
+"fail_rate_1e5","brain",2,"P","NNLS",0,0,118,0,0
+"fail_rate_1e5","colon",2,"P","NNLS",0,0,118,0,0
+"fail_rate_1e5","lymphoid",2,"P","NNLS",0,0,118,0,0
+"fail_rate_1e5","brain",10,"P","NNLS",0,0,118,0,0
+"fail_rate_1e5","colon",10,"P","NNLS",0,0,118,0,0
+"fail_rate_1e5","lymphoid",10,"P","NNLS",0,0,118,0,0
+"fail_rate_1e5","brain",2,"anchor","null baseline",0,0,118,0,0
+"fail_rate_1e5","colon",2,"anchor","null baseline",0,0,118,0,0
+"fail_rate_1e5","lymphoid",2,"anchor","null baseline",0,0,118,0,0
+"fail_rate_1e5","brain",10,"anchor","null baseline",0,0,118,0,0
+"fail_rate_1e5","colon",10,"anchor","null baseline",0,0,118,0,0
+"fail_rate_1e5","lymphoid",10,"anchor","null baseline",0,0,118,0,0
+"fail_rate_1e5","brain",2,"Cminus","null baseline",0,0,118,0,0
+"fail_rate_1e5","colon",2,"Cminus","null baseline",0,0,118,0,0
+"fail_rate_1e5","lymphoid",2,"Cminus","null baseline",0,0,118,0,0
+"fail_rate_1e5","brain",10,"Cminus","null baseline",0,0,118,0,0
+"fail_rate_1e5","colon",10,"Cminus","null baseline",0,0,118,0,0
+"fail_rate_1e5","lymphoid",10,"Cminus","null baseline",0,0,118,0,0
+"fail_rate_1e5","brain",2,"E","null baseline",0,0,118,0,0
+"fail_rate_1e5","colon",2,"E","null baseline",0,0,118,0,0
+"fail_rate_1e5","lymphoid",2,"E","null baseline",0,0,118,0,0
+"fail_rate_1e5","brain",10,"E","null baseline",0,0,118,0,0
+"fail_rate_1e5","colon",10,"E","null baseline",0,0,118,0,0
+"fail_rate_1e5","lymphoid",10,"E","null baseline",0,0,118,0,0
+"fail_rate_1e5","brain",2,"Eprime","null baseline",0,0,118,0,0
+"fail_rate_1e5","colon",2,"Eprime","null baseline",0,0,118,0,0
+"fail_rate_1e5","lymphoid",2,"Eprime","null baseline",0,0,118,0,0
+"fail_rate_1e5","brain",10,"Eprime","null baseline",0,0,118,0,0
+"fail_rate_1e5","colon",10,"Eprime","null baseline",0,0,118,0,0
+"fail_rate_1e5","lymphoid",10,"Eprime","null baseline",0,0,118,0,0
+"fail_rate_1e5","brain",2,"O","null baseline",0,0,118,0,0
+"fail_rate_1e5","colon",2,"O","null baseline",0,0,118,0,0
+"fail_rate_1e5","lymphoid",2,"O","null baseline",0,0,118,0,0
+"fail_rate_1e5","brain",10,"O","null baseline",0,0,118,0,0
+"fail_rate_1e5","colon",10,"O","null baseline",0,0,118,0,0
+"fail_rate_1e5","lymphoid",10,"O","null baseline",0,0,118,0,0
+"fail_rate_1e5","brain",2,"P","null baseline",0,0,118,0,0
+"fail_rate_1e5","colon",2,"P","null baseline",0,0,118,0,0
+"fail_rate_1e5","lymphoid",2,"P","null baseline",0,0,118,0,0
+"fail_rate_1e5","brain",10,"P","null baseline",0,0,118,0,0
+"fail_rate_1e5","colon",10,"P","null baseline",0,0,118,0,0
+"fail_rate_1e5","lymphoid",10,"P","null baseline",0,0,118,0,0
+"fail_rate_1e5","brain",2,"anchor","RCTD",0,0,118,0,0
+"fail_rate_1e5","colon",2,"anchor","RCTD",0,0,118,0,0
+"fail_rate_1e5","lymphoid",2,"anchor","RCTD",0,0,118,0,0
+"fail_rate_1e5","brain",10,"anchor","RCTD",0,0,118,0,0
+"fail_rate_1e5","colon",10,"anchor","RCTD",0,0,118,0,0
+"fail_rate_1e5","lymphoid",10,"anchor","RCTD",0,0,118,0,0
+"fail_rate_1e5","brain",2,"Cminus","RCTD",0.00088,0.00013,118,0,0.004
+"fail_rate_1e5","colon",2,"Cminus","RCTD",0.00125,0.00021,118,0,0.00615
+"fail_rate_1e5","lymphoid",2,"Cminus","RCTD",0.03685,0.00165,118,0.0117,0.076
+"fail_rate_1e5","brain",10,"Cminus","RCTD",0,0,118,0,0
+"fail_rate_1e5","colon",10,"Cminus","RCTD",0,0,118,0,0
+"fail_rate_1e5","lymphoid",10,"Cminus","RCTD",0,0,118,0,0
+"fail_rate_1e5","brain",2,"E","RCTD",0,0,118,0,0
+"fail_rate_1e5","colon",2,"E","RCTD",0,0,118,0,0
+"fail_rate_1e5","lymphoid",2,"E","RCTD",0,0,118,0,0
+"fail_rate_1e5","brain",10,"E","RCTD",0,0,118,0,0
+"fail_rate_1e5","colon",10,"E","RCTD",0,0,118,0,0
+"fail_rate_1e5","lymphoid",10,"E","RCTD",0,0,118,0,0
+"fail_rate_1e5","brain",2,"Eprime","RCTD",0,0,118,0,0
+"fail_rate_1e5","colon",2,"Eprime","RCTD",0,0,118,0,0
+"fail_rate_1e5","lymphoid",2,"Eprime","RCTD",0,0,118,0,0
+"fail_rate_1e5","brain",10,"Eprime","RCTD",0,0,118,0,0
+"fail_rate_1e5","colon",10,"Eprime","RCTD",0,0,118,0,0
+"fail_rate_1e5","lymphoid",10,"Eprime","RCTD",0,0,118,0,0
+"fail_rate_1e5","brain",2,"O","RCTD",0,0,118,0,0
+"fail_rate_1e5","colon",2,"O","RCTD",0,0,118,0,0
+"fail_rate_1e5","lymphoid",2,"O","RCTD",0,0,118,0,0
+"fail_rate_1e5","brain",10,"O","RCTD",0,0,118,0,0
+"fail_rate_1e5","colon",10,"O","RCTD",0,0,118,0,0
+"fail_rate_1e5","lymphoid",10,"O","RCTD",0,0,118,0,0
+"fail_rate_1e5","brain",2,"P","RCTD",0,0,118,0,0
+"fail_rate_1e5","colon",2,"P","RCTD",0.00175,0.00036,118,0,0.0103
+"fail_rate_1e5","lymphoid",2,"P","RCTD",0.75305,0.01503,118,0.3368,0.95105
+"fail_rate_1e5","brain",10,"P","RCTD",0,0,118,0,0
+"fail_rate_1e5","colon",10,"P","RCTD",0,0,118,0,0
+"fail_rate_1e5","lymphoid",10,"P","RCTD",2e-04,8e-05,118,0,0.00215
+"fail_rate_1e5","brain",2,"anchor","spatialDWLS",0.20922,0.0044,118,0.15185,0.312
+"fail_rate_1e5","colon",2,"anchor","spatialDWLS",0.08141,0.0031,118,0.03585,0.1518
+"fail_rate_1e5","lymphoid",2,"anchor","spatialDWLS",0.21053,0.00478,118,0.1297,0.3126
+"fail_rate_1e5","brain",10,"anchor","spatialDWLS",0,0,118,0,0
+"fail_rate_1e5","colon",10,"anchor","spatialDWLS",0,0,118,0,0
+"fail_rate_1e5","lymphoid",10,"anchor","spatialDWLS",0.01014,0.00055,118,0.00185,0.022
+"fail_rate_1e5","brain",2,"Cminus","spatialDWLS",0.42186,0.00541,118,0.3211,0.5423
+"fail_rate_1e5","colon",2,"Cminus","spatialDWLS",0.19507,0.00543,118,0.0954,0.30305
+"fail_rate_1e5","lymphoid",2,"Cminus","spatialDWLS",0.15869,0.0038,118,0.09,0.2541
+"fail_rate_1e5","brain",10,"Cminus","spatialDWLS",2e-05,2e-05,118,0,0
+"fail_rate_1e5","colon",10,"Cminus","spatialDWLS",5e-05,3e-05,118,0,0.00015
+"fail_rate_1e5","lymphoid",10,"Cminus","spatialDWLS",0.00137,0.00019,118,0,0.006
+"fail_rate_1e5","brain",2,"E","spatialDWLS",0.22815,0.00517,118,0.14355,0.3229
+"fail_rate_1e5","colon",2,"E","spatialDWLS",0.11688,0.00367,118,0.04585,0.1963
+"fail_rate_1e5","lymphoid",2,"E","spatialDWLS",0.21453,0.00511,118,0.11385,0.3212
+"fail_rate_1e5","brain",10,"E","spatialDWLS",0,0,118,0,0
+"fail_rate_1e5","colon",10,"E","spatialDWLS",0,0,118,0,0
+"fail_rate_1e5","lymphoid",10,"E","spatialDWLS",0.01031,0.00058,118,0,0.02215
+"fail_rate_1e5","brain",2,"Eprime","spatialDWLS",0.24742,0.00549,118,0.16,0.3463
+"fail_rate_1e5","colon",2,"Eprime","spatialDWLS",0.10349,0.00421,118,0.0257,0.2023
+"fail_rate_1e5","lymphoid",2,"Eprime","spatialDWLS",0.20432,0.00532,118,0.10325,0.32535
+"fail_rate_1e5","brain",10,"Eprime","spatialDWLS",0,0,118,0,0
+"fail_rate_1e5","colon",10,"Eprime","spatialDWLS",3e-05,2e-05,118,0,0
+"fail_rate_1e5","lymphoid",10,"Eprime","spatialDWLS",0.01064,0.00085,118,0.00185,0.026
+"fail_rate_1e5","brain",2,"O","spatialDWLS",0.24397,0.00523,118,0.1597,0.34845
+"fail_rate_1e5","colon",2,"O","spatialDWLS",0.12254,0.00432,118,0.04555,0.22245
+"fail_rate_1e5","lymphoid",2,"O","spatialDWLS",0.20283,0.00473,118,0.11585,0.314
+"fail_rate_1e5","brain",10,"O","spatialDWLS",0,0,118,0,0
+"fail_rate_1e5","colon",10,"O","spatialDWLS",0,0,118,0,0
+"fail_rate_1e5","lymphoid",10,"O","spatialDWLS",0.00934,0.00059,118,0,0.026
+"fail_rate_1e5","brain",2,"P","spatialDWLS",0.60515,0.00541,118,0.48,0.70445
+"fail_rate_1e5","colon",2,"P","spatialDWLS",0.22475,0.01206,118,0.13985,0.3636
+"fail_rate_1e5","lymphoid",2,"P","spatialDWLS",0.29071,0.03663,118,0.024,1
+"fail_rate_1e5","brain",10,"P","spatialDWLS",0.00847,0.00847,118,0,0
+"fail_rate_1e5","colon",10,"P","spatialDWLS",0.0339,0.01673,118,0,1
+"fail_rate_1e5","lymphoid",10,"P","spatialDWLS",0.18715,0.03597,118,0,1
