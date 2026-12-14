@@ -3,7 +3,8 @@
 # Summaries per tissue: median [min-max] over cell types of the mean over held-out donors (E′: donor pairs;
 # C− and P: also over repetitions), the same aggregation as Fig 1 (scripts/10_figures.R).
 # Inputs (TESI_DATA): derived/aim1/<tissue>_main_aim1_{summary,fidelity,p_silhouette,p_dist}.csv (07_aim1.R);
-#                     derived/pilot/colon_crule_pilot_rmse_pairs.csv (06b_pilot_nsim.R).
+#                     derived/pilot/colon_crule_pilot_rmse_pairs.csv (06b_pilot_nsim.R);
+#                     derived/reference/<tissue>_main.rds (03_reference.R; μ^E for the between-type correlation).
 # Usage (working directory = thesis/):  Rscript scripts/11_results_numbers.R
 
 data_dir <- Sys.getenv("TESI_DATA")
@@ -45,4 +46,21 @@ for (t in tissues) {
     q <- grep(sprintf("^%s_%s_q", v, src), names(d), value = TRUE)
     cat(sprintf("  %-4s %-6s %s\n", v, src, paste(sprintf("%s %.2f", sub(".*_", "", q), colMeans(d[q])), collapse = ", ")))
   }
+  # Similarity between cell types (descriptive, added 2026-12-14 to read the C− silhouette): Pearson
+  # correlation of the log-profiles log(1 + 10^4 μ) between the profiles of different types, over the
+  # retained genes, for μ^E (all types with ≥ 50 training cells) and for one C− permutation of μ^E
+  # (gene labels permuted independently within each type, as in arm C−; seed 42). Reported: median and
+  # range over all pairs of types, and per type the correlation with its most similar other type.
+  R0 <- readRDS(file.path(data_dir, "derived", "reference", sprintf("%s_main.rds", t)))
+  muE <- as.matrix(R0$mu_E[, R0$types_ref])
+  set.seed(42)
+  muC <- apply(muE, 2, sample)
+  for (src in c("E", "Cminus")) {
+    cc <- cor(log1p(1e4 * if (src == "E") muE else muC))
+    off <- cc[upper.tri(cc)]
+    diag(cc) <- NA
+    cat(sprintf("Between-type correlation %-6s (%d types): all pairs %s | most similar other type %s\n",
+                src, ncol(cc), f(off), f(apply(cc, 1, max, na.rm = TRUE))))
+  }
+  rm(R0); invisible(gc())
 }
