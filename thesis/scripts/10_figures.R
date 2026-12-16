@@ -10,9 +10,9 @@
 #         log2 fold-changes of the top-100 markers, arm P against held-out donor and arm E (§3.1.3).
 #   fig4  Aim 2 error: mean RMSE ± 2 MCSE per method and arm, (a) 2 and (b) 10 cells per spot;
 #         grey dash = null baseline of the same arm. CPU methods; cell2location added when done.
-#   fig5  Aim 2 failures: share of failed spots per method and arm (secondary measure, ADEMP §7.2).
+#   fig5  Aim 2 failures, heatmap: share of failed spots per method and arm (secondary measure, ADEMP §7.2).
 #   figS1 Aim 1 Spearman correlation per cell type (sensitivity of Fig 1a).
-#   figS2–S5  Aim 2 sensitivities, same layout as Fig 4: JSD; RMSE against the UMI-share truth
+#   figS2–S5  Aim 2 sensitivities, S2–S4 in the layout of Fig 4, S5 as a heatmap: JSD; RMSE against the UMI-share truth
 #         (DECISIONS 2026-11-03); RMSE on the spots returned by all methods; RMSE relative to the
 #         null baseline of the same replicate (DECISIONS 2026-11-04).
 # Inputs (TESI_DATA): derived/aim1/<tissue>_main_aim1_{summary,ceiling,fidelity,p_silhouette,p_dist}.csv
@@ -41,6 +41,14 @@ read_t <- function(sub, suffix) do.call(rbind, lapply(tissues, function(t) {
 }))
 tissue_factor <- function(x) factor(tissue_lab[x], levels = tissue_lab[tissues])
 pd <- position_dodge(width = 0.7)
+# Deconvolution methods: names as published (SpatialDWLS, Dong & Yuan 2021; the data use the
+# package name spatialDWLS)
+meth_lab <- c(RCTD = "RCTD", spatialDWLS = "SpatialDWLS", MuSiC = "MuSiC", NNLS = "NNLS",
+              cell2location = "cell2location")
+meth_scales <- function(meth, pal, shp) list(
+  scale_fill_manual(values = pastel(pal), breaks = meth, labels = meth_lab[meth]),
+  scale_colour_manual(values = pal, breaks = meth, labels = meth_lab[meth]),
+  scale_shape_manual(values = shp, breaks = meth, labels = meth_lab[meth]))
 
 # ---- Stage 1: small tables behind the figures (plots/source_data/, in git), from the result files
 # The figures are drawn only from these tables, so they can also be drawn where the result files
@@ -156,7 +164,11 @@ fig1 <- function() {
       ce$x <- factor(type_label(t, ce$cell_type), levels = lev(t))
       ce <- ce[!is.na(ce$x), ]
       ce$tissue <- tissue_lab[[t]]
-      p <- p + geom_errorbar(data = ce, aes(x, ymin = ceiling_pearson, ymax = ceiling_pearson),
+      # grey area = above the noise ceiling, out of reach for any source
+      p <- p + geom_blank() +
+        geom_rect(data = ce, aes(xmin = as.numeric(x) - 0.5, xmax = as.numeric(x) + 0.5,
+                                 ymin = ceiling_pearson, ymax = Inf), inherit.aes = FALSE, fill = light) +
+        geom_errorbar(data = ce, aes(x, ymin = ceiling_pearson, ymax = ceiling_pearson),
                              inherit.aes = FALSE, width = 0.8, linewidth = 0.35, colour = ink)
     }
     p + geom_linerange(aes(ymin = value.lo, ymax = value.hi, colour = arm), linewidth = 0.35,
@@ -219,9 +231,7 @@ fig4 <- function() {
       geom_point(aes(fill = method, shape = method), colour = ink, size = 1.6, stroke = 0.15,
                  position = pd) +
       facet_grid(. ~ tissue) +
-      scale_fill_manual(values = pastel(pal)) +
-      scale_colour_manual(values = pal) +
-      scale_shape_manual(values = shp) +
+      meth_scales(meth, pal, shp) +
       labs(x = NULL, y = paste0("RMSE, ", nc, " cells per spot")) +
       theme_fig() +
       theme(axis.text.x = element_text(face = "bold"))
@@ -316,35 +326,67 @@ fig3 <- function() {
   d <- rbind(data.frame(sl[c("tissue", "arm", "cell_type")], mean = sl$sim.mean, lo = sl$sim.lo, hi = sl$sim.hi),
              data.frame(re[c("tissue", "cell_type")], arm = "real", mean = re$real.mean, lo = re$real.lo,
                         hi = re$real.hi))
-  pa <- setNames(lapply(tissues, function(t) type_panel(d, t, ord, a1_arms, "Silhouette width",
-                                                        seq(-1, 1, 0.2))), tissues)
-  pq <- read.csv(tab("fig3_pdist.csv"))
-  pq$source[pq$source == "target"] <- "real"
-  pq$arm <- factor(pq$source, levels = a1_arms)
-  pq$pc <- factor(paste0(pq$percentile, "th"), levels = paste0(sort(unique(pq$percentile)), "th"))
-  dg <- position_dodge(width = 0.5)
-  one <- function(t, qty, ylab) {
-    d <- pq[pq$tissue == t & pq$quantity == qty, ]
-    d$tissue <- tissue_lab[[t]]
-    ggplot(d, aes(pc, value, colour = arm, group = arm)) +
-      geom_linerange(aes(ymin = lo, ymax = hi), linewidth = 0.9, alpha = 0.35, position = dg) +
-      geom_line(linewidth = 0.35, position = dg) +
+  # (a) real cells as grey bars from 0, with a dark grey line for their range over the held-out donors;
+  # simulated cells of each arm as points on top
+  bar_grey <- "#c3c9d2"
+  dg <- position_dodge(width = 0.75)
+  pan_a <- function(t) {
+    z <- d[d$tissue == t, ]
+    z$x <- factor(type_label(t, z$cell_type), levels = type_label(t, ord$cell_type[ord$tissue == t]))
+    z <- z[!is.na(z$x), ]
+    z$arm <- factor(z$arm, levels = a1_arms)
+    z$tissue <- tissue_lab[[t]]
+    r <- z[z$arm == "real", ]; a <- z[z$arm != "real", ]
+    ggplot(a, aes(x, mean)) +
+      geom_col(data = r, aes(fill = arm), width = 0.85) +
+      geom_linerange(data = r, aes(ymin = lo, ymax = hi), colour = "#6b7483", linewidth = 0.6) +
+      geom_hline(yintercept = 0, colour = ink, linewidth = 0.25) +
+      geom_linerange(aes(ymin = lo, ymax = hi, colour = arm), linewidth = 0.35, position = dg,
+                     show.legend = FALSE) +
       geom_point(aes(fill = arm), colour = ink, shape = 21, size = 1.4, stroke = 0.15, position = dg) +
       facet_grid(. ~ tissue) +
+      scale_y_continuous(labels = y2, breaks = seq(-1, 1, 0.2)) +
+      scale_fill_manual(values = c(real = bar_grey, pastel(a1_pal[a1_arms[-1]])), labels = a1_lab[a1_arms],
+                        breaks = a1_arms) +
+      scale_colour_manual(values = a1_pal, guide = "none") +
+      labs(x = NULL, y = "Silhouette width") +
+      theme_fig() +
+      theme(axis.text.x = element_text(angle = 45, hjust = 1, vjust = 1, size = 5.5))
+  }
+  # (b, c) percentile curves; shaded = gap between arm P and the held-out donor. The range over cell
+  # types (lo, hi) is in the table, not drawn
+  pq <- read.csv(tab("fig3_pdist.csv"))
+  pq$source[pq$source == "target"] <- "real"
+  src <- c("real", "E", "P")
+  pc <- sort(unique(pq$percentile))
+  pq$i <- match(pq$percentile, pc)
+  pan_q <- function(t, qty, ylab) {
+    z <- pq[pq$tissue == t & pq$quantity == qty, ]
+    z <- z[order(z$i), ]
+    g <- data.frame(i = seq_along(pc), real = z$value[z$source == "real"], P = z$value[z$source == "P"])
+    z$arm <- factor(z$source, levels = src)
+    z$tissue <- tissue_lab[[t]]
+    ggplot(z, aes(i, value)) +
+      geom_ribbon(data = g, aes(i, ymin = real, ymax = P), inherit.aes = FALSE, fill = a1_pal[["P"]],
+                  alpha = 0.18) +
+      geom_line(aes(colour = arm, linewidth = arm)) +
+      geom_point(aes(colour = arm), size = 0.9) +
+      facet_grid(. ~ tissue) +
+      scale_x_continuous(breaks = seq_along(pc), labels = paste0(pc, "th"), expand = expansion(add = 0.3)) +
       scale_y_continuous(labels = y2) +
-      a1_scales(a1_arms) +
+      scale_colour_manual(values = a1_pal[src], labels = a1_lab[src], breaks = src) +
+      scale_linewidth_manual(values = c(real = 1.1, E = 0.45, P = 0.6), labels = a1_lab[src], breaks = src) +
       labs(x = if (t == "lymphoid") "Percentile" else NULL, y = ylab) +
-      guides(fill = "none") +                      # legend from row a (all five arms)
       theme_fig()
   }
-  row <- function(qty, ylab, tag) {
-    z <- pq[pq$quantity == qty, ]
-    tissue_row(setNames(lapply(tissues, one, qty = qty, ylab = ylab), tissues), tag, range(z$lo, z$hi, z$value))
-  }
-  p <- stack_rows(tissue_row(pa, "a", range(d$lo, d$hi), widths = n_types),
-                  row("mean", "Gene mean, log(1 + 10⁴ μ)", "b"),
-                  row("fc", "log2 fold-change, top-100 markers", "c"))
-  save_fig(p, "plots/fig3_aim1_separability_p.pdf", height = 150)
+  row_q <- function(qty, ylab, tag) tissue_row(setNames(lapply(tissues, pan_q, qty = qty, ylab = ylab), tissues),
+                                               tag, range(pq$value[pq$quantity == qty]))
+  pa <- setNames(lapply(tissues, pan_a), tissues)
+  # two legends: arms above (a), curves above (b)
+  top <- stack_rows(tissue_row(pa, "a", range(d$lo, d$hi), widths = n_types))
+  low <- stack_rows(row_q("mean", "Gene mean, log(1 + 10⁴ μ)", "b"),
+                    row_q("fc", "Marker log2 fold-change", "c"))
+  save_fig(wrap_plots(top, low, ncol = 1, heights = c(1, 1.9)), "plots/fig3_aim1_separability_p.pdf", height = 160)
 }
 
 # ---- Figure S1: Spearman correlation (sensitivity of Fig 1a) -------------------------------
@@ -398,9 +440,7 @@ aim2_fig <- function(metric, ylab, file, ref = "null", height = 115) {
       geom_point(aes(fill = method, shape = method), colour = ink, size = 1.6, stroke = 0.15, position = pd) +
       facet_grid(. ~ tissue) +
       scale_y_continuous(labels = y2) +
-      scale_fill_manual(values = pastel(pal)) +
-      scale_colour_manual(values = pal) +
-      scale_shape_manual(values = shp) +
+      meth_scales(meth, pal, shp) +
       labs(x = NULL, y = paste0(ylab, ", ", nc, " cells per spot")) +
       theme_fig() +
       theme(axis.text.x = element_text(face = "bold"))
@@ -412,10 +452,59 @@ aim2_fig <- function(metric, ylab, file, ref = "null", height = 115) {
   }
   save_fig(stack_rows(row(2, "a"), row(10, "b")), file, height = height)
 }
-fig5 <- function() aim2_fig("fail_rate", "Share of failed spots", "plots/fig5_aim2_failures.pdf", ref = NULL)
+# Heatmap, method x arm, one panel per tissue; rows of panels (a) 2 and (b) 10 cells per spot.
+# Colours blue - white - red. type "share": values in %, white = 50 %; type "ratio": log scale, white = 1.
+# The tiles give the mean over replicates; MCSE and percentiles are in aim2_metrics.csv
+aim2_heat <- function(metric, type, legend, file, height = 88) {
+  if (!has_tab("aim2_metrics.csv")) return(invisible())
+  a <- read.csv(tab("aim2_metrics.csv"))
+  meth <- c("RCTD", "spatialDWLS", "MuSiC", "NNLS")
+  a <- a[a$metric == metric & a$method %in% meth, ]
+  stopifnot(nrow(a) > 0)
+  cat(sprintf("%s: replicates per cell %s, largest MCSE %.4f\n", metric, paste(range(a$n), collapse = "-"), max(a$mcse)))
+  arm_lev <- c("anchor", "O", "Eprime", "E", "P", "Cminus")
+  a$arm <- factor(a$dataset, levels = arm_lev, labels = c("Anchor", "O", "E′", "E", "P", "C−"))
+  a$method <- factor(meth_lab[a$method], levels = rev(meth_lab[meth]))
+  # blue - white - red (ColorBrewer RdBu, colour-blind safe), white at the middle of the scale
+  rdbu <- c("#2166AC", "#67A9CF", "#D1E5F0", "#FFFFFF", "#FDDBC7", "#EF8A62", "#B2182B")
+  if (type == "share") {
+    a$z <- 100 * a$mean
+    a$lab <- ifelse(a$z > 0 & a$z < 1, "<1", sprintf("%.0f", a$z))
+    lim <- c(0, 100); b <- seq(0, 100, 25); bl <- b
+  } else {
+    a$z <- log2(a$mean)
+    a$lab <- sprintf("%.2f", a$mean)
+    lim <- c(-1, 1) * max(abs(a$z)); bl <- c(0.5, 1, 2); b <- log2(bl)
+  }
+  fill <- scale_fill_gradientn(colours = rdbu, limits = lim, breaks = b, labels = bl, name = legend)
+  # white numbers on the dark tiles: where white has the higher contrast (WCAG relative luminance)
+  v <- grDevices::col2rgb(scales::gradient_n_pal(rdbu)((a$z - lim[1]) / diff(lim))) / 255
+  v <- ifelse(v <= 0.03928, v / 12.92, ((v + 0.055) / 1.055)^2.4)
+  a$dark <- colSums(v * c(0.2126, 0.7152, 0.0722)) < 0.22
+  one <- function(t, nc) {
+    z <- a[a$tissue == t & a$n_cells == nc, ]
+    z$tissue <- tissue_lab[[t]]
+    ggplot(z, aes(arm, method, fill = z)) +
+      geom_tile(colour = "white", linewidth = 0.6) +
+      geom_text(aes(label = lab, colour = dark), size = fs_s / .pt, family = fig_font) +
+      scale_colour_manual(values = c(`FALSE` = ink, `TRUE` = "white"), guide = "none") +
+      fill +
+      facet_grid(. ~ tissue) +
+      scale_x_discrete(expand = c(0, 0)) + scale_y_discrete(expand = c(0, 0)) +
+      labs(x = NULL, y = paste(nc, "cells per spot")) +
+      theme_fig() +
+      theme(axis.text.x = element_text(face = "bold"), axis.line = element_blank(), axis.ticks = element_blank(),
+            panel.grid.major.y = element_blank(), legend.title = element_text(size = fs_s, colour = ink, vjust = 0.8),
+            legend.key.width = unit(9, "mm"), legend.key.height = unit(2.2, "mm"))
+  }
+  row <- function(nc, tag) tissue_row(setNames(lapply(tissues, one, nc = nc), tissues), tag, NULL)
+  save_fig(stack_rows(row(2, "a"), row(10, "b")), file, height = height)
+}
+fig5 <- function() aim2_heat("fail_rate", "share", "Failed spots (%)", "plots/fig5_aim2_failures.pdf")
 figS2 <- function() aim2_fig("jsd", "JSD", "plots/figS2_aim2_jsd.pdf")
 figS3 <- function() aim2_fig("rmse_umi", "RMSE, UMI-share truth", "plots/figS3_aim2_rmse_umi.pdf")
 figS4 <- function() aim2_fig("rmse_common", "RMSE, common spots", "plots/figS4_aim2_rmse_common.pdf", ref = NULL)
-figS5 <- function() aim2_fig("rmse_rel", "RMSE / null baseline", "plots/figS5_aim2_rmse_relative.pdf", ref = 1)
+figS5 <- function() aim2_heat("rmse_rel", "ratio", "RMSE / null baseline",
+                               "plots/figS5_aim2_rmse_relative.pdf")
 
 for (f in figs) get(f)()
