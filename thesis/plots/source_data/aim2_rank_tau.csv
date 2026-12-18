@@ -1,0 +1,253 @@
+analysis,tissue,n_cells,measure,dataset,value,mcse,q025,q975,mean_abs_diff
+main,colon,2,tau,O,0.66667,0.010541,0.66667,0.66667,0.018989
+main,colon,2,tau,Eprime,1,0.10732,0.66667,1,0.025931
+main,colon,2,tau,E,0.33333,0,0.33333,0.33333,0.049073
+main,colon,2,tau,P,0.33333,0.16657,0,0.33333,0.027431
+main,colon,2,tau,Cminus,0.33333,0.12133,0,0.33333,0.067236
+main,colon,2,W,all arms,0.648,0.015934,0.616,0.648,NA
+main,colon,10,tau,O,1,0,1,1,0.0064467
+main,colon,10,tau,Eprime,1,0.070657,0.8,1,0.018341
+main,colon,10,tau,E,0.6,0,0.6,0.6,0.052717
+main,colon,10,tau,P,0.6,0,0.6,0.6,0.017202
+main,colon,10,tau,Cminus,0.2,0.01263,0.2,0.2,0.070106
+main,colon,10,W,all arms,0.752,0.014731,0.752,0.792,NA
+main,lymphoid,2,tau,O,1,0,1,1,0.001064
+main,lymphoid,2,tau,Eprime,1,0,1,1,0.0032296
+main,lymphoid,2,tau,E,1,0,1,1,0.0046989
+main,lymphoid,2,tau,P,0.66667,0.21453,0.33333,1,0.01716
+main,lymphoid,2,tau,Cminus,0.33333,0.15958,0.33333,0.66667,0.020962
+main,lymphoid,2,W,all arms,0.712,0.095254,0.6,0.936,NA
+main,lymphoid,10,tau,O,1,0,1,1,0.00087801
+main,lymphoid,10,tau,Eprime,1,0.06056,0.8,1,0.0048695
+main,lymphoid,10,tau,E,0.8,0.030625,0.8,0.8,0.0092293
+main,lymphoid,10,tau,P,0.6,0.13375,0.4,0.8,0.023509
+main,lymphoid,10,tau,Cminus,0.8,0.094653,0.6,0.8,0.032146
+main,lymphoid,10,W,all arms,0.864,0.038993,0.792,0.92,NA
+main,brain,2,tau,O,1,0,1,1,0.0020405
+main,brain,2,tau,Eprime,1,0,1,1,0.0042191
+main,brain,2,tau,E,1,0,1,1,0.00803
+main,brain,2,tau,P,1,0.14324,0.66667,1,0.015254
+main,brain,2,tau,Cminus,0,0,0,0,0.073638
+main,brain,2,W,all arms,0.744,0.013751,0.712,0.744,NA
+main,brain,10,tau,O,1,0.034681,0.8,1,0.0028624
+main,brain,10,tau,Eprime,1,0.034681,0.8,1,0.0049395
+main,brain,10,tau,E,0.8,0.034681,0.6,0.8,0.0097794
+main,brain,10,tau,P,0.8,0.034681,0.8,1,0.011729
+main,brain,10,tau,Cminus,0.4,0.036774,0.4,0.6,0.049821
+main,brain,10,W,all arms,0.808,0.0030312,0.808,0.808,NA
+jsd,colon,2,tau,O,1,0,1,1,0.058298
+jsd,colon,2,tau,Eprime,1,0,1,1,0.10593
+jsd,colon,2,tau,E,0.33333,0.16542,0.33333,0.66667,0.18584
+jsd,colon,2,tau,P,1,0,1,1,0.12847
+jsd,colon,2,tau,Cminus,0.66667,0.025755,0.66667,0.66667,0.37065
+jsd,colon,2,W,all arms,0.712,0.071839,0.712,0.856,NA
+jsd,colon,10,tau,O,1,0,1,1,0.021929
+jsd,colon,10,tau,Eprime,1,0,1,1,0.086113
+jsd,colon,10,tau,E,0.8,0,0.8,0.8,0.19844
+jsd,colon,10,tau,P,0.8,0,0.8,0.8,0.059551
+jsd,colon,10,tau,Cminus,0.6,0.091344,0.4,0.6,0.41757
+jsd,colon,10,W,all arms,0.864,0.018269,0.824,0.864,NA
+jsd,lymphoid,2,tau,O,1,0,1,1,0.0042213
+jsd,lymphoid,2,tau,Eprime,0.66667,0,0.66667,0.66667,0.049201
+jsd,lymphoid,2,tau,E,1,0,1,1,0.030481
+jsd,lymphoid,2,tau,P,0.66667,0,0.66667,0.66667,0.078016
+jsd,lymphoid,2,tau,Cminus,-0.33333,0.081483,-0.66667,-0.33333,0.16105
+jsd,lymphoid,2,W,all arms,0.52,0.02739,0.424,0.52,NA
+jsd,lymphoid,10,tau,O,1,0.099805,0.8,1,0.0039009
+jsd,lymphoid,10,tau,Eprime,1,0,1,1,0.058462
+jsd,lymphoid,10,tau,E,0.6,0,0.6,0.6,0.058293
+jsd,lymphoid,10,tau,P,0.8,0.15029,0.6,1,0.20934
+jsd,lymphoid,10,tau,Cminus,0.6,0.0063246,0.6,0.6,0.33563
+jsd,lymphoid,10,W,all arms,0.816,0.033864,0.736,0.848,NA
+jsd,brain,2,tau,O,1,0.023523,1,1,0.0095265
+jsd,brain,2,tau,Eprime,0.66667,0.025755,0.66667,0.66667,0.021509
+jsd,brain,2,tau,E,0.66667,0,0.66667,0.66667,0.043635
+jsd,brain,2,tau,P,0.33333,0,0.33333,0.33333,0.11657
+jsd,brain,2,tau,Cminus,0.33333,0.07866,0.33333,0.66667,0.46972
+jsd,brain,2,W,all arms,0.584,0.027164,0.584,0.68,NA
+jsd,brain,10,tau,O,1,0,1,1,0.0079886
+jsd,brain,10,tau,Eprime,1,0,1,1,0.018397
+jsd,brain,10,tau,E,0.8,0,0.8,0.8,0.053009
+jsd,brain,10,tau,P,0.6,0.0089398,0.6,0.6,0.088042
+jsd,brain,10,tau,Cminus,0.6,0,0.6,0.6,0.42017
+jsd,brain,10,W,all arms,0.872,0.0014304,0.872,0.872,NA
+common_spots,colon,2,tau,O,0.66667,0.1276,0,0.66667,0.021556
+common_spots,colon,2,tau,Eprime,0.66667,0.20849,0.33333,1,0.027152
+common_spots,colon,2,tau,E,0.33333,0,0.33333,0.33333,0.05077
+common_spots,colon,2,tau,P,0,0,0,0,0.031132
+common_spots,colon,2,tau,Cminus,0,0,0,0,0.072799
+common_spots,colon,2,W,all arms,0.648,0.037276,0.616,0.712,NA
+common_spots,colon,10,tau,O,1,0,1,1,0.0064467
+common_spots,colon,10,tau,Eprime,1,0.070253,0.8,1,0.018342
+common_spots,colon,10,tau,E,0.6,0,0.6,0.6,0.052717
+common_spots,colon,10,tau,P,0.6,0,0.6,0.6,0.017174
+common_spots,colon,10,tau,Cminus,0.2,0.01263,0.2,0.2,0.070105
+common_spots,colon,10,W,all arms,0.752,0.014655,0.752,0.792,NA
+common_spots,lymphoid,2,tau,O,1,0,1,1,0.00090412
+common_spots,lymphoid,2,tau,Eprime,1,0,1,1,0.0036551
+common_spots,lymphoid,2,tau,E,1,0,1,1,0.0042131
+common_spots,lymphoid,2,tau,P,1,0,1,1,0.016269
+common_spots,lymphoid,2,tau,Cminus,0.66667,0,0.66667,0.66667,0.022916
+common_spots,lymphoid,2,W,all arms,0.936,0,0.936,0.936,NA
+common_spots,lymphoid,10,tau,O,1,0,1,1,0.00087394
+common_spots,lymphoid,10,tau,Eprime,1,0.0089398,1,1,0.0048824
+common_spots,lymphoid,10,tau,E,0.8,0.025867,0.8,0.8,0.0092529
+common_spots,lymphoid,10,tau,P,0.8,0,0.8,0.8,0.02654
+common_spots,lymphoid,10,tau,Cminus,0.8,0.089548,0.6,0.8,0.03205
+common_spots,lymphoid,10,W,all arms,0.92,0.025567,0.864,0.92,NA
+common_spots,brain,2,tau,O,1,0,1,1,0.0020977
+common_spots,brain,2,tau,Eprime,1,0,1,1,0.0042419
+common_spots,brain,2,tau,E,1,0,1,1,0.0082176
+common_spots,brain,2,tau,P,0.66667,0,0.66667,0.66667,0.019296
+common_spots,brain,2,tau,Cminus,0.33333,0,0.33333,0.33333,0.084676
+common_spots,brain,2,W,all arms,0.792,0,0.792,0.792,NA
+common_spots,brain,10,tau,O,1,0.034681,0.8,1,0.0028624
+common_spots,brain,10,tau,Eprime,1,0.034681,0.8,1,0.0049395
+common_spots,brain,10,tau,E,0.8,0.034681,0.6,0.8,0.0097794
+common_spots,brain,10,tau,P,0.8,0.034681,0.8,1,0.011657
+common_spots,brain,10,tau,Cminus,0.4,0.036774,0.4,0.6,0.049821
+common_spots,brain,10,W,all arms,0.808,0.0030312,0.808,0.808,NA
+own_truth,colon,2,tau,O,0.66667,0.010541,0.66667,0.66667,0.02039
+own_truth,colon,2,tau,Eprime,1,0.075533,0.66667,1,0.027821
+own_truth,colon,2,tau,E,0.33333,0,0.33333,0.33333,0.05316
+own_truth,colon,2,tau,P,0,0.068399,0,0.33333,0.029471
+own_truth,colon,2,tau,Cminus,0,0.079202,0,0.33333,0.071135
+own_truth,colon,2,W,all arms,0.616,0.0072365,0.616,0.648,NA
+own_truth,colon,10,tau,O,1,0,1,1,0.010307
+own_truth,colon,10,tau,Eprime,1,0.0089398,1,1,0.024587
+own_truth,colon,10,tau,E,0.8,0,0.8,0.8,0.060452
+own_truth,colon,10,tau,P,0.6,0.08136,0.6,0.8,0.016444
+own_truth,colon,10,tau,Cminus,0.2,0.058116,0,0.2,0.079207
+own_truth,colon,10,W,all arms,0.784,0.017928,0.728,0.784,NA
+own_truth,lymphoid,2,tau,O,1,0,1,1,0.0011362
+own_truth,lymphoid,2,tau,Eprime,1,0,1,1,0.0032291
+own_truth,lymphoid,2,tau,E,1,0,1,1,0.0047814
+own_truth,lymphoid,2,tau,P,0.66667,0.20494,0.33333,1,0.017034
+own_truth,lymphoid,2,tau,Cminus,0.33333,0.11432,0.33333,0.66667,0.021088
+own_truth,lymphoid,2,W,all arms,0.712,0.078459,0.6,0.936,NA
+own_truth,lymphoid,10,tau,O,1,0,1,1,0.0011909
+own_truth,lymphoid,10,tau,Eprime,1,0.0089398,1,1,0.0049765
+own_truth,lymphoid,10,tau,E,0.8,0.076372,0.8,1,0.0098319
+own_truth,lymphoid,10,tau,P,0.8,0.1082,0.4,0.8,0.023424
+own_truth,lymphoid,10,tau,Cminus,0.8,0.017826,0.8,0.8,0.031977
+own_truth,lymphoid,10,W,all arms,0.92,0.032274,0.824,0.952,NA
+own_truth,brain,2,tau,O,1,0.11396,0.66667,1,0.0029535
+own_truth,brain,2,tau,Eprime,1,0.11396,0.66667,1,0.0049421
+own_truth,brain,2,tau,E,1,0.11396,0.66667,1,0.0088301
+own_truth,brain,2,tau,P,0.66667,0.11396,0.33333,0.66667,0.023995
+own_truth,brain,2,tau,Cminus,0,0.19709,-0.33333,0.33333,0.08398
+own_truth,brain,2,W,all arms,0.616,0.08803,0.616,0.792,NA
+own_truth,brain,10,tau,O,0.8,0.090801,0.6,1,0.0018944
+own_truth,brain,10,tau,Eprime,1,0.092445,0.8,1,0.0043527
+own_truth,brain,10,tau,E,0.8,0.090289,0.6,1,0.010126
+own_truth,brain,10,tau,P,0.6,0.09222,0.6,0.8,0.014856
+own_truth,brain,10,tau,Cminus,0.2,0.09222,0.2,0.4,0.064166
+own_truth,brain,10,W,all arms,0.824,0.0016005,0.824,0.824,NA
+alpha20,colon,2,tau,O,0.66667,0,0.66667,0.66667,0.018989
+alpha20,colon,2,tau,Eprime,1,0.10798,0.66667,1,0.025931
+alpha20,colon,2,tau,E,0.33333,0,0.33333,0.33333,0.049073
+alpha20,colon,2,tau,P,0.33333,0.16641,0,0.33333,0.027431
+alpha20,colon,2,tau,Cminus,0.33333,0.12226,0,0.33333,0.067236
+alpha20,colon,2,W,all arms,0.648,0.015651,0.616,0.648,NA
+alpha20,colon,10,tau,O,1,0,1,1,0.0065635
+alpha20,colon,10,tau,Eprime,1,0.057551,0.8,1,0.018402
+alpha20,colon,10,tau,E,0.6,0,0.6,0.6,0.052684
+alpha20,colon,10,tau,P,0.6,0,0.6,0.6,0.017297
+alpha20,colon,10,tau,Cminus,0.2,0.0089398,0.2,0.2,0.068866
+alpha20,colon,10,W,all arms,0.752,0.011908,0.752,0.792,NA
+alpha20,lymphoid,2,tau,O,1,0,1,1,0.001064
+alpha20,lymphoid,2,tau,Eprime,1,0,1,1,0.0032296
+alpha20,lymphoid,2,tau,E,1,0,1,1,0.0046989
+alpha20,lymphoid,2,tau,P,0.66667,0.21613,0.33333,1,0.01716
+alpha20,lymphoid,2,tau,Cminus,0.33333,0.16204,0.33333,0.66667,0.020962
+alpha20,lymphoid,2,W,all arms,0.712,0.097031,0.6,0.936,NA
+alpha20,lymphoid,10,tau,O,1,0,1,1,0.00085674
+alpha20,lymphoid,10,tau,Eprime,1,0.064554,0.8,1,0.0048188
+alpha20,lymphoid,10,tau,E,0.8,0.058116,0.8,1,0.0092137
+alpha20,lymphoid,10,tau,P,0.6,0.13239,0.4,0.8,0.023506
+alpha20,lymphoid,10,tau,Cminus,0.8,0.095504,0.6,0.8,0.03215
+alpha20,lymphoid,10,W,all arms,0.864,0.040735,0.792,0.952,NA
+alpha20,brain,2,tau,O,1,0,1,1,0.0020405
+alpha20,brain,2,tau,Eprime,1,0,1,1,0.0042191
+alpha20,brain,2,tau,E,1,0,1,1,0.00803
+alpha20,brain,2,tau,P,1,0.1446,0.66667,1,0.015254
+alpha20,brain,2,tau,Cminus,0,0,0,0,0.073638
+alpha20,brain,2,W,all arms,0.744,0.013882,0.712,0.744,NA
+alpha20,brain,10,tau,O,1,0.033011,0.8,1,0.0028921
+alpha20,brain,10,tau,Eprime,1,0.032433,0.8,1,0.0049303
+alpha20,brain,10,tau,E,0.8,0.032433,0.6,0.8,0.0097541
+alpha20,brain,10,tau,P,0.8,0.032433,0.8,1,0.011721
+alpha20,brain,10,tau,Cminus,0.4,0.034135,0.4,0.6,0.049935
+alpha20,brain,10,W,all arms,0.808,0.0026264,0.808,0.808,NA
+first20,colon,2,tau,O,0.66667,0.10199,0.66667,1,0.018819
+first20,colon,2,tau,Eprime,0.33333,0.19224,0.33333,1,0.031799
+first20,colon,2,tau,E,0.33333,0.025755,0.33333,0.33333,0.050236
+first20,colon,2,tau,P,0.33333,0.18818,0,0.66667,0.031345
+first20,colon,2,tau,Cminus,0.33333,0.12638,0,0.66667,0.066751
+first20,colon,2,W,all arms,0.648,0.023832,0.616,0.712,NA
+first20,colon,10,tau,O,1,0,1,1,0.0064788
+first20,colon,10,tau,Eprime,1,0.066851,0.8,1,0.017966
+first20,colon,10,tau,E,0.6,0,0.6,0.6,0.053219
+first20,colon,10,tau,P,0.6,0,0.6,0.6,0.017049
+first20,colon,10,tau,Cminus,0.2,0.080975,0.2,0.4,0.068598
+first20,colon,10,W,all arms,0.752,0.03332,0.752,0.856,NA
+first20,lymphoid,2,tau,O,1,0,1,1,0.0010612
+first20,lymphoid,2,tau,Eprime,1,0,1,1,0.0028254
+first20,lymphoid,2,tau,E,1,0,1,1,0.0045214
+first20,lymphoid,2,tau,P,0.33333,0.24224,0.33333,1,0.018232
+first20,lymphoid,2,tau,Cminus,0.33333,0.10224,0.33333,0.66667,0.022479
+first20,lymphoid,2,W,all arms,0.6,0.089495,0.6,0.856,NA
+first20,lymphoid,10,tau,O,1,0,1,1,0.0011273
+first20,lymphoid,10,tau,Eprime,1,0.096609,0.8,1,0.0051084
+first20,lymphoid,10,tau,E,0.8,0.028691,0.8,0.8,0.0093231
+first20,lymphoid,10,tau,P,0.6,0.1863,0.4,0.8,0.022977
+first20,lymphoid,10,tau,Cminus,0.8,0.029351,0.8,0.8,0.032156
+first20,lymphoid,10,W,all arms,0.864,0.043003,0.8,0.92,NA
+first20,brain,2,tau,O,1,0,1,1,0.0034888
+first20,brain,2,tau,Eprime,1,0,1,1,0.0046159
+first20,brain,2,tau,E,1,0,1,1,0.0079569
+first20,brain,2,tau,P,0.66667,0.16649,0.66667,1,0.016273
+first20,brain,2,tau,Cminus,0,0.052068,0,0.0083333,0.074869
+first20,brain,2,W,all arms,0.712,0.018925,0.712,0.7452,NA
+first20,brain,10,tau,O,1,0.094857,0.8,1,0.0022259
+first20,brain,10,tau,Eprime,1,0.034681,0.8,1,0.0049219
+first20,brain,10,tau,E,0.8,0.035218,0.6,0.8,0.009314
+first20,brain,10,tau,P,0.8,0.063812,0.6,1,0.01105
+first20,brain,10,tau,Cminus,0.4,0.068962,0.4,0.6,0.050902
+first20,brain,10,W,all arms,0.808,0.016687,0.776,0.864,NA
+dwls_ncell50,colon,2,tau,O,0.66667,0.010541,0.66667,0.66667,0.019766
+dwls_ncell50,colon,2,tau,Eprime,1,0.033183,1,1,0.026205
+dwls_ncell50,colon,2,tau,E,0.33333,0,0.33333,0.33333,0.049533
+dwls_ncell50,colon,2,tau,P,0.66667,0.06613,0.33333,0.66667,0.026345
+dwls_ncell50,colon,2,tau,Cminus,0.33333,0,0.33333,0.33333,0.066924
+dwls_ncell50,colon,2,W,all arms,0.664,0.0057006,0.648,0.664,NA
+dwls_ncell50,colon,10,tau,O,1,0,1,1,0.0069585
+dwls_ncell50,colon,10,tau,Eprime,1,0,1,1,0.019097
+dwls_ncell50,colon,10,tau,E,0.6,0,0.6,0.6,0.053614
+dwls_ncell50,colon,10,tau,P,0.6,0,0.6,0.6,0.017019
+dwls_ncell50,colon,10,tau,Cminus,0.4,0,0.4,0.4,0.068002
+dwls_ncell50,colon,10,W,all arms,0.824,0,0.824,0.824,NA
+dwls_ncell50,lymphoid,2,tau,O,1,0,1,1,0.0010499
+dwls_ncell50,lymphoid,2,tau,Eprime,1,0,1,1,0.003354
+dwls_ncell50,lymphoid,2,tau,E,1,0,1,1,0.0045186
+dwls_ncell50,lymphoid,2,tau,P,0.33333,0.18324,0.33333,1,0.018429
+dwls_ncell50,lymphoid,2,tau,Cminus,0.33333,0.15958,0.33333,0.66667,0.019529
+dwls_ncell50,lymphoid,2,W,all arms,0.6,0.093803,0.6,0.856,NA
+dwls_ncell50,lymphoid,10,tau,O,1,0,1,1,0.00093365
+dwls_ncell50,lymphoid,10,tau,Eprime,0.8,0,0.8,0.8,0.0048287
+dwls_ncell50,lymphoid,10,tau,E,0.8,0.030625,0.8,0.8,0.0092743
+dwls_ncell50,lymphoid,10,tau,P,0.4,0.053032,0.4,0.6,0.022498
+dwls_ncell50,lymphoid,10,tau,Cminus,0.4,0,0.4,0.4,0.030662
+dwls_ncell50,lymphoid,10,W,all arms,0.776,0.005062,0.776,0.8,NA
+dwls_ncell50,brain,2,tau,O,1,0,1,1,0.0026911
+dwls_ncell50,brain,2,tau,Eprime,1,0,1,1,0.0047193
+dwls_ncell50,brain,2,tau,E,1,0,1,1,0.0083119
+dwls_ncell50,brain,2,tau,P,0.66667,0,0.66667,0.66667,0.01734
+dwls_ncell50,brain,2,tau,Cminus,0.33333,0.15465,0,0.33333,0.074538
+dwls_ncell50,brain,2,W,all arms,0.792,0.037116,0.712,0.792,NA
+dwls_ncell50,brain,10,tau,O,1,0,1,1,0.0027487
+dwls_ncell50,brain,10,tau,Eprime,1,0,1,1,0.0050224
+dwls_ncell50,brain,10,tau,E,0.8,0,0.8,0.8,0.009891
+dwls_ncell50,brain,10,tau,P,1,0,1,1,0.01185
+dwls_ncell50,brain,10,tau,Cminus,0.4,0,0.4,0.4,0.049449
+dwls_ncell50,brain,10,W,all arms,0.824,0,0.824,0.824,NA
