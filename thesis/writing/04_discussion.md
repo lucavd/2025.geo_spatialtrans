@@ -1,7 +1,7 @@
 # 4. Discussion
 
 <!--
-Draft 2026-12-16. Sections 4.1 and 4.3 to 4.6 and Chapter 5 written on the four CPU methods; numbers from Results §3.1 and §3.2. The subsections on the colon proportions, on the generative profiles and on separability are the earlier texts, unchanged except for the last paragraph of 4.2. Passages in italics wait for cell2location, the sign changes, τ and W (Results §3.2.5). Chapter 5 of this file is Chapter 6 in the numbering announced in the Aims (§2.1).
+Draft 2026-12-16. Sections 4.1 and 4.3 to 4.6 and Chapter 5 written on the four CPU methods; numbers from Results §3.2 and §3.3. The subsections on the colon proportions, on the generative profiles and on separability are the earlier texts, unchanged except for the last paragraph of 4.2. Passages in italics wait for cell2location, the sign changes, τ and W (Results §3.3.5). Chapter 5 of this file is Chapter 6 in the numbering announced in the Aims (§2.1).
 Hu & Chikina 2024 checked on the PMC full text (PMC11218230) on 2026-12-16: definitions of homogeneous and heterogeneous simulation, decay of all methods as heterogeneity is added. Spotless: null distribution, stability across references and abundance patterns checked in the local PDF. Crowell 2023: integration result, section "Batch simulators yield overoptimistic but faithful integration method performance".
 -->
 
@@ -27,7 +27,7 @@ The separability of cell types illustrates why a single property of simulated da
 
 The comparison between the two aims gives a further reason for caution. Arm C− combined the highest separability with the highest average deconvolution error, because well separated types are of no help when their profiles do not match those of the reference. The separability of simulated types, measured without reference to real data, is therefore a poor indicator of the suitability of a dataset for a deconvolution benchmark.
 
-*[Numbers in Results §3.1.3 (silhouette and between-type correlation of the E and C− profiles, `scripts/11_results_numbers.R`). Crowell et al. 2023: Results, silhouette width among the worst reproduced summaries (Fig. 2) and F1 scores of clustering consistently higher on simulated data (Fig. 4a–b), checked in the full text 2026-12-14. Rautenstrauch & Ohler 2025: Main text and Fig. 1 legend, preference of the silhouette for compact, spherical, well separated clusters, checked in the full text on PMC 2026-12-14; their critique concerns integration benchmarks, cited here only for the behavior of the metric. Section order to decide: 4.2 follows the limits for now.]*
+*[Numbers in Results §3.2.3 (silhouette and between-type correlation of the E and C− profiles, `scripts/11_results_numbers.R`). Crowell et al. 2023: Results, silhouette width among the worst reproduced summaries (Fig. 2) and F1 scores of clustering consistently higher on simulated data (Fig. 4a–b), checked in the full text 2026-12-14. Rautenstrauch & Ohler 2025: Main text and Fig. 1 legend, preference of the silhouette for compact, spherical, well separated clusters, checked in the full text on PMC 2026-12-14; their critique concerns integration benchmarks, cited here only for the behavior of the metric. Section order to decide: 4.2 follows the limits for now.]*
 
 ## 4.3 Parametric profiles and the variability of synthetic benchmarks
 
@@ -79,21 +79,15 @@ In the colon dataset, 14 of the 16 training donors also contributed a CD45-enric
 
 The pseudo-spots have no position. They do not represent the spatial organization of a tissue, the transcripts that reach a spot from its neighbors or the partial capture of a cell at its border. For this reason, methods that use information from neighboring spots, such as CARD, could not be evaluated. The depth was reduced uniformly, so all the cells of a spot lose the same fraction of transcripts. The noise model was the same in every arm, as the design requires, and the genes were drawn independently. The agreement between arm O and the anchor indicates that this simplification had little effect on the mean error of most methods, but it says nothing on analyses that depend on the correlation between genes.
 
-Depth and composition were taken from public Visium HD sections that do not match the single-cell datasets exactly. The depth of the brain comes from a tumor and that of the lymph node averages two chemistries, while the variability of the compositions in the brain was estimated in mouse tissue. The cell types recognized in those sections were also coarser than those used here. These values define plausible conditions rather than the exact properties of each tissue.
+Depth and composition were taken from public Visium HD sections that do not match the single-cell datasets exactly. The depth of the brain comes from a tumor and that of the lymph node averages two chemistries, while the variability of the compositions in the brain was estimated in mouse tissue. We found no public Visium HD dataset of normal human cortex released before these values were fixed, and the first one appeared only afterwards (GEO GSE354724). The cell types recognized in those sections were also coarser than those used here. These values define plausible conditions rather than the exact properties of each tissue.
 
 Reference and spots shared the same technology within each tissue. This isolates the effect of the expression source, but it excludes the differences between platforms that affect real applications and that RCTD is designed to correct (Cable et al. 2022). In Spotless, predictions changed when the reference came from another technology, and the methods differed in their stability (Sang-aram et al. 2024). The errors reported here are therefore likely to be lower than those expected when a single-cell reference is applied to a real section, and the effect of the expression source under such conditions is unknown.
 
 ## 5.3 Methods and sources compared
 
-cell2location was run on 20 replicates and at ten cells per spot only, because of its computational cost. Its comparisons are less precise, and the rankings at two cells do not include it. The methods were applied with default or recommended settings and received the true number of cells per spot when they accept it, information that is not available in practice. The failures of SpatialDWLS depend on this parameter. *[Result of the sensitivity analysis with `n_cell` = 50.]*
+cell2location was run on 20 replicates and at ten cells per spot only, because of its computational cost. Its comparisons are less precise, and the rankings at two cells do not include it. The methods were applied with default or recommended settings and received the true number of cells per spot when they accept it, information that is not available in practice. The failures of SpatialDWLS depend on this parameter. With `n_cell` = 50, the default of Giotto, most of its failures at two cells per spot disappeared, while its mean RMSE changed by at most 0.016 and the condition for H3 was still met (Sections 3.3.4 and 3.3.5).
 
 The parametric source was represented by one model, calibrated separately on each tissue. A simulation with default parameters could depart further from real data, whereas a model with correlated markers or with a hierarchy of related types could come closer. In this arm the methods also received a simulated reference, so its effect includes both spots and reference, and the two contributions cannot be separated.
-
-### Generative profiles from public archives
-
-The comparison did not include profiles from generative models trained on public archives of transcriptomic data, the most recent of the sources described in Section 1.6. The protocol planned to include GEM-1 (Koytiger et al. 2025), whose single-cell model returns mean expression profiles for a specified tissue and cell type, provided that its provider gave written permission to publish the results. This permission, requested on 15 October 2026 and solicited on 27 October 2026, was not received, and the arm was therefore excluded before any of its results were examined. As a consequence, the study cannot establish whether profiles learned from large archives, which do not depend on the training donors, behave more like the empirical or like the parametric profiles.
-
-*[Source: DECISIONS 2026-10-30 (entry condition) and 2026-12-02 (exclusion, approved by Luca 2026-12-06).]*
 
 ## 5.4 Future perspectives
 
@@ -101,24 +95,8 @@ The first extension follows from the main limitation. Repeating Aim 2 with each 
 
 A second extension concerns the conditions of the simulation. Depth, number of cells and variability of the compositions could be varied independently of the tissue, to identify the factor that makes one condition harder than another. Compositions that do not center on the training shares would provide a fairer comparison with the null baseline, and spots with a rare cell type would allow its detection to be evaluated, for example with the area under the precision–recall curve used in Spotless (Sang-aram et al. 2024). A reference from a different platform would show whether the effect of the source persists when technical differences are added to those between donors.
 
-Other sources of profiles could be evaluated with the same protocol. Parametric models that include variation between individuals, such as splatPop (Azodi et al. 2021), could introduce the distance between spots and reference that was missing in arm E while keeping full control of the parameters. Generative models trained on public archives could be added when the terms of use allow it. Because the anchor, the reference arms and the decision rules are already defined, a new source requires only its matrix of mean profiles.
+Other sources of profiles could be evaluated with the same protocol. Parametric models that include variation between individuals, such as splatPop (Azodi et al. 2021), could introduce the distance between spots and reference that was missing in arm E while keeping full control of the parameters. Generative models trained on public archives, the most recent source described in Section 1.6, could also be added. Because the anchor, the reference arms and the decision rules are already defined, a new source requires only its matrix of mean profiles.
 
 Finally, the results can guide the development of simulators that include the geometry of the tissue. Such a simulator must assign an expression profile to every cell before its transcripts are distributed in space, and our findings suggest that the variation between donors should be part of this step. Once cells have positions, the transcripts exchanged between neighboring spots and the methods that use spatial information could be studied as well.
 
-## References
-
-Azodi CB, Zappia L, Oshlack A, McCarthy DJ. splatPop: simulating population scale single-cell RNA sequencing data. *Genome Biology* 2021;22:341. doi:10.1186/s13059-021-02546-1
-
-Cable DM, Murray E, Zou LS, Goeva A, Macosko EZ, Chen F, Irizarry RA. Robust decomposition of cell type mixtures in spatial transcriptomics. *Nature Biotechnology* 2022;40:517–526. doi:10.1038/s41587-021-00830-w
-
-Crowell HL, Morillo Leonardo SX, Soneson C, Robinson MD. The shaky foundations of simulating single-cell RNA sequencing data. *Genome Biology* 2023;24:62. doi:10.1186/s13059-023-02904-1
-
-Hu M, Chikina M. Heterogeneous pseudobulk simulation enables realistic benchmarking of cell-type deconvolution methods. *Genome Biology* 2024;25:169. doi:10.1186/s13059-024-03292-w
-
-Koytiger G, Walsh AM, et al. Generative genomics accurately predicts future experimental results. *bioRxiv* 2025. doi:10.1101/2025.09.08.674753 (preprint, not peer reviewed).
-
-Morris TP, White IR, Crowther MJ. Using simulation studies to evaluate statistical methods. *Statistics in Medicine* 2019;38:2074–2102. doi:10.1002/sim.8086
-
-Rautenstrauch P, Ohler U. Shortcomings of silhouette in single-cell integration benchmarking. *Nature Biotechnology* 2026;44:954–958 (published online 30 July 2025). doi:10.1038/s41587-025-02743-4
-
-Sang-aram C, et al. Spotless, a reproducible pipeline for benchmarking cell type deconvolution in spatial transcriptomics. *eLife* 2024;12:RP88431. doi:10.7554/eLife.88431
+<!-- References of this chapter moved to references.md, the single list of the thesis (2026-12-30). -->

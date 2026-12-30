@@ -68,7 +68,7 @@ The **second aim** evaluates the **sensitivity** of the method **ranking** to th
 
 We evaluate the two aims separately because, as shown by Crowell et al. (2023), greater realism does not guarantee a more faithful ranking. A source that reproduces real profiles closely may therefore still alter the ranking of the methods.
 To address the limitations identified in Sections 1.4 and 1.5, we designed a pre-registered simulation study following the ADEMP framework (Morris et al. 2019), in which only the source of the mean expression varies between the arms of the study. The pseudo-spot generator and the negative binomial noise model are shared by all arms, so that any change in ranking can be attributed to the expression source. The data of each tissue are also partitioned by donor, so that the profiles of every source are evaluated on individuals that did not contribute to their construction.
-Two of the sources described in Section 1.6 were chosen for the comparison: *(i)* the empirical profiles from the training donors and *(ii)* the parametric profiles generated *de novo*. The genes of the parametric profiles do not correspond to real genes, thus the reference given to the methods in this arm is also simulated from the parametric profiles. Model-based profiles do not form a separate arm, because a model fitted with cell type as a covariate returns the same mean profiles as the empirical source. The two sources differ only in the noise model, which lies outside the question addressed here. Most generative models described in Section 1.6 are trained on the dataset they imitate, and in this study they would therefore learn from the same training donors as the empirical profiles. The generative model trained on public archives (Koytiger et al. 2025) could not be included, because permission to publish its outputs was not obtained from its provider within the time of the study (Chapter 6).
+Two of the sources described in Section 1.6 were chosen for the comparison: *(i)* the empirical profiles from the training donors and *(ii)* the parametric profiles generated *de novo*. The genes of the parametric profiles do not correspond to real genes, thus the reference given to the methods in this arm is also simulated from the parametric profiles. Model-based profiles do not form a separate arm, because a model fitted with cell type as a covariate returns the same mean profiles as the empirical source. The two sources differ only in the noise model, which lies outside the question addressed here. Most generative models described in Section 1.6 are trained on the dataset they imitate, and in this study they would therefore learn from the same training donors as the empirical profiles. The generative model trained on public archives (Koytiger et al. 2025) could not be included, because permission to publish its outputs was not obtained from its provider within the time of the study (Appendix A).
 
 Every source is evaluated against the real anchor, and its results are interpreted with the help of three reference arms. The first is a negative control, in which gene labels are permuted within each cell type, and it shows how a source without biological signal performs. The second uses the profiles of an independent donor, which show how much two real donors differ from each other and therefore provide the scale on which the distance of every source from the anchor is read. The third is an oracle that combines the mean profiles of the held-out donor with the shared noise model, so that its distance from the anchor reflects the noise model alone. Since benchmark conclusions may depend on the reference dataset as much as on the simulator (Crowell et al. 2023), the analysis is repeated in three tissues of different composition: *(i)* colorectal tumors with proficient mismatch repair, *(ii)* thoracic lymph node and *(iii)* adult prefrontal cortex. In each tissue, pseudo-spots of two or ten cells are generated, and five deconvolution methods are compared, namely RCTD, cell2location, SpatialDWLS, MuSiC and NNLS.
 
@@ -76,66 +76,4 @@ Every source is evaluated against the real anchor, and its results are interpret
 ## 2.1 Structure of the thesis
 Chapter 3 describes the pre-registered study design, including the data and their partition by donor, the data-generating mechanisms, the deconvolution methods and the performance measures. Chapter 4 presents the results for the two objectives and for the control arms. Chapter 5 discusses their implications for the design of deconvolution benchmarks. Chapter 6 outlines the limitations of the study and directions for future work.
 
-## References
-
-10x Genomics. Space Ranger 4.0 glossary (Visium spot size and spacing; Visium HD 2 µm grid). https://www.10xgenomics.com/support/software/space-ranger/4.0/getting-started/space-ranger-glossary (accessed 22 October 2026).
-
-Ahlmann-Eltze C, Huber W, Anders S. Deep-learning-based gene perturbation effect prediction does not yet outperform simple linear baselines. *Nature Methods* 2025;22:1657–1661. doi:10.1038/s41592-025-02772-6
-
-Avila Cobos F, Alquicira-Hernandez J, Powell JE, Mestdagh P, De Preter K. Benchmarking of cell type deconvolution pipelines for transcriptomics data. *Nature Communications* 2020;11:5650. doi:10.1038/s41467-020-19015-1
-
-Bakken TE, Hodge RD, Miller JA, et al. Single-nucleus and single-cell transcriptomes compared in matched cortical cell types. *PLoS One* 2018;13:e0209648. doi:10.1371/journal.pone.0209648
-
-Cable DM, Murray E, Zou LS, Goeva A, Macosko EZ, Chen F, Irizarry RA. Robust decomposition of cell type mixtures in spatial transcriptomics. *Nature Biotechnology* 2022;40:517–526. doi:10.1038/s41587-021-00830-w
-
-Crowell HL, Morillo Leonardo SX, Soneson C, Robinson MD. The shaky foundations of simulating single-cell RNA sequencing data. *Genome Biology* 2023;24:62. doi:10.1186/s13059-023-02904-1. Author Correction: *Genome Biology* 2024;25:178. doi:10.1186/s13059-024-03329-0. Code: https://github.com/HelenaLC/simulation-comparison
-
-CZI Cell Science Program, Abdulla S, Aevermann B, et al. CZ CELLxGENE Discover: a single-cell data platform for scalable exploration, analysis and modeling of aggregated data. *Nucleic Acids Research* 2025;53:D886–D900. doi:10.1093/nar/gkae1142
-
-Dong R, Yuan GC. SpatialDWLS: accurate deconvolution of spatial transcriptomic data. *Genome Biology* 2021;22:145. doi:10.1186/s13059-021-02362-7
-
-Elosua-Bayes M, Nieto P, Mereu E, Gut I, Heyn H. SPOTlight: seeded NMF regression to deconvolute spatial transcriptomics spots with single-cell transcriptomes. *Nucleic Acids Research* 2021;49:e50. doi:10.1093/nar/gkab043
-
-Gaspard-Boulinc LC, Gortana L, Walter T, Barillot E, Cavalli FMG. Cell-type deconvolution methods for spatial transcriptomics. *Nature Reviews Genetics* 2025;26:828–846. doi:10.1038/s41576-025-00845-y
-
-Huuki-Myers LA, Montgomery KD, Kwon SH, et al. Benchmark of cellular deconvolution methods using a multi-assay dataset from postmortem human prefrontal cortex. *Genome Biology* 2025;26:88. doi:10.1186/s13059-025-03552-3
-
-Kapoor S, Narayanan A. Leakage and the reproducibility crisis in machine-learning-based science. *Patterns* 2023;4:100804. doi:10.1016/j.patter.2023.100804
-
-Kedzierska KZ, Crawford L, Amini AP, Lu AX. Zero-shot evaluation reveals limitations of single-cell foundation models. *Genome Biology* 2025;26:101. doi:10.1186/s13059-025-03574-x
-
-Kleshchevnikov V, Shmatko A, Dann E, et al. Cell2location maps fine-grained cell types in spatial transcriptomics. *Nature Biotechnology* 2022;40:661–671. doi:10.1038/s41587-021-01139-4
-
-Koytiger G, Walsh AM, et al. Generative genomics accurately predicts future experimental results. *bioRxiv* 2025. doi:10.1101/2025.09.08.674753 (preprint, not peer reviewed).
-
-Li B, Zhang W, Guo C, et al. Benchmarking spatial and single-cell transcriptomics integration methods for transcript distribution prediction and cell type deconvolution. *Nature Methods* 2022;19:662–670. doi:10.1038/s41592-022-01480-9
-
-Ma Y, Zhou X. Spatially informed cell-type deconvolution for spatial transcriptomics. *Nature Biotechnology* 2022;40:1349–1359. doi:10.1038/s41587-022-01273-7
-
-Morris TP, White IR, Crowther MJ. Using simulation studies to evaluate statistical methods. *Statistics in Medicine* 2019;38:2074–2102. doi:10.1002/sim.8086
-
-Moses L, Pachter L. Museum of spatial transcriptomics. *Nature Methods* 2022;19:534–546. doi:10.1038/s41592-022-01409-2
-
-Oliveira MF, Romero JP, Chung M, et al. High-definition spatial transcriptomic profiling of immune cell populations in colorectal cancer. *Nature Genetics* 2025;57:1512–1523. doi:10.1038/s41588-025-02193-3
-
-Pawel S, Kook L, Reeve K. Pitfalls and potentials in simulation studies: questionable research practices in comparative simulation studies allow for spurious claims of superiority of any method. *Biometrical Journal* 2024;66:e2200091. doi:10.1002/bimj.202200091
-
-Rao A, Barkley D, França GS, Yanai I. Exploring tissue architecture using spatial transcriptomics. *Nature* 2021;596:211–220. doi:10.1038/s41586-021-03634-9
-
-Sang-aram C, et al. Spotless, a reproducible pipeline for benchmarking cell type deconvolution in spatial transcriptomics. *eLife* 2024;12:RP88431. doi:10.7554/eLife.88431
-
-Song D, Wang Q, Yan G, Liu T, Sun T, Li JJ. scDesign3 generates realistic in silico data for multimodal single-cell and spatial omics. *Nature Biotechnology* 2024;42:247–252 (online 11 May 2023). doi:10.1038/s41587-023-01772-1
-
-Ståhl PL, Salmén F, Vickovic S, et al. Visualization and analysis of gene expression in tissue sections by spatial transcriptomics. *Science* 2016;353:78–82. doi:10.1126/science.aaf2403
-
-Svensson V. Droplet scRNA-seq is not zero-inflated. *Nature Biotechnology* 2020;38:147–150. doi:10.1038/s41587-019-0379-5
-
-Tang F, Barbacioru C, et al. mRNA-Seq whole-transcriptome analysis of a single cell. *Nature Methods* 2009;6:377–382. doi:10.1038/nmeth.1315
-
-Wang X, Park J, Susztak K, Zhang NR, Li M. Bulk tissue cell type deconvolution with multi-subject single-cell expression reference. *Nature Communications* 2019;10:380. doi:10.1038/s41467-018-08023-x
-
-Weber LM, Saelens W, Cannoodt R, et al. Essential guidelines for computational method benchmarking. *Genome Biology* 2019;20:125. doi:10.1186/s13059-019-1738-8
-
-You Y, Fu Y, Li L, et al. Systematic comparison of sequencing-based spatial transcriptomic methods. *Nature Methods* 2024;21:1743–1754. doi:10.1038/s41592-024-02325-3
-
-Zappia L, Phipson B, Oshlack A. Splatter: simulation of single-cell RNA sequencing data. *Genome Biology* 2017;18:174. doi:10.1186/s13059-017-1305-0
+<!-- References of this chapter moved to references.md, the single list of the thesis (2026-12-30). -->
