@@ -17,7 +17,7 @@ The brain training split (897,347 nuclei) does not fit in memory, so marker dete
 | Baseline estimation of arm P | Comparison with the Splatter functions `splatEstMean` and `splatEstOutlier` (splatter 1.36.0) on the same input | Same parameters |
 | Markers at a stricter false discovery rate | Markers retained at a Benjamini–Hochberg FDR below 0.01 | 95.0 to 98.9% retained, no type without markers (Table B.2) |
 | Cell sample for the dispersion fit | A sample of 20,000 cells compared with all training cells in the colon, where all cells can be fitted, required in advance to give a Pearson correlation of log φ_g across genes of at least 0.99 and a median ratio of the two estimates between 0.95 and 1.05, failing which the sample was to be raised to 50,000 cells in every tissue | The median ratio was 1.025, so the sample was unbiased, but the correlation was 0.88, because the dispersions of single genes were imprecise, and 1,060 of 16,602 genes differed by more than a factor of two. As specified in advance, 50,000 cells were used in every tissue. Fitting the genes in parallel blocks gave the same estimates as a single fit. |
-| Concentration c | Median over regions of the Visium HD neighborhoods | Robust to a single brain region with c = 110 at 10 nuclei. The values of c are in Table 3.1. |
+| Concentration c | Median over regions of the Visium HD neighborhoods | Robust to a single brain region with c = 110 at 10 nuclei. The values of c are in Table 4.1. |
 | Depth per cell | Mean UMI count per 8 µm bin under tissue, averaged over samples and divided by two cells | Colon 207.4 (`Visium_HD_Human_Colon_Cancer_P1`) and 488.4 (`Visium_HD_Human_Colon_Cancer`), giving 174. Lymph node 74.5 (`Visium_HD_Human_Lymph_Node_FFPE`) and 175.2 (`Visium_HD_3prime_Human_Lymph_Node`), giving 62. Brain 241.9 (`Visium_HD_6p5mm_Human_Brain_Cancer`), giving 121. |
 
 At the cap of 20,000 cells, MAIT cells were below the cap and entered whole, so the remaining differences arise from the cells of the other types against which each type is tested.
@@ -94,15 +94,15 @@ The pilot study was run in four successive steps, before the protocol was approv
 
 | Design value | Rule (Methods) | Colon | Lymph node | Brain |
 |---|---|---|---|---|
-| SD_upper(D) and replicates | n = (4 SD_upper(D)/δ)², δ = 0.02 (Section 2.8.3) | 0.054 (SpatialDWLS − NNLS, arm C−, ten cells), 118 replicates | 0.040, 65 replicates | 0.043, 73 replicates |
+| SD_upper(D) and replicates | n = (4 SD_upper(D)/δ)², δ = 0.02 (Section 3.8.3) | 0.054 (SpatialDWLS − NNLS, arm C−, ten cells), 118 replicates | 0.040, 65 replicates | 0.043, 73 replicates |
 | Pairs of methods differing by at least δ | Arm E and anchor, 24 pairs per tissue | 71% | 67% | 79% |
 | CPU-hours per pilot replicate | Four methods that run on a CPU | 1.2 | 2.5 | 11.0 |
 | CPU-hours per replicate at the Visium HD depth | Four methods that run on a CPU | 0.7 | 1.0 | 5.2 |
-| GPU-hours per complete replicate of cell2location | First replicate, budget of 240 hours, at least 20 replicates (Section 2.8.3) | 4.51 | 4.47 | 4.92 |
-| Repetitions of arm C− in Aim 1 | ⌈(SD_upper/0.005)²⌉, minimum of ten (Section 2.8.3) | 913 | 697 | 360 |
-| Repetitions of arm P in Aim 1 | ⌈(SD_upper/0.005)²⌉, minimum of ten (Section 2.8.3) | 1,600 | 404 | 1,773 |
-| Splits B for the noise ceiling | ⌈(SD_upper/0.005)²⌉, minimum of ten (Section 2.7.1) | 10 | 10 | 10 |
-| Expected RMSE of the null baseline, two and ten cells | Expression of Section 2.8.5 | 0.182 and 0.149 | 0.137 and 0.105 | 0.134 and 0.066 |
+| GPU-hours per complete replicate of cell2location | First replicate, budget of 240 hours, at least 20 replicates (Section 3.8.3) | 4.51 | 4.47 | 4.92 |
+| Repetitions of arm C− in Aim 1 | ⌈(SD_upper/0.005)²⌉, minimum of ten (Section 3.8.3) | 913 | 697 | 360 |
+| Repetitions of arm P in Aim 1 | ⌈(SD_upper/0.005)²⌉, minimum of ten (Section 3.8.3) | 1,600 | 404 | 1,773 |
+| Splits B for the noise ceiling | ⌈(SD_upper/0.005)²⌉, minimum of ten (Section 3.7.1) | 10 | 10 | 10 |
+| Expected RMSE of the null baseline, two and ten cells | Expression of Section 3.8.5 | 0.182 and 0.149 | 0.137 and 0.105 | 0.134 and 0.066 |
 
 The largest number of replicates was applied to every tissue, so n_sim = 118, above the minimum of 72 replicates. MuSiC accounted for 68% of the CPU time, and memory limited the brain to five parallel processes, so that the 118 replicates of the brain were estimated to take 5.1 days. The number of replicates of cell2location was the GPU budget divided by the time of one complete replicate, which comprises all datasets of the replicate and the training of the reference of arm P in each tissue, with at most n_sim and at least 20 replicates. One complete replicate of cell2location took 13.90 GPU-hours in all, so the budget allowed 17 replicates, below the minimum of 20. The expected error of the null baseline agreed with its observed error in every arm and condition.
 

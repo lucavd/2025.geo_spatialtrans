@@ -1,4 +1,4 @@
-# 4. Discussion
+# 5. Discussion
 
 <!--
 Draft 2026-12-16. Sections 4.1 and 4.3 to 4.6 and Chapter 5 written on the four CPU methods; numbers from Results §3.2 and §3.3. The subsections on the colon proportions, on the generative profiles and on separability are the earlier texts, unchanged except for the last paragraph of 4.2. Passages in italics wait for cell2location, the sign changes, τ and W (Results §3.3.5). Chapter 5 of this file is Chapter 6 in the numbering announced in the Aims (§2.1).
@@ -7,7 +7,7 @@ Hu & Chikina 2024 checked on the PMC full text (PMC11218230) on 2026-12-16: defi
 
 In this study we varied a single component of a deconvolution benchmark, the source of the cell-type expression profiles, and compared the results with those obtained on real cells of known composition. Three observations emerge from the four methods analyzed so far. The source whose profiles were closest to the held-out donors did not give the most realistic errors. The best method was almost always the same, whereas the order of the others and their comparison with a null baseline depended on the source. Finally, profiles generated *de novo* changed the error in a direction that varied with the tissue. *[To be completed with cell2location and the test of H3.]*
 
-## 4.1 Fidelity of the profiles and realism of the benchmark
+## 5.1 Fidelity of the profiles and realism of the benchmark
 
 The empirical profiles were the most faithful in Aim 1. In every cell type evaluated for both arms, the mean of the training donors was closer to the held-out donors than the profile of a single independent donor. This is expected, because an average over many individuals attenuates the peculiarities of each. In Aim 2 the order was reversed. The error on spots simulated from the independent donor differed from that of the anchor by 0.010 on average, and the error on spots simulated from the training donors by 0.021, in most cases because it was too low.
 
@@ -21,15 +21,15 @@ The effect was largest in the colon, and the fidelity measures do not explain wh
 
 The shared noise model had a small effect in comparison. Spots generated from the profiles of the held-out donor reproduced the error of the anchor within 0.014 in 23 of 24 combinations, although the negative binomial model draws each gene independently. For the question asked here, a simple noise model with realistic library sizes and dispersions was adequate. RCTD in the colon at two cells was the exception, with an error of 0.102 against 0.146 on real cells. At this level a spot reflects the state of two individual cells, and differences between cells of the same type that involve many genes together are not represented by independent draws. This could explain the discrepancy, but the design does not allow us to verify it.
 
-## 4.2 Separability of cell types in simulated data
+## 5.2 Separability of cell types in simulated data
 
 The separability of cell types illustrates why a single property of simulated data cannot establish its realism. Cells drawn from the negative control were more clearly separated than the real cells of the held-out donors in every tissue, although their profiles carried no biological information. Real cell types share most of their transcriptome, so that related populations such as the CD4 T-cell states of the lymph node or the cortical neuron subclasses lie close to each other, and the permutation of gene labels turned each profile into a vector unrelated to the others. This agrees with the observation of Crowell et al. (2023) that simulators reproduce the structure within groups of cells better than the relations between them, with the consequence that clustering methods appeared more accurate on simulated than on real data. The silhouette width rewards compact and well separated groups (Rautenstrauch & Ohler 2025), and it therefore scores the loss of shared structure as an improvement. Arm P showed the opposite pattern, with types less separated than in the real data, which indicates that its markers, drawn at random among the genes, distinguish the types less than the real markers do.
 
 The comparison between the two aims gives a further reason for caution. Arm C− combined the highest separability with the highest average deconvolution error, because well separated types are of no help when their profiles do not match those of the reference. The separability of simulated types, measured without reference to real data, is therefore a poor indicator of the suitability of a dataset for a deconvolution benchmark.
 
-*[Numbers in Results §3.2.3 (silhouette and between-type correlation of the E and C− profiles, `scripts/11_results_numbers.R`). Crowell et al. 2023: Results, silhouette width among the worst reproduced summaries (Fig. 2) and F1 scores of clustering consistently higher on simulated data (Fig. 4a–b), checked in the full text 2026-12-14. Rautenstrauch & Ohler 2025: Main text and Fig. 1 legend, preference of the silhouette for compact, spherical, well separated clusters, checked in the full text on PMC 2026-12-14; their critique concerns integration benchmarks, cited here only for the behavior of the metric. Section order to decide: 4.2 follows the limits for now.]*
+*[Numbers in Results §4.2.3 (silhouette and between-type correlation of the E and C− profiles, `scripts/11_results_numbers.R`). Crowell et al. 2023: Results, silhouette width among the worst reproduced summaries (Fig. 2) and F1 scores of clustering consistently higher on simulated data (Fig. 4a–b), checked in the full text 2026-12-14. Rautenstrauch & Ohler 2025: Main text and Fig. 1 legend, preference of the silhouette for compact, spherical, well separated clusters, checked in the full text on PMC 2026-12-14; their critique concerns integration benchmarks, cited here only for the behavior of the metric. Section order to decide: 4.2 follows the limits for now.]*
 
-## 4.3 Parametric profiles and the variability of synthetic benchmarks
+## 5.3 Parametric profiles and the variability of synthetic benchmarks
 
 Arm P reproduced the distribution of the gene means but not the structure that makes cell types recognisable. The median fold-change of its top markers was well below that of real donors in every tissue, although the number of markers and their fold-changes had been calibrated on the training data. Part of the gap arises because many types had fewer than 100 calibrated markers, especially in the lymph node, so that some of their top 100 genes were not markers. In addition, the calibration describes each marker in isolation, whereas in real tissue many genes differ moderately between types and related types share part of their programs. A *de novo* simulation that matches summary distributions can thus still generate types that are too similar to each other.
 
@@ -37,7 +37,7 @@ Two features of this arm may act in opposite directions on the error. Its types 
 
 The profiles of arm P also differed between replicates, and so did its errors. For NNLS in the colon at ten cells, the central 95% of the replicates ranged from 0.169 to 0.263, against a smallest relevant difference between methods of 0.02. A study that generates one synthetic dataset per setting could report any value in this interval. The large number of replicates gave a precise estimate of the mean, and it showed at the same time how little a single realization can be trusted. This supports the recommendation to treat simulations as experiments with a stated Monte Carlo error (Morris et al. 2019), and it applies in particular to the comparison of simulators based on one dataset per reference (Section 1.5).
 
-## 4.4 Stability of the best method and of the remaining order
+## 5.4 Stability of the best method and of the remaining order
 
 RCTD had the lowest mean error in 34 of 36 combinations of source and condition, including most of those of the negative control. The choice of the best method was therefore robust to the source of the profiles, and it agrees with Spotless, where RCTD and cell2location ranked first (Sang-aram et al. 2024). *[To be revised with cell2location.]* In these data this conclusion did not depend on realistic profiles. The fact that it held in arm C− is also a warning, because it means that the identity of the best method alone does not reveal that a simulation lacks biological content.
 
@@ -45,7 +45,7 @@ The lower positions were less stable. The order of the four means was that of th
 
 Some positions differ from those reported previously. MuSiC was among the more accurate methods in Spotless and had the highest error here in the colon and in the brain. The two studies differ in many respects, and one of them is depth. The spots of Spotless had 20,000 counts on average (Sang-aram et al. 2024), those simulated here between 124 and 1,740, the range expected for Visium HD. In addition, our reference came from other donors, and MuSiC was among the methods least stable to a change of reference in Spotless. Rankings obtained at the depth of standard Visium may not transfer to high resolution data without a new evaluation.
 
-## 4.5 Null baseline, failures and the meaning of an error
+## 5.5 Null baseline, failures and the meaning of an error
 
 On real cells, the best of the four methods improved on the null baseline in only three of the six conditions, the colon at both levels and the brain at two cells. In the other three, a ranking would have ordered methods none of which had a lower RMSE than the expected composition, although RCTD was better by the Jensen–Shannon divergence in the brain at ten cells. A ranking is relative by definition, and it does not show whether any of the methods is useful. Spotless compared its methods with random proportions (Sang-aram et al. 2024). The training shares are a more demanding reference value, and they separated conditions that the ranking could not distinguish.
 
@@ -53,15 +53,15 @@ The result should not be read as evidence that deconvolution fails in lymph node
 
 Failures affect the error in a way that is easily overlooked. On the anchor at two cells, SpatialDWLS returned no estimate for about one spot in five in the lymph node and in the brain, with the number of cells per spot set to its true value as its authors define it. This concerns users of Visium HD directly, because an 8 µm bin contains one or two cells. Failed spots received the composition of the baseline, and a method that performs worse than the baseline gains from them. RCTD in arm P in the lymph node illustrates the point, with an error of 0.150 when three quarters of the spots were filled and of 0.187 on the spots estimated by all methods. An error reported without the failure rate can therefore reward a method for not answering.
 
-## 4.6 Implications for the design of deconvolution benchmarks
+## 5.6 Implications for the design of deconvolution benchmarks
 
 These results suggest some practical criteria. The donors who supply the spots should be different from those who supply the reference, whatever the source of the profiles, because in our data the source with this separation gave more realistic errors than the more faithful one. When real cells are available, pseudo-spots built from a donor kept apart are the most direct option. When profiles are needed to control the simulation, those of one independent donor reproduced the results on real cells better than the average of the donors of the reference, in the one pair of donors tested per tissue. Profiles generated *de novo* remain useful to test an implementation or to explore scenarios for which no data exist, but the errors obtained with them should not be taken as an estimate of performance on real tissue.
 
 The way in which results are reported matters as well. A ranking should be accompanied by the error of a null baseline, by the failure rate and by the Monte Carlo error of the differences between methods. Statistical precision and relevance should also be kept distinct. With many replicates, even a difference well below 0.02 exceeds its Monte Carlo error, and an exchange of two positions on this basis has no practical consequence for the choice of a method.
 
-# 5. Limitations and future perspectives
+# 6. Limitations and future perspectives
 
-## 5.1 Donors, tissues and cell types
+## 6.1 Donors, tissues and cell types
 
 The main limitation concerns the number of donors. In Aim 1 fidelity was measured on four held-out donors, whereas in Aim 2 the anchor of each tissue was built from the cells of one donor, and arm E′ from those of another. The 118 replicates reduce the uncertainty due to the simulation, but not that due to the choice of these two individuals, and the Monte Carlo errors do not include it. Another donor could give different errors and, for methods close to each other, a different order. The similarity between E′ and the anchor was observed in one pair of donors per tissue, and its generality remains to be established.
 
@@ -75,7 +75,7 @@ In the colon dataset, 14 of the 16 training donors also contributed a CD45-enric
 
 *[Numbers from `colon_cells.csv.gz` (`scripts/02_split.R`) and `colon_main.rds` (`scripts/03_reference.R`), computed on 2026-11-25; CD45 enrichment in Pelka et al. 2021, doi:10.1016/j.cell.2021.08.003, Methods.]*
 
-## 5.2 Realism of the pseudo-spots
+## 6.2 Realism of the pseudo-spots
 
 The pseudo-spots have no position. They do not represent the spatial organization of a tissue, the transcripts that reach a spot from its neighbors or the partial capture of a cell at its border. For this reason, methods that use information from neighboring spots, such as CARD, could not be evaluated. The depth was reduced uniformly, so all the cells of a spot lose the same fraction of transcripts. The noise model was the same in every arm, as the design requires, and the genes were drawn independently. The agreement between arm O and the anchor indicates that this simplification had little effect on the mean error of most methods, but it says nothing on analyses that depend on the correlation between genes.
 
@@ -83,13 +83,13 @@ Depth and composition were taken from public Visium HD sections that do not matc
 
 Reference and spots shared the same technology within each tissue. This isolates the effect of the expression source, but it excludes the differences between platforms that affect real applications and that RCTD is designed to correct (Cable et al. 2022). In Spotless, predictions changed when the reference came from another technology, and the methods differed in their stability (Sang-aram et al. 2024). The errors reported here are therefore likely to be lower than those expected when a single-cell reference is applied to a real section, and the effect of the expression source under such conditions is unknown.
 
-## 5.3 Methods and sources compared
+## 6.3 Methods and sources compared
 
-cell2location was run on 20 replicates and at ten cells per spot only, because of its computational cost. Its comparisons are less precise, and the rankings at two cells do not include it. The methods were applied with default or recommended settings and received the true number of cells per spot when they accept it, information that is not available in practice. The failures of SpatialDWLS depend on this parameter. With `n_cell` = 50, the default of Giotto, most of its failures at two cells per spot disappeared, while its mean RMSE changed by at most 0.016 and the condition for H3 was still met (Sections 3.3.4 and 3.3.5).
+cell2location was run on 20 replicates and at ten cells per spot only, because of its computational cost. Its comparisons are less precise, and the rankings at two cells do not include it. The methods were applied with default or recommended settings and received the true number of cells per spot when they accept it, information that is not available in practice. The failures of SpatialDWLS depend on this parameter. With `n_cell` = 50, the default of Giotto, most of its failures at two cells per spot disappeared, while its mean RMSE changed by at most 0.016 and the condition for H3 was still met (Sections 4.3.4 and 4.3.5).
 
 The parametric source was represented by one model, calibrated separately on each tissue. A simulation with default parameters could depart further from real data, whereas a model with correlated markers or with a hierarchy of related types could come closer. In this arm the methods also received a simulated reference, so its effect includes both spots and reference, and the two contributions cannot be separated.
 
-## 5.4 Future perspectives
+## 6.4 Future perspectives
 
 The first extension follows from the main limitation. Repeating Aim 2 with each donor in turn as anchor would show how much the error and the ranking vary between individuals, and would allow the variance between donors to be separated from that between replicates. The same analysis would test whether the optimism of arm E is a general property of simulations in which spots and reference share their donors, and whether it is greater in tumors, which would require further datasets.
 
